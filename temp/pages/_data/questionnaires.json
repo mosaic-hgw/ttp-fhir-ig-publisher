@@ -1,0 +1,97 @@
+{
+  "ConsentModule-example-1" : {
+    "index" : 33,
+    "url" : "https://ths-greifswald.de/fhir/Questionnaire/ConsentModule-example-1",
+    "name" : "BIOMAT_erheben_lagern_nutzen",
+    "namelang" : {
+    },
+    "path" : "Questionnaire-ConsentModule-example-1.html",
+    "status" : "draft",
+    "date" : "Fri Oct 24 15:09:27 CEST 2025",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : null,
+    "copyrightlang" : {
+    },
+    "description" : "",
+    "descriptionlang" : {
+    }
+  },
+  "ConsentModule-example-2" : {
+    "index" : 34,
+    "url" : "https://ths-greifswald.de/fhir/Questionnaire/ConsentModule-example-2",
+    "name" : "MDAT_ErhebenSpeichernNutzen",
+    "namelang" : {
+    },
+    "path" : "Questionnaire-ConsentModule-example-2.html",
+    "status" : "active",
+    "date" : "Fri Oct 24 15:09:27 CEST 2025",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : null,
+    "copyrightlang" : {
+    },
+    "description" : "Beispiel-Fragen-Modul aus der MI-Initiative",
+    "descriptionlang" : {
+    }
+  },
+  "ConsentTemplate-example-1" : {
+    "index" : 35,
+    "url" : "https://ths-greifswald.de/fhir/gics/ConsentTemplate/MII/Patienteneinwilligung+MII|1.6.f",
+    "name" : "Patienteneinwilligung MII",
+    "namelang" : {
+    },
+    "path" : "Questionnaire-ConsentTemplate-example-1.html",
+    "status" : "active",
+    "date" : "Wed May 19 17:49:12 CEST 2021",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : null,
+    "copyrightlang" : {
+    },
+    "description" : "",
+    "descriptionlang" : {
+    }
+  },
+  "QuestionnaireComposed-example-1" : {
+    "index" : 36,
+    "url" : "https://ths-greifswald.de/fhir/gics/QuestionnaireComposed/MII/Patienteneinwilligung+MII|1.6.f",
+    "name" : "Patienteneinwilligung MII",
+    "namelang" : {
+    },
+    "path" : "Questionnaire-QuestionnaireComposed-example-1.html",
+    "status" : "active",
+    "date" : "Fri Oct 24 15:09:27 CEST 2025",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : null,
+    "copyrightlang" : {
+    },
+    "description" : "",
+    "descriptionlang" : {
+    }
+  },
+  "QuestionnaireComposed-example-2" : {
+    "index" : 37,
+    "url" : "https://ths-greifswald.de/fhir/gics/MII%7CPatienteneinwilligung+MII+%5Bmit+PDF%5D%7C1.6.d",
+    "name" : "Patienteneinwilligung MII [mit PDF]",
+    "namelang" : {
+    },
+    "path" : "Questionnaire-QuestionnaireComposed-example-2.html",
+    "status" : "active",
+    "date" : "Fri Oct 24 15:09:27 CEST 2025",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : null,
+    "copyrightlang" : {
+    },
+    "description" : "",
+    "descriptionlang" : {
+    }
+  }
+}

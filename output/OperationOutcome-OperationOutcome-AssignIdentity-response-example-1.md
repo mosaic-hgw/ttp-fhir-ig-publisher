@@ -1,0 +1,20 @@
+# Resource OperationOutcome-AssignIdentity-response-example-1 (OperationOutcome)
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "OperationOutcome",
+  "id" : "OperationOutcome-AssignIdentity-response-example-1",
+  "issue" : [
+    {
+      "severity" : "information",
+      "code" : "informational",
+      "diagnostics" : "match resolved, identity moved."
+    }
+  ]
+}
+
+```

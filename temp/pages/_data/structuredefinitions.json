@@ -1,0 +1,1233 @@
+{
+  "Comment" : {
+    "index" : 0,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/Comment",
+    "name" : "Comment",
+    "title" : "Comment",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-Comment.html",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Extension",
+    "basename" : "Extension",
+    "basepath" : "http://hl7.org/fhir/R4/extensibility.html#Extension",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "ergänzender Kommentar",
+    "descriptionlang" : {
+    },
+    "obligations" : false,
+    "contexts" : [
+      {
+        "type" : "Element ID",
+        "expression" : "Resource"
+      }
+    ],
+    "extension-contexts" : ["Resource"]
+  },
+  "Config" : {
+    "index" : 1,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/Parameters/Config",
+    "name" : "Config",
+    "title" : "gics client definable configuration Config",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-Config.html",
+    "kind" : "resource",
+    "type" : "Parameters",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Parameters",
+    "basename" : "Parameters",
+    "basepath" : "http://hl7.org/fhir/R4/parameters.html",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "giCS client definable configuration parameters for use as input parameters in multiple giCS operations.",
+    "descriptionlang" : {
+    },
+    "obligations" : false
+  },
+  "ConfigurationProperties" : {
+    "index" : 2,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/ConfigurationProperties",
+    "name" : "ConfigurationProperties",
+    "title" : "ConfigurationProperties",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-ConfigurationProperties.html",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Extension",
+    "basename" : "Extension",
+    "basepath" : "http://hl7.org/fhir/R4/extensibility.html#Extension",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Configuration Properties (Parameters) in XML format, base64 encoded.",
+    "descriptionlang" : {
+    },
+    "obligations" : false,
+    "contexts" : [
+      {
+        "type" : "Element ID",
+        "expression" : "ResearchStudy"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "Organization"
+      }
+    ],
+    "extension-contexts" : ["Organization", "ResearchStudy", "multiple"]
+  },
+  "Consent" : {
+    "index" : 3,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/Consent",
+    "name" : "Consent",
+    "title" : "Einwilligungsinformationen",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-Consent.html",
+    "kind" : "resource",
+    "type" : "Consent",
+    "base" : "http://fhir.de/ConsentManagement/StructureDefinition/Consent",
+    "basename" : "ConsentManagementConsent",
+    "basepath" : "https://simplifier.net/resolve?scope=de.einwilligungsmanagement@2.0.0&amp;canonical=http://fhir.de/ConsentManagement/StructureDefinition/Consent",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Angepasstes FHIR Consent Profil auf Basis des offiziellen [Consent-Profils](https://ig.fhir.de/einwilligungsmanagement/stable/Consent.html) der Hl7 AG Einwilligungsmanagement erweitertet um ausgewählte gICS Eigenschaften.",
+    "descriptionlang" : {
+    },
+    "obligations" : false
+  },
+  "ConsentDomain" : {
+    "index" : 4,
+    "url" : "https://ths-greifswald.de/fhir//StructureDefinition/ConsentDomain",
+    "name" : "ConsentDomain",
+    "title" : "Consent Domain",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-ConsentDomain.html",
+    "kind" : "resource",
+    "type" : "ResearchStudy",
+    "base" : "http://fhir.de/ConsentManagement/StructureDefinition/Domain/ResearchStudy",
+    "basename" : "ConsentManagementDomainResearchStudy",
+    "basepath" : "https://simplifier.net/resolve?scope=de.einwilligungsmanagement@2.0.0&amp;canonical=http://fhir.de/ConsentManagement/StructureDefinition/Domain/ResearchStudy",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Erweitertes Profil der Consent Management Domain Research Study (Arbeitsgruppe Einwilligungsmanagement) zur Abbildung aller relevanten Domänen-Infos für gICS über entsprechende Extensions",
+    "descriptionlang" : {
+    },
+    "obligations" : false
+  },
+  "ConsentModule" : {
+    "index" : 5,
+    "url" : "https://ths-greifswald.de/fhir//StructureDefinition/ConsentModule",
+    "name" : "ConsentModule",
+    "title" : "Consent Module",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-ConsentModule.html",
+    "kind" : "resource",
+    "type" : "Questionnaire",
+    "base" : "http://fhir.de/ConsentManagement/StructureDefinition/TemplateModule",
+    "basename" : "ConsentManagementTemplateModule",
+    "basepath" : "https://simplifier.net/resolve?scope=de.einwilligungsmanagement@2.0.0&amp;canonical=http://fhir.de/ConsentManagement/StructureDefinition/TemplateModule",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Wiederverwendbares Consent Module auf Basis des ConsentManagementTemplateModules erweitertet um ausgewählte gICS Eigenschaften",
+    "descriptionlang" : {
+    },
+    "obligations" : false
+  },
+  "ConsentPolicy" : {
+    "index" : 6,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/ActivityDefinition/ConsentPolicy",
+    "name" : "ConsentPolicy",
+    "title" : "ConsentPolicy",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-ConsentPolicy.html",
+    "kind" : "resource",
+    "type" : "ActivityDefinition",
+    "base" : "http://hl7.org/fhir/StructureDefinition/ActivityDefinition",
+    "basename" : "ActivityDefinition",
+    "basepath" : "http://hl7.org/fhir/R4/activitydefinition.html",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Abbildung aller relevanten Information zur Verwaltung wiederverwendbarer Einwilligungspolicies mit gICS",
+    "descriptionlang" : {
+    },
+    "obligations" : false
+  },
+  "ConsentPolicyReference" : {
+    "index" : 7,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/ConsentPolicyReference",
+    "name" : "ConsentPolicyReference",
+    "title" : "Consent Policy Reference",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-ConsentPolicyReference.html",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Extension",
+    "basename" : "Extension",
+    "basepath" : "http://hl7.org/fhir/R4/extensibility.html#Extension",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Referenz auf eine Consent Policy zur Verwendung innerhalb eines Consent Moduls",
+    "descriptionlang" : {
+    },
+    "obligations" : false,
+    "contexts" : [
+      {
+        "type" : "Element ID",
+        "expression" : "Questionnaire"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "Questionnaire.item"
+      }
+    ],
+    "extension-contexts" : ["Questionnaire"]
+  },
+  "ConsentQualityControl" : {
+    "index" : 8,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/VerificationResult/ConsentQualityControl",
+    "name" : "ConsentQualityControl",
+    "title" : "Consent Quality Control",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-ConsentQualityControl.html",
+    "kind" : "resource",
+    "type" : "VerificationResult",
+    "base" : "http://hl7.org/fhir/StructureDefinition/VerificationResult",
+    "basename" : "VerificationResult",
+    "basepath" : "http://hl7.org/fhir/R4/verificationresult.html",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Dokumentation des Status der Qualitätsprüfung einer ausgefüllten Einwilligung (QuestionnaireResponse)",
+    "descriptionlang" : {
+    },
+    "obligations" : false
+  },
+  "ConsentTemplate" : {
+    "index" : 9,
+    "url" : "https://ths-greifswald.de/fhir//StructureDefinition/ConsentTemplate",
+    "name" : "ConsentTemplate",
+    "title" : "Consent Template",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-ConsentTemplate.html",
+    "kind" : "resource",
+    "type" : "Questionnaire",
+    "base" : "http://fhir.de/ConsentManagement/StructureDefinition/TemplateFrame",
+    "basename" : "ConsentManagementTemplateFrame",
+    "basepath" : "https://simplifier.net/resolve?scope=de.einwilligungsmanagement@2.0.0&amp;canonical=http://fhir.de/ConsentManagement/StructureDefinition/TemplateFrame",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Einwilligungsvorlage auf Basis des ConsentManagementTemplateFrame erweitertet um ausgewählte gICS Eigenschaften",
+    "descriptionlang" : {
+    },
+    "obligations" : false
+  },
+  "Created" : {
+    "index" : 10,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/Created",
+    "name" : "Created",
+    "title" : "Created",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-Created.html",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Extension",
+    "basename" : "Extension",
+    "basepath" : "http://hl7.org/fhir/R4/extensibility.html#Extension",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Erstellungsdatum der Ressource/Information",
+    "descriptionlang" : {
+    },
+    "obligations" : false,
+    "contexts" : [
+      {
+        "type" : "Element ID",
+        "expression" : "Resource.meta"
+      }
+    ],
+    "extension-contexts" : ["Resource"]
+  },
+  "CustomIdatValues" : {
+    "index" : 11,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/epix/CustomIdatValues",
+    "name" : "CustomIdatValues",
+    "title" : "Custom IDAT Values",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-CustomIdatValues.html",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Extension",
+    "basename" : "Extension",
+    "basepath" : "http://hl7.org/fhir/R4/extensibility.html#Extension",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Set von bis zu zehn individualisierbaren Werten zur Dokumentation von personenidentifizierenden Daten im E-PIX",
+    "descriptionlang" : {
+    },
+    "obligations" : false,
+    "contexts" : [
+      {
+        "type" : "Element ID",
+        "expression" : "Patient"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "Person"
+      }
+    ],
+    "extension-contexts" : ["Patient", "Person", "multiple"]
+  },
+  "ExchangeFormatDefinition" : {
+    "index" : 12,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/Bundle/ExchangeFormatDefinition",
+    "name" : "ExchangeFormatDefinition",
+    "title" : "ExchangeFormatDefinition",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-ExchangeFormatDefinition.html",
+    "kind" : "resource",
+    "type" : "Bundle",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Bundle",
+    "basename" : "Bundle",
+    "basepath" : "http://hl7.org/fhir/R4/bundle.html",
+    "adl" : false,
+    "status" : "draft",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Die in diesem Bundle enthaltenen FHIR-Ressourcen definieren in ihrer Gesamtheit ein oder mehrere Einwiliigungs-Vorlagen (Templates, FHIR-Questionnaires) zu einem bestimmten Kontext.",
+    "descriptionlang" : {
+    },
+    "obligations" : false
+  },
+  "ExpirationProperty" : {
+    "index" : 13,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/ExpirationProperty",
+    "name" : "ExpirationProperty",
+    "title" : "Expiration Property",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-ExpirationProperty.html",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Extension",
+    "basename" : "Extension",
+    "basepath" : "http://hl7.org/fhir/R4/extensibility.html#Extension",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Key Value Expiration Property Element zur Definition von Gültigkeitszeiträumen",
+    "descriptionlang" : {
+    },
+    "obligations" : false,
+    "contexts" : [
+      {
+        "type" : "Element ID",
+        "expression" : "ResearchStudy"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "Organization"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "ActivityDefinition"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "Questionnaire"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "Consent"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "Questionnaire.item"
+      }
+    ],
+    "extension-contexts" : [
+      "ActivityDefinition",
+      "Consent",
+      "Organization",
+      "Questionnaire",
+      "ResearchStudy",
+      "multiple"
+    ]
+  },
+  "ExternalProperty" : {
+    "index" : 14,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/ExternalProperty",
+    "name" : "ExternalProperty",
+    "title" : "External Property Element",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-ExternalProperty.html",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Extension",
+    "basename" : "Extension",
+    "basepath" : "http://hl7.org/fhir/R4/extensibility.html#Extension",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Key Value Property Element für External Properties zur Individualisierung von Domains, Policies, Modules und Templates",
+    "descriptionlang" : {
+    },
+    "obligations" : false,
+    "contexts" : [
+      {
+        "type" : "Element ID",
+        "expression" : "ResearchStudy"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "Consent"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "ActivityDefinition"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "Questionnaire"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "Questionnaire.item"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "VerificationResult"
+      }
+    ],
+    "extension-contexts" : [
+      "ActivityDefinition",
+      "Consent",
+      "Questionnaire",
+      "ResearchStudy",
+      "VerificationResult",
+      "multiple"
+    ]
+  },
+  "FreeTextDefAttributes" : {
+    "index" : 15,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/FreeTextDefAttributes",
+    "name" : "FreeTextDefAttributes",
+    "title" : "FreeTextDef Attributes",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-FreeTextDefAttributes.html",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Extension",
+    "basename" : "Extension",
+    "basepath" : "http://hl7.org/fhir/R4/extensibility.html#Extension",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "gics-spezifische Attribute von frei definierten Eingaben",
+    "descriptionlang" : {
+    },
+    "obligations" : false,
+    "contexts" : [
+      {
+        "type" : "Element ID",
+        "expression" : "Questionnaire.item"
+      }
+    ],
+    "extension-contexts" : ["Questionnaire"]
+  },
+  "Idat" : {
+    "index" : 16,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/dispatcher/Patient/Idat",
+    "name" : "Idat",
+    "title" : "IDAT",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-Idat.html",
+    "kind" : "resource",
+    "type" : "Patient",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Patient",
+    "basename" : "Patient",
+    "basepath" : "http://hl7.org/fhir/R4/patient.html",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Patienten-Profil zur Übermittlung von angeforderten IDAT an die fTTP für den Clearing-Prozess.",
+    "descriptionlang" : {
+    },
+    "obligations" : false
+  },
+  "ModuleVersionFormat" : {
+    "index" : 17,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/ModuleVersionFormat",
+    "name" : "ModuleVersionFormat",
+    "title" : "Module Version Format",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-ModuleVersionFormat.html",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Extension",
+    "basename" : "Extension",
+    "basepath" : "http://hl7.org/fhir/R4/extensibility.html#Extension",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Versionierungsformat der Module einer Consent Domain, basierend auf Vorarbeiten der AG Einwilligungsmanagement des InteropForums",
+    "descriptionlang" : {
+    },
+    "obligations" : false,
+    "contexts" : [
+      {
+        "type" : "Element ID",
+        "expression" : "ResearchStudy"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "Organization"
+      }
+    ],
+    "extension-contexts" : ["Organization", "ResearchStudy", "multiple"]
+  },
+  "Patient" : {
+    "index" : 18,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/epix/Patient",
+    "name" : "Patient",
+    "title" : "Patient",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-Patient.html",
+    "kind" : "resource",
+    "type" : "Patient",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Patient",
+    "basename" : "Patient",
+    "basepath" : "http://hl7.org/fhir/R4/patient.html",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Patienten-Identität (Variante/Schreibweise) einer realen Person (vgl. auch MPI Eintrag, Person-Profil).",
+    "descriptionlang" : {
+    },
+    "obligations" : false
+  },
+  "PatientPseudonymized" : {
+    "index" : 19,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/fttp/PatientPseudonymized",
+    "name" : "PatientPseudonymized",
+    "title" : "Patient pseudonymisiert",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-PatientPseudonymized.html",
+    "kind" : "resource",
+    "type" : "Patient",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Patient",
+    "basename" : "Patient",
+    "basepath" : "http://hl7.org/fhir/R4/patient.html",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Patienten-Profil im Kontext der Pseudonymisierung.",
+    "descriptionlang" : {
+    },
+    "obligations" : false
+  },
+  "Person" : {
+    "index" : 20,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/epix/Person",
+    "name" : "Person",
+    "title" : "Person",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-Person.html",
+    "kind" : "resource",
+    "type" : "Person",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Person",
+    "basename" : "Person",
+    "basepath" : "http://hl7.org/fhir/R4/person.html",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Allgemeines Personen-Profil. Repräsentiert die reale Person (MPI Eintrag), mit beliebig vielen Varianten/Schreibweisen. Letztere werden als Patienten-Identitäten abgebildet (=> Patient-Profil). Die Referenz-Identität wird als aktuell korrekte Variante festgelegt und durch die Angabe von link.assurance='level4' repräsentiert. Es existiert immer genau 1 Link mit diesem Assurance-Level.",
+    "descriptionlang" : {
+    },
+    "obligations" : false
+  },
+  "PolicyVersionFormat" : {
+    "index" : 21,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/PolicyVersionFormat",
+    "name" : "PolicyVersionFormat",
+    "title" : "Policy Version Format",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-PolicyVersionFormat.html",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Extension",
+    "basename" : "Extension",
+    "basepath" : "http://hl7.org/fhir/R4/extensibility.html#Extension",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Versionierungsformat der Policies einer Consent Domain, basierend auf Vorarbeiten der AG Einwilligungsmanagement des InteropForums",
+    "descriptionlang" : {
+    },
+    "obligations" : false,
+    "contexts" : [
+      {
+        "type" : "Element ID",
+        "expression" : "ResearchStudy"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "Organization"
+      }
+    ],
+    "extension-contexts" : ["Organization", "ResearchStudy", "multiple"]
+  },
+  "Position" : {
+    "index" : 22,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/Position",
+    "name" : "Position",
+    "title" : "Position",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-Position.html",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Extension",
+    "basename" : "Extension",
+    "basepath" : "http://hl7.org/fhir/R4/extensibility.html#Extension",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Position (Ordinate) eines Items im Questionnaire. Im Kontext von FHIR ist diese Angabe redundant, wird aber dennoch mitgeführt",
+    "descriptionlang" : {
+    },
+    "obligations" : false,
+    "contexts" : [
+      {
+        "type" : "Element ID",
+        "expression" : "Questionnaire.item"
+      }
+    ],
+    "extension-contexts" : ["Questionnaire"]
+  },
+  "Property" : {
+    "index" : 23,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/Property",
+    "name" : "Property",
+    "title" : "Property Element",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-Property.html",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Extension",
+    "basename" : "Extension",
+    "basepath" : "http://hl7.org/fhir/R4/extensibility.html#Extension",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Key Value Property Element für Properties zur Individualisierung von Domains, Policies, Modules und Templates",
+    "descriptionlang" : {
+    },
+    "obligations" : false,
+    "contexts" : [
+      {
+        "type" : "Element ID",
+        "expression" : "ResearchStudy"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "Organization"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "ActivityDefinition"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "Questionnaire"
+      }
+    ],
+    "extension-contexts" : [
+      "ActivityDefinition",
+      "Organization",
+      "Questionnaire",
+      "ResearchStudy",
+      "multiple"
+    ]
+  },
+  "Provenance" : {
+    "index" : 24,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/Provenance",
+    "name" : "Provenance",
+    "title" : "Herkunftsinformationen und Signatur",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-Provenance.html",
+    "kind" : "resource",
+    "type" : "Provenance",
+    "base" : "http://fhir.de/ConsentManagement/StructureDefinition/Provenance",
+    "basename" : "ConsentManagementProvenance",
+    "basepath" : "https://simplifier.net/resolve?scope=de.einwilligungsmanagement@2.0.0&amp;canonical=http://fhir.de/ConsentManagement/StructureDefinition/Provenance",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Erweitertes Profil der Provenance (Arbeitsgruppe Einwilligungsmanagement) zur Abbildung aller relevanten Informationen für gICS über entsprechende Extensions.",
+    "descriptionlang" : {
+    },
+    "obligations" : false
+  },
+  "QuestionnaireLabel" : {
+    "index" : 25,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/QuestionnaireLabel",
+    "name" : "QuestionnaireLabel",
+    "title" : "Questionnaire Label",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-QuestionnaireLabel.html",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Extension",
+    "basename" : "Extension",
+    "basepath" : "http://hl7.org/fhir/R4/extensibility.html#Extension",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Label in einem Questionnaire",
+    "descriptionlang" : {
+    },
+    "obligations" : false,
+    "contexts" : [
+      {
+        "type" : "Element ID",
+        "expression" : "Questionnaire.item"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "Questionnaire"
+      }
+    ],
+    "extension-contexts" : ["Questionnaire"]
+  },
+  "ShortText" : {
+    "index" : 26,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/ShortText",
+    "name" : "ShortText",
+    "title" : "Short Text",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-ShortText.html",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Extension",
+    "basename" : "Extension",
+    "basepath" : "http://hl7.org/fhir/R4/extensibility.html#Extension",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Kurztext zum Item",
+    "descriptionlang" : {
+    },
+    "obligations" : false,
+    "contexts" : [
+      {
+        "type" : "Element ID",
+        "expression" : "Questionnaire.item"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "Questionnaire.item.item"
+      }
+    ],
+    "extension-contexts" : ["Questionnaire"]
+  },
+  "SignatureLocation" : {
+    "index" : 27,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/SignatureLocation",
+    "name" : "SignatureLocation",
+    "title" : "SignatureLocation",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-SignatureLocation.html",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Extension",
+    "basename" : "Extension",
+    "basepath" : "http://hl7.org/fhir/R4/extensibility.html#Extension",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Where the signature took place",
+    "descriptionlang" : {
+    },
+    "obligations" : false,
+    "contexts" : [
+      {
+        "type" : "Element ID",
+        "expression" : "Provenance.signature"
+      }
+    ],
+    "extension-contexts" : ["Provenance"]
+  },
+  "SupportedVersion" : {
+    "index" : 28,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/SupportedVersion",
+    "name" : "SupportedVersion",
+    "title" : "SupportedVersion",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-SupportedVersion.html",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Extension",
+    "basename" : "Extension",
+    "basepath" : "http://hl7.org/fhir/R4/extensibility.html#Extension",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "unterstüzte Version",
+    "descriptionlang" : {
+    },
+    "obligations" : false,
+    "contexts" : [
+      {
+        "type" : "Element ID",
+        "expression" : "Bundle.type"
+      }
+    ],
+    "extension-contexts" : ["Bundle"]
+  },
+  "TemplateVersionFormat" : {
+    "index" : 29,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/TemplateVersionFormat",
+    "name" : "TemplateVersionFormat",
+    "title" : "Template Version Format",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-TemplateVersionFormat.html",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Extension",
+    "basename" : "Extension",
+    "basepath" : "http://hl7.org/fhir/R4/extensibility.html#Extension",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Versionierungsformat der Templates einer Consent Domain, basierend auf Vorarbeiten der AG Einwilligungsmanagement des InteropForums",
+    "descriptionlang" : {
+    },
+    "obligations" : false,
+    "contexts" : [
+      {
+        "type" : "Element ID",
+        "expression" : "ResearchStudy"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "Organization"
+      }
+    ],
+    "extension-contexts" : ["Organization", "ResearchStudy", "multiple"]
+  },
+  "ValidFromProperty" : {
+    "index" : 30,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/ValidFromProperty",
+    "name" : "ValidFromProperty",
+    "title" : "ValidFromProperty",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-ValidFromProperty.html",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Extension",
+    "basename" : "Extension",
+    "basepath" : "http://hl7.org/fhir/R4/extensibility.html#Extension",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Specifies the point in time from which the domain is valid.",
+    "descriptionlang" : {
+    },
+    "obligations" : false,
+    "contexts" : [
+      {
+        "type" : "Element ID",
+        "expression" : "ResearchStudy"
+      },
+      {
+        "type" : "Element ID",
+        "expression" : "Organization"
+      }
+    ],
+    "extension-contexts" : ["Organization", "ResearchStudy", "multiple"]
+  },
+  "VersionLabel" : {
+    "index" : 31,
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/VersionLabel",
+    "name" : "VersionLabel",
+    "title" : "Version Label",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-VersionLabel.html",
+    "kind" : "complex-type",
+    "type" : "Extension",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Extension",
+    "basename" : "Extension",
+    "basepath" : "http://hl7.org/fhir/R4/extensibility.html#Extension",
+    "adl" : false,
+    "status" : "active",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Label für eine Zusatz-Version in einem Questionnaire",
+    "descriptionlang" : {
+    },
+    "obligations" : false,
+    "contexts" : [
+      {
+        "type" : "Element ID",
+        "expression" : "Questionnaire"
+      }
+    ],
+    "extension-contexts" : ["Questionnaire"]
+  },
+  "identifier-bloomfilter" : {
+    "index" : 32,
+    "url" : "https://ths-greifswald.de/fhir//StructureDefinition/identifier-bloomfilter",
+    "name" : "IdentifierBloomfilter",
+    "title" : "Identifier-Profil für die Abbildung einer Bloomfilters",
+    "uml" : false,
+    "titlelang" : {
+    },
+    "path" : "StructureDefinition-identifier-bloomfilter.html",
+    "kind" : "complex-type",
+    "type" : "Identifier",
+    "base" : "http://hl7.org/fhir/StructureDefinition/Identifier",
+    "basename" : "Identifier",
+    "basepath" : "http://hl7.org/fhir/R4/datatypes.html#Identifier",
+    "adl" : false,
+    "status" : "draft",
+    "date" : "Thu Jun 12 00:00:00 CEST 2025",
+    "abstract" : false,
+    "derivation" : "constraint",
+    "publisher" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "publisherlang" : {
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    },
+    "description" : "Identifier-Profil für die Abbildung einer Bloomfilters",
+    "descriptionlang" : {
+    },
+    "obligations" : false
+  }
+}

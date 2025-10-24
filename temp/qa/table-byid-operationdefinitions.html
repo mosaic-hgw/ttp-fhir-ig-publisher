@@ -1,0 +1,72 @@
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <title>table-byid-operationdefinitions</title>
+  <link rel="stylesheet" href="fhir.css"/>
+</head>
+<body>
+ <tr><td><a href="OperationDefinition-AddConsent.html">Add a consent related QuestionnaireResponse for a patient</a> </td><td><p>Nimmt die Einwilligungsinformationen einschließlich Nebeninformationen (Unterschrift, Scan) für einen (ggf. neuen) Patienten entgegen, um auf dieser Basis eine neue Einwilligung im gICS zu erzeugen. Liefert Bundle vom Typ &quot;collection&quot;. Das Bundle enthält die errechnete FHIR Consent-Resource, sowie alle für diesen spezifischen Consent relevanten Ressourcen (z.B. QuestionnaireComposed, QuestionnaireResponse, Provenance, Patient).</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-AddConsentOptOut.html">Add a consent related QuestionnaireResponse for a patient in an opt-out context</a> </td><td><p>Erstellt die Einwilligungsinformationen in einem Opt-Out-Kontext für einen (ggf. neuen) Patienten, um auf dieser Basis eine neue Einwilligung im gICS zu erzeugen. Liefert Bundle vom Typ &quot;collection&quot;. Das Bundle enthält die errechnete FHIR Consent-Resource.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-AddPatient.html">addPatient</a> </td><td><p>Fügt eine oder mehrere Patientenidentitäten hinzu.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-AddPossibleMatch.html">addPossibleMatch</a> </td><td><p>Fügt einen Match zu einem bestimmten MPI-Eintrag einer Domäne hinzu.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-AllConsentsForDomain.html">All consents for domain</a> </td><td><p>Liefert alle Consente einer spezifischen Einwilligungsdomaene. Die Rückgabe erfolgt als Bundle vom Typ &quot;collection&quot;. Das Bundle enthält je Consent jeweils ein Bundle mit allen für den spezifischen Consent relevanten Ressourcen (TemplateFrame, QuestionnaireComposed, QuestionnaireResponse, Provenance,Patient und i.a. DocumentReference). Details zu den verwendeten Profilen unterhttps://ig.fhir.de/einwilligungsmanagement/stable/Home.html</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-AllConsentsForPerson.html">All consents for person</a> </td><td><p>Liefert alle Consente einer Person einer spezifischen Einwilligungsdomaene. Die Rückgabe erfolgt als Bundle vom Typ &quot;collection&quot;. Das Bundle enthält je Consent einen Bundle-Entry, der alle für den spezifischen Consent relevanten Ressourcen (z.B. TemplateFrame, QuestionnaireComposed, QuestionnaireResponse, Provenance) enthält. Details zu den verwendeten Profilen unterhttps://ig.fhir.de/einwilligungsmanagement/stable/Home.html</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-AllConsentsForTemplate.html">All consents for template</a> </td><td><p>Liefert alle Consente eines spezifischen TemplateFrame unter Angabe des TemplateFrame-Identifiers (Vorlagenbezug) per POST-Request. Die Rückgabe erfolgt als Bundle vom Typ &quot;collection&quot;. Das Bundle enthält je Consent einen Bundle-Entry, der alle für den spezifischen Consent relevanten Ressourcen (z.B. TemplateFrame, QuestionnaireComposed, QuestionnaireResponse, Provenance) enthält. Details zu den verwendeten Profilen unterhttps://ig.fhir.de/einwilligungsmanagement/stable/Home.html</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-AllPolicyStatesForPerson.html">All policy states for person</a> </td><td><p>Liefert alle jemals unterzeichneten Policies einer Person einer spezifischen Einwilligungsdomaene. Die Rückgabe erfolgt als Bundle vom Typ &quot;collection&quot;. Das Bundle enthält ausschließlich Consent-Ressourcen zur Abbildung der Policies, d.h. je unterzeichneter Policy ist eine Consent-Ressource mit jeweils einer Policy (provision) enthalten.
+Es werden alle jemals von Patienten unterzeichneten Policies zurückgegeben (ConsentProvisionType: permit/deny). Policies mit gICS-internem Status UNKNOWN, NOT_ASKED, NOT_CHOSEN, WITHDRAWN, INVALIDATED, REFUSED oder EXPIRED werden mit ConsentProvisionType &quot;deny&quot; zurückgegeben.</p>
+<p>Sollen nur die jeweils neueste Policies angezeigt werden, ist clientseit eine Filterung anhand Datum, Policyversion etc. erforderlich oder alternativ die Operation currentPolicyStatesForPerson zu nutzen.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-AnonymizeOriginals.html">anonymizeOriginals</a> </td><td><p>Anonymisiert eine gegebene Liste von 1-n Originalwerten innerhalb der angegebenen Domäne. Dabei wird der Bezug von Originalwert und Pseudonym dauerhaft únd irreversibel gelöscht.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-AssignIdentity.html">assignIdentity</a> </td><td><p>Verschiebt die Zuordnung einer Identität zu einer Person (MPI-Eintrag) auf eine andere Person, um eine erkannte Dublette (Match Result) zu beheben.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-AssignIdentityByIdentifier.html">assignIdentityByIdentifier</a> </td><td><p>Verschiebt die Zuordnung einer Identität zu einer Person (MPI-Eintrag) auf eine andere Person. Selektionsparameter ist ein Identifier der Identität.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-CurrentConsentForPersonAndTemplate.html">Current consent for person and template</a> </td><td><p>Liefert den aktuellen Consent einer Person bezogen auf eine spezifische Einwilligungsvorlage (unter Angabe des TemplateFrame-Identifiers) per POST-Request. Aktuell bedeutet &lt;b&gt;&quot;höchste Version der Einwilligungsvorlage&quot; UND &quot;jüngstes Datum&quot;&lt;/b&gt;. Die Rückgabe erfolgt als Bundle vom Typ &quot;collection&quot;. Das Bundle enthält alle für den spezifischen Consent relevanten Ressourcen (z.B. TemplateFrame, QuestionnaireComposed, QuestionnaireResponse, Provenance). Details zu den verwendeten Profilen unterhttps://ig.fhir.de/einwilligungsmanagement/stable/Home.html</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-CurrentPolicyStatesForPerson.html">Current policy states for person</a> </td><td><p>Liefert die aktuellen, gültigen Policies einer Person einer spezifischen Einwilligungsdomaene (Status: permit, deny). Die Rückgabe erfolgt als Bundle vom Typ &quot;collection&quot;. Das Bundle enthält ausschließlich Consent-Ressourcen zur Abbildung der Policies, d.h. je unterzeichneter Policy ist eine Consent-Ressource mit jeweils einer Policy (provision) enthalten.</p>
+<p>Per default werden alle aktuell gültigen vom Patienten unterzeichneten Policies zurückgegeben (Accepted=Permit, Declined=Deny, Unknown=Deny). Sollen eingewilligte Policies mit Status &quot;Unknown&quot; ignoriert werden (mittels UNKNOWN können detailliertere Statusangaben wie UNKNOWN, NOT_ASKED, NOT_CHOSEN, WITHDRAWN, INVALIDATED, REFUSED und EXPIRED intern gruppiert werden) , kann dies parametrisiert werden (checkconsentconfig.unknownStateIsConsideredAsDecline=false).</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-DePseudonymize.html">dePseudonymize</a> </td><td><p>Abfrage je eines Originalwertes für eine Liste von 1-n Pseudonymen und eine spezifische Domäne.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-DeletePseudonyms.html">deletePseudonyms</a> </td><td>DeletePseudonyms</td></tr>
+ <tr><td><a href="OperationDefinition-GetAllConsentedIdsFor.html">Get all consented Identifiers for person and template</a> </td><td><p>Abruf aller Identifier eines bestimmten benannten Identifier-Typs (z.b. studyPsn) für eine bestimmte Policy (Coding) und Domäne. Zurück geliefert wird eine Liste von eingewilligten Identifiern in Bezug auf die spezifizierte Policy.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-InsertValuePseudonymPairs.html">insertValuePseudonymPairs</a> </td><td><p>Fügt ein Wertepaar bestehend aus Originalwert und Pseudonym in eine vorkonfigurierte Domäne ein, z.B. für die Migration von Bestandspseudonymen</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-IsConsented.html">Patient's consent status for a defined policy</a> </td><td><p>Liefert den Einwilligungsstatus eines Patienten für eine spezifische Policy per POST-Request. Die Rückgabe erfolgt als Parameters-Ressource.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-ProvidePatientData.html">providePatientData</a> </td><td><p>Identifizierende Daten (IDAT) werden für einen Clearing-Prozess an die föderierte Treuhandstelle (fTTP) übertragen. Die darin enthaltenen Attribute (z.B. Vorname, Nachname, usw.) dienen für ein konventionelles Record Linkage und werden danach in der fTTP unwiederbringlich gelöscht.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-Pseudonymize.html">pseudonymize</a> </td><td><p>Abfrage je eines Pseudonym-Wertes für eine gegebene Liste von 1-n Originalwerten und eine spezifische Domäne.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-PseudonymizeAllowCreate.html">pseudonymizeAllowCreate</a> </td><td><p>Generierung je eines Pseudonyms für eine Liste von Originalwerten und eine spezifische Domäne sofern es noch nicht vorhanden ist. Sofern die Zuordnung Originalwert und Domäne bereits bekannt ist, wird das zugeordnete vorhandene Pseudonym zurückgegeben.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-PseudonymizePatient.html">pseudonymizePatient</a> </td><td>PseudonymizePatient</td></tr>
+ <tr><td><a href="OperationDefinition-PseudonymizeSecondary.html">pseudonymize-secondary</a> </td><td><p>Erzeugung einer spezifischen Anzahl von Pseudonymen in einem vorhandenen Pseudonymisierungskontext bei gleichzeitiger Zuordnung zum übermittelten Originalwert.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-QueryPossibleMatches.html">queryPossibleMatches</a> </td><td><p>Gibt Matches zu einer Domäne oder zu einem bestimmten MPI-Eintrag aus.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-RemovePossibleMatches.html">removePossibleMatches</a> </td><td><p>Entfernt Matches aus einer Domäne.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-RequestPsnFromBfWorkflow.html">requestPsnFromBfWorkflow</a> </td><td><p>Personenregistrierung und Privacy-Preserving Record Linkage (PPRL) auf Basis von Bloomfiltern (BF) innerhalb eines Geltungsbereiches (Studie, Standort). Die Erzeugung eines standortspezifischen Pseudonyms erfolgt innerhalb der angegebenen Ziel-Domäne. Diese wird automatisch erzeugt, sofern noch nicht vorhanden. Die Rückgabe eines standortspezifischen Pseudonyms (z.B. DIZPseudonym) erfolgt als Parameter.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-RequestPsnWorkflow.html">requestPsnWorkflow</a> </td><td><p>Abfragen bzw. anlegen von Pseudonymen auf Basis eines vorkonfigurierten Pseudonymisierungsablaufs (Workflow) für einen gegebenen Geltungsbereich (Studie und Standort). Die Rückgabe der generierten standort- und studienspezifischen-Pseudonyme erfolgt als Parameter.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-RequestTasks.html">requestTasks</a> </td><td><p>Abruf offener Standort-Aufgaben (Tasks) von der föderierten Treuhandstelle (fTTP).</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-SetReferenceIdentity.html">setReferenceIdentity</a> </td><td><p>Ändert die Referenz-Identität einer vorhandenen Person (MPI-Eintrag), d.h. diejenigen Daten einer Person, die primäre Gültigkeit haben sollen.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-UpdateBf.html">updateBf</a> </td><td><p>Aktualisierung eines bestehenden Bloomfilters (z.B. bei geänderter Konfiguration oder vorheriger fehlerhafter Übermittlung) bezogen auf ein bereits bekanntes Pseudonym.</p>
+</td></tr>
+ <tr><td><a href="OperationDefinition-UpdatePatient.html">updatePatient</a> </td><td><p>Aktualisiert Patienten-Identitäten eines MPI-Eintrags.</p>
+</td></tr>
+</body>
+</html>

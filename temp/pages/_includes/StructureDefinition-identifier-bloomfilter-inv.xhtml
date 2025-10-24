@@ -1,0 +1,61 @@
+{% raw %}<h4>Constraints</h4>
+<table class="list presentation" data-fhir="generated-heirarchy">
+  <tr>
+    <td width="60">
+      <b>Id</b>
+    </td>
+    <td>
+      <b>Grade</b>
+    </td>
+    <td>
+      <b>Path(s)</b>
+    </td>
+    <td>
+      <b>Description</b>
+    </td>
+    <td>
+      <b>Expression</b>
+    </td>
+  </tr>
+  <tr>
+    <td>ele-1</td>
+    <td>error</td>
+    <td>
+      <b>**ALL** elements</b>
+    </td>
+    <td>All FHIR elements must have a @value or children</td>
+    <td>
+      <code>hasValue() or (children().count() &gt; id.count())</code>
+    </td>
+  </tr>
+  <tr>
+    <td>ext-1</td>
+    <td>error</td>
+    <td>
+      <b>**ALL** elements</b>
+    </td>
+    <td>Must have either extensions or value[x], not both</td>
+    <td>
+      <code>extension.exists() != value.exists()</code>
+    </td>
+  </tr>
+  <tr>
+    <td>per-1</td>
+    <td>error</td>
+    <td>Identifier.period</td>
+    <td>If present, start SHALL have a lower value than end</td>
+    <td>
+      <code>start.hasValue().not() or end.hasValue().not() or (start &lt;= end)</code>
+    </td>
+  </tr>
+  <tr>
+    <td>ref-1</td>
+    <td>error</td>
+    <td>Identifier.assigner</td>
+    <td>SHALL have a contained resource if a local reference is provided</td>
+    <td>
+      <code>reference.startsWith('#').not() or (reference.substring(1).trace('url') in %rootResource.contained.id.trace('ids'))</code>
+    </td>
+  </tr>
+</table>
+{% endraw %}

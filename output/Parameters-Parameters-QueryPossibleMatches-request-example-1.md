@@ -1,0 +1,26 @@
+# Resource Parameters-QueryPossibleMatches-request-example-1 (Parameters)
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "Parameters",
+  "id" : "Parameters-QueryPossibleMatches-request-example-1",
+  "parameter" : [
+    {
+      "name" : "domain",
+      "valueString" : "MIRACUM"
+    },
+    {
+      "name" : "mpiId",
+      "valueIdentifier" : {
+        "system" : "https://ths-greifswald.de/fhir/epix/identifier/MPI",
+        "value" : "1001000000066"
+      }
+    }
+  ]
+}
+
+```

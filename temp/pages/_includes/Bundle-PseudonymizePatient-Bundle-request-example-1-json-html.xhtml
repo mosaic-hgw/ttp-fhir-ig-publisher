@@ -1,0 +1,155 @@
+{% raw %}<pre class="json" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code class="language-json" style="white-space: pre; text-wrap: nowrap;">{
+  "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle">resourceType</a>" : "Bundle",
+  "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.id">id</a>" : "PseudonymizePatient-Bundle-request-example-1",
+  "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.type">type</a>" : "batch",
+  "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry">entry</a>" : [
+    {
+      "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters">resource</a>" : {
+        "<a href="http://hl7.org/fhir/R4/parameters.html">resourceType</a>" : "Parameters",
+        "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.id">id</a>" : "PseudonymizePatient-Bundle-request-example-1-Par1",
+        "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter">parameter</a>" : [
+          {
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "study",
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.value[x]">valueString</a>" : "MyStudy"
+          },
+          {
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "patient",
+            "<a href="http://hl7.org/fhir/R4/patient.html#Patient">resource</a>" : {
+              "<a href="http://hl7.org/fhir/R4/patient.html">resourceType</a>" : "Patient",
+              "<a href="http://hl7.org/fhir/R4/patient.html#Patient.id">id</a>" : "aaaaaaaa-8a1e-4442-af99-50abc27d6f52",
+              "<a href="http://hl7.org/fhir/R4/patient.html#Patient.meta">meta</a>" : {
+                "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
+                  <a href="StructureDefinition-Patient.html" style="color: Maroon">&#x1F517;</a> "https://ths-greifswald.de/fhir/StructureDefinition/epix/Patient"
+                ]
+              },
+              "<a href="http://hl7.org/fhir/R4/patient.html#Patient.identifier">identifier</a>" : [
+                {
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.type">type</a>" : {
+                    "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
+                      {
+                        "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+                        "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "MR"
+                      }
+                    ]
+                  },
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a>" : "http://my.fhir.domain.local/fhir/sid/patients",
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a>" : "1337"
+                },
+                {
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a>" : "http://fhir.de/sid/gkv/kvid-10",
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a>" : "A123456789"
+                },
+                {
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.type">type</a>" : {
+                    "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
+                      {
+                        "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "https://ths-greifswald.de/fhir/CodeSystem/epix/BloomfilterType",
+                        "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "A"
+                      }
+                    ]
+                  },
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a>" : "https://ths-greifswald.de/fhir/sid/epix/bloomfilter",
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a>" : "SWNoIGJpbiBlaW4gQmxvb21maWx0ZXIuIFZlcnNwcm9jaGVuLg=="
+                }
+              ]
+            }
+          },
+          {
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "context",
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.part">part</a>" : [
+              {
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "target",
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.value[x]">valueString</a>" : "MyStudy-Domain1"
+              },
+              {
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "count",
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.value[x]">valueInteger</a>" : 1
+              }
+            ]
+          },
+          {
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "context",
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.part">part</a>" : [
+              {
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "target",
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.value[x]">valueString</a>" : "MyStudy-Domain2"
+              },
+              {
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "count",
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.value[x]">valueInteger</a>" : 1
+              }
+            ]
+          }
+        ]
+      },
+      "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.request">request</a>" : {
+        "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.request.method">method</a>" : "POST",
+        "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.request.url">url</a>" : "$pseudonymizePatient"
+      }
+    },
+    {
+      "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters">resource</a>" : {
+        "<a href="http://hl7.org/fhir/R4/parameters.html">resourceType</a>" : "Parameters",
+        "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.id">id</a>" : "PseudonymizePatient-Bundle-request-example-1-Par2",
+        "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter">parameter</a>" : [
+          {
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "study",
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.value[x]">valueString</a>" : "MyStudy"
+          },
+          {
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "patient",
+            "<a href="http://hl7.org/fhir/R4/patient.html#Patient">resource</a>" : {
+              "<a href="http://hl7.org/fhir/R4/patient.html">resourceType</a>" : "Patient",
+              "<a href="http://hl7.org/fhir/R4/patient.html#Patient.id">id</a>" : "bbbbbbbb-e258-4471-9ac3-6dfdfac35a6e",
+              "<a href="http://hl7.org/fhir/R4/patient.html#Patient.meta">meta</a>" : {
+                "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
+                  <a href="StructureDefinition-Patient.html" style="color: Maroon">&#x1F517;</a> "https://ths-greifswald.de/fhir/StructureDefinition/epix/Patient"
+                ]
+              },
+              "<a href="http://hl7.org/fhir/R4/patient.html#Patient.identifier">identifier</a>" : [
+                {
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.type">type</a>" : {
+                    "<a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept#CodeableConcept.coding">coding</a>" : [
+                      {
+                        "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.system">system</a>" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+                        "<a href="http://hl7.org/fhir/R4/datatypes.html#Coding#Coding.code">code</a>" : "MR"
+                      }
+                    ]
+                  },
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a>" : "http://my.fhir.domain.local/fhir/sid/patients",
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a>" : "0815"
+                },
+                {
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a>" : "http://fhir.de/sid/gkv/kvid-10",
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a>" : "Z987654321"
+                }
+              ],
+              "<a href="http://hl7.org/fhir/R4/patient.html#Patient.name">name</a>" : [
+                {
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.family">family</a>" : "Hinterlist",
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#HumanName#HumanName.given">given</a>" : [
+                    "Herbert"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "context",
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.part">part</a>" : [
+              {
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "target",
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.value[x]">valueString</a>" : "NotMyStudy-Domain15"
+              }
+            ]
+          }
+        ]
+      },
+      "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.request">request</a>" : {
+        "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.request.method">method</a>" : "POST",
+        "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.request.url">url</a>" : "$pseudonymizePatient"
+      }
+    }
+  ]
+}</code></pre>
+{% endraw %}

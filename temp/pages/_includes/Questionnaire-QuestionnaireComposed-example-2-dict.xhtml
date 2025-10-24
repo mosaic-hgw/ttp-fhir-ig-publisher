@@ -1,0 +1,131 @@
+{% raw %}<div><p class="res-header-id"></p>
+<div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Last updated: 2021-01-07 20:35:13+0100; Language: de</p><p style="margin-bottom: 0px">Profile: <a href="https://simplifier.net/resolve?scope=de.einwilligungsmanagement@2.0.0&amp;canonical=http://fhir.de/ConsentManagement/StructureDefinition/QuestionnaireComposed">Consent Management Questionnaire Composed</a></p></div>
+<table class="dict" data-fhir="generated"><tr><td colspan="2" class="structure"><span class="self-link-parent"><a name="QuestionnaireComposed-example-2"> </a><img src="icon_q_root.gif" alt="icon"/> Questionnaire <b>QuestionnaireComposed-example-2</b></span></td></tr>
+<tr><td>URL</td>
+<td>https://ths-greifswald.de/fhir/gics/MII%7CPatienteneinwilligung+MII+%5Bmit+PDF%5D%7C1.6.d</td></tr>
+<tr><td>Version</td>
+<td>2025.1.0</td></tr>
+<tr><td>Name</td>
+<td>Patienteneinwilligung MII [mit PDF]</td></tr>
+<tr><td>Title</td>
+<td>&lt;h1&gt;Einwilligungserklärung&lt;/h1&gt;</td></tr>
+<tr><td>Derived From</td>
+<td>https://ths-greifswald.de/fhir/gics/MII%7CPatienteneinwilligung+MII+%5Bmit+PDF%5D%7C1.6.d</td></tr>
+<tr><td>Status</td>
+<td>active</td></tr>
+<tr><td>Publication Date</td>
+<td>2025-10-24T15:09:27+02:00</td></tr>
+<tr><td>Purpose</td>
+<td>Version 1.6d der MII Vorlage, Stand: 27.04.2020, allgemeine Version (PatDat,KKDat,BioMat) mit Platzhaltern  und den OIDs der ArtDecor Version von Dez 2020 gemäß http://art-decor.org/decor/services/RetrieveValueSet?id=2.16.840.1.113883.3.1937.7</td></tr>
+<tr><td>Code</td>
+<td><a href="https://loinc.org/59284-0">LOINC 59284-0</a>: Consent Document</td></tr>
+<tr><td colspan="2" class="structure"><span class="self-link-parent"><a name="item.header"> </a><img src="icon_q_item.png" alt="icon"/> Item <b>header</b></span></td></tr>
+<tr><td>Link Id</td>
+<td>header</td></tr>
+<tr><td>Text</td>
+<td>Einwilligung in die Nutzung von Patientendaten, [falls zutreffend: Krankenkassendaten und Biomaterialien (Gewebe und Körperflüssigkeiten)] für medizinische Forschungszwecke</td></tr>
+<tr><td>Type</td>
+<td>display</td></tr>
+<tr><td colspan="2" class="structure"><span class="self-link-parent"><a name="item.PATDAT_Intro|1.5"> </a><img src="icon_q_item.png" alt="icon"/> Item <b>PATDAT_Intro|1.5</b></span></td></tr>
+<tr><td>Link Id</td>
+<td>PATDAT_Intro|1.5</td></tr>
+<tr><td>Text</td>
+<td>1.1 die Verarbeitung und Nutzung meiner Patientendaten für die medizinische Forschung ausschließlich wie in der Patienteninformation beschrieben und mit getrennter Verwaltung des Namens und anderer direkt identifizierender Daten (Codierung). Unter der Adresse http://www.medizininformatik-initiative.de/datennutzung kann ich mich für einen E-Mail-Verteiler registrieren, der per E-Mail über alle neuen Studien, die mit den Patientendaten durchgeführt werden, vor deren Durchführung informiert (siehe Punkte 1.1, 1.2 und 1.3 der Patienteninformation).&amp;nbsp;1.2&amp;nbsp;die wissenschaftliche Analyse und Nutzung meiner codierten Patientendaten durch Dritte wie z.B. durch andere Universitäten/Institute/forschende Unternehmen; dies kann auch eine Weitergabe für Forschungsprojekte im Ausland umfassen, wenn in diesen europäisches Datenschutzrecht gilt oder die Europäische Kommission ein angemessenes Datenschutzniveau bestätigt hat. An einem etwaigen kommerziellen Nutzen aus der Forschung werde ich nicht beteiligt. Vor einer Weitergabe an Forscher außerhalb meiner behandelnden Einrichtung erfolgt zudem eine weitere Ersetzung des internen Kennzeichens durch eine neue Zeichenkombination.&amp;nbsp;1.3 die Möglichkeit einer Zusammenführung meiner Patientendaten mit Daten in Datenbanken anderer Forschungspartner. Voraussetzung ist, dass ich dieser Nutzung bei den entsprechenden Forschungspartnern auch zugestimmt habe.</td></tr>
+<tr><td>Type</td>
+<td>display</td></tr>
+<tr><td colspan="2" class="structure"><span class="self-link-parent"><a name="item.PATDAT_erheben_speichern_nutzen|1.5"> </a><img src="icon_q_item.png" alt="icon"/> Item <b>PATDAT_erheben_speichern_nutzen|1.5</b></span></td></tr>
+<tr><td>Link Id</td>
+<td>PATDAT_erheben_speichern_nutzen|1.5</td></tr>
+<tr><td>Type</td>
+<td>coding</td></tr>
+<tr><td>Required</td>
+<td>true</td></tr>
+<tr><td>Allowed Answers</td>
+<td><ul><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-ACCEPTED">ConsentStatus ACCEPTED</a>: ACCEPTED</li><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-DECLINED">ConsentStatus DECLINED</a>: DECLINED</li></ul></td></tr>
+<tr><td colspan="2" class="structure"><span class="self-link-parent"><a name="item.KKDAT_Intro|1.5"> </a><img src="icon_q_item.png" alt="icon"/> Item <b>KKDAT_Intro|1.5</b></span></td></tr>
+<tr><td>Link Id</td>
+<td>KKDAT_Intro|1.5</td></tr>
+<tr><td>Text</td>
+<td>Hiermit ermächtige ich meine Krankenkasse auf Anforderung durch [zuständige Stelle] Daten über von mir in Anspruch genommene ärztliche Leistungen in der ambulanten Versorgung und bei stationären Aufenthalten, über verordnete Heil- und Hilfsmittel sowie Arzneimittel und Angaben zum Bereich Pflege an [Name der behandelnden Einrichtung] sowie in der Patienteninformation beschrieben, zu übermitteln, und zwar:</td></tr>
+<tr><td>Type</td>
+<td>display</td></tr>
+<tr><td colspan="2" class="structure"><span class="self-link-parent"><a name="item.KKDAT_retrospektiv_uebertragen_speichern_nutzen|1.5"> </a><img src="icon_q_item.png" alt="icon"/> Item <b>KKDAT_retrospektiv_uebertragen_speichern_nutzen|1.5</b></span></td></tr>
+<tr><td>Link Id</td>
+<td>KKDAT_retrospektiv_uebertragen_speichern_nutzen|1.5</td></tr>
+<tr><td>Type</td>
+<td>coding</td></tr>
+<tr><td>Required</td>
+<td>false</td></tr>
+<tr><td>Allowed Answers</td>
+<td><ul><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-ACCEPTED">ConsentStatus ACCEPTED</a>: ACCEPTED</li><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-DECLINED">ConsentStatus DECLINED</a>: DECLINED</li><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-UNKNOWN">ConsentStatus UNKNOWN</a>: UNKNOWN</li><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-NOT_ASKED">ConsentStatus NOT_ASKED</a>: NOT ASKED</li><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-NOT_CHOSEN">ConsentStatus NOT_CHOSEN</a>: NOT CHOSEN</li><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-WITHDRAWN">ConsentStatus WITHDRAWN</a>: WITHDRAWN</li><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-INVALIDATED">ConsentStatus INVALIDATED</a>: INVALIDATED</li><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-REFUSED">ConsentStatus REFUSED</a>: REFUSED</li><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-EXPIRED">ConsentStatus EXPIRED</a>: EXPIRED</li></ul></td></tr>
+<tr><td colspan="2" class="structure"><span class="self-link-parent"><a name="item.KKDAT_prospektiv_uebertragen_speichern_nutzen|1.5"> </a><img src="icon_q_item.png" alt="icon"/> Item <b>KKDAT_prospektiv_uebertragen_speichern_nutzen|1.5</b></span></td></tr>
+<tr><td>Link Id</td>
+<td>KKDAT_prospektiv_uebertragen_speichern_nutzen|1.5</td></tr>
+<tr><td>Type</td>
+<td>coding</td></tr>
+<tr><td>Required</td>
+<td>false</td></tr>
+<tr><td>Allowed Answers</td>
+<td><ul><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-ACCEPTED">ConsentStatus ACCEPTED</a>: ACCEPTED</li><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-DECLINED">ConsentStatus DECLINED</a>: DECLINED</li></ul></td></tr>
+<tr><td colspan="2" class="structure"><span class="self-link-parent"><a name="item.BIOMAT_Intro|1.5"> </a><img src="icon_q_item.png" alt="icon"/> Item <b>BIOMAT_Intro|1.5</b></span></td></tr>
+<tr><td>Link Id</td>
+<td>BIOMAT_Intro|1.5</td></tr>
+<tr><td>Text</td>
+<td>3.1 die Lagerung und Verarbeitung meiner Biomaterialien in [der/dem Träger der Biobank(en) bzw. Archive] für medizinische Forschungszwecke ausschließlich wie in der Patienteninformation beschrieben und mit getrennter Verwaltung des Namens und anderer direkt identifizierender Daten (Codierung, siehe Punkte 3.1 bis 3.3 der Patienteninformation).&amp;nbsp;3.2 die wissenschaftliche Analyse meiner codierten Biomaterialien sowie deren Weitergabe und Nutzung durch Dritte z.B. Universitäten/Institute/forschende Unternehmen für genauer bestimmte und beantragte medizinische Forschungszwecke; dies kann auch eine Weitergabe für Forschungsprojekte im Ausland umfassen, wenn in diesen europäisches Datenschutzrecht gilt oder die Europäische Kommission ein angemessenes Datenschutzniveau bestätigt hat. Vor einer Weitergabe an Forscher außerhalb meiner behandelnden Einrichtung erfolgt zudem eine weitere Ersetzung des internen Kennzeichens durch eine neue Zeichenkombination.&amp;nbsp;Ebenso willige ich in die Möglichkeit einer Zusammenführung von Analyse-Daten meiner Biomaterialien mit Analyse-Daten in Datenbanken anderer Forschungspartner ein. Voraussetzung ist, dass ich dieser Nutzung bei den entsprechenden Forschungspartnern auch zugestimmt habe.&amp;nbsp;3.3 Das Eigentum an meinen Biomaterialien übertrage ich an [den/die/das Träger der Biobank(en) bzw. Archive].&amp;nbsp;Mein Recht, über die Verarbeitung meiner dem Biomaterial zu entnehmenden personenbezogenen Daten selbst zu bestimmen, bleibt von der Eigentumsübertragung unberührt (siehe Punkt 3.3 der Patienteninformation).</td></tr>
+<tr><td>Type</td>
+<td>display</td></tr>
+<tr><td colspan="2" class="structure"><span class="self-link-parent"><a name="item.BIOMAT_erheben_lagern_nutzen|1.5"> </a><img src="icon_q_item.png" alt="icon"/> Item <b>BIOMAT_erheben_lagern_nutzen|1.5</b></span></td></tr>
+<tr><td>Link Id</td>
+<td>BIOMAT_erheben_lagern_nutzen|1.5</td></tr>
+<tr><td>Type</td>
+<td>coding</td></tr>
+<tr><td>Required</td>
+<td>false</td></tr>
+<tr><td>Allowed Answers</td>
+<td><ul><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-ACCEPTED">ConsentStatus ACCEPTED</a>: ACCEPTED</li><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-DECLINED">ConsentStatus DECLINED</a>: DECLINED</li></ul></td></tr>
+<tr><td colspan="2" class="structure"><span class="self-link-parent"><a name="item.BIOMAT_Zusatzentnahme|1.5"> </a><img src="icon_q_item.png" alt="icon"/> Item <b>BIOMAT_Zusatzentnahme|1.5</b></span></td></tr>
+<tr><td>Link Id</td>
+<td>BIOMAT_Zusatzentnahme|1.5</td></tr>
+<tr><td>Type</td>
+<td>coding</td></tr>
+<tr><td>Required</td>
+<td>false</td></tr>
+<tr><td>Allowed Answers</td>
+<td><ul><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-ACCEPTED">ConsentStatus ACCEPTED</a>: ACCEPTED</li><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-DECLINED">ConsentStatus DECLINED</a>: DECLINED</li></ul></td></tr>
+<tr><td colspan="2" class="structure"><span class="self-link-parent"><a name="item.Rekontaktierung_Intro|1.5"> </a><img src="icon_q_item.png" alt="icon"/> Item <b>Rekontaktierung_Intro|1.5</b></span></td></tr>
+<tr><td>Link Id</td>
+<td>Rekontaktierung_Intro|1.5</td></tr>
+<tr><td>Type</td>
+<td>display</td></tr>
+<tr><td colspan="2" class="structure"><span class="self-link-parent"><a name="item.Rekontaktierung_Ergaenzungen|1.5"> </a><img src="icon_q_item.png" alt="icon"/> Item <b>Rekontaktierung_Ergaenzungen|1.5</b></span></td></tr>
+<tr><td>Link Id</td>
+<td>Rekontaktierung_Ergaenzungen|1.5</td></tr>
+<tr><td>Type</td>
+<td>coding</td></tr>
+<tr><td>Required</td>
+<td>false</td></tr>
+<tr><td>Allowed Answers</td>
+<td><ul><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-ACCEPTED">ConsentStatus ACCEPTED</a>: ACCEPTED</li><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-DECLINED">ConsentStatus DECLINED</a>: DECLINED</li></ul></td></tr>
+<tr><td colspan="2" class="structure"><span class="self-link-parent"><a name="item.Rekontaktierung_Zusatzbefund|1.5"> </a><img src="icon_q_item.png" alt="icon"/> Item <b>Rekontaktierung_Zusatzbefund|1.5</b></span></td></tr>
+<tr><td>Link Id</td>
+<td>Rekontaktierung_Zusatzbefund|1.5</td></tr>
+<tr><td>Type</td>
+<td>coding</td></tr>
+<tr><td>Required</td>
+<td>false</td></tr>
+<tr><td>Allowed Answers</td>
+<td><ul><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-ACCEPTED">ConsentStatus ACCEPTED</a>: ACCEPTED</li><li><a href="CodeSystem-ConsentStatusCS.html#ConsentStatusCS-DECLINED">ConsentStatus DECLINED</a>: DECLINED</li></ul></td></tr>
+<tr><td colspan="2" class="structure"><span class="self-link-parent"><a name="item.Geltungsdauer|1.5"> </a><img src="icon_q_item.png" alt="icon"/> Item <b>Geltungsdauer|1.5</b></span></td></tr>
+<tr><td>Link Id</td>
+<td>Geltungsdauer|1.5</td></tr>
+<tr><td>Text</td>
+<td>Meine Einwilligung in die Erhebung von Patientendaten [falls zutreffend: und in die Gewinnung von Biomaterialien] bei Aufenthalten [in der/im Name der behandelnden Einrichtung] gilt für einen Zeitraum von fünf Jahren ab meiner Einwilligungserklärung. Sollte ich nach Ablauf von fünf Jahren wieder im [Universitätsklinikum] vorstellig werden, kann ich erneut meine Einwilligung erteilen. Die Nutzung der von mir erhobenen Daten &amp;nbsp;[falls &amp;nbsp;zutreffend: &amp;nbsp;und &amp;nbsp;gewonnenen &amp;nbsp;Biomaterialien] &amp;nbsp;bleibt &amp;nbsp;über &amp;nbsp;diesen &amp;nbsp;Zeitraum &amp;nbsp;hinaus &amp;nbsp;zulässig (Punkt 5 der Patienteninformation).</td></tr>
+<tr><td>Type</td>
+<td>display</td></tr>
+<tr><td colspan="2" class="structure"><span class="self-link-parent"><a name="item.Widerrufsrecht|1.5"> </a><img src="icon_q_item.png" alt="icon"/> Item <b>Widerrufsrecht|1.5</b></span></td></tr>
+<tr><td>Link Id</td>
+<td>Widerrufsrecht|1.5</td></tr>
+<tr><td>Text</td>
+<td>Meine Einwilligung ist freiwillig!&amp;nbsp;Ich kann meine Einwilligung jederzeit ohne Angabe von Gründen bei [der/dem Name der behandelnden Einrichtung] vollständig oder in Teilen widerrufen, ohne dass mir irgendwelche Nachteile entstehen. &amp;nbsp;Beim Widerruf werden [falls zutreffend: die für die Forschung verbliebenen Biomaterialien und] die auf Grundlage dieser Einwilligung gespeicherten Daten [falls zutreffend: vernichtet bzw.] gelöscht oder anonymisiert, sofern dies gesetzlich zulässig ist. Daten aus bereits durchgeführten Analysen können nicht mehr entfernt werden (Punkt 6 der Patienteninformation).&amp;nbsp;Ich wurde über die Nutzung meiner Patientendaten [falls zutreffend:, Krankenkassendaten und Biomaterialien] sowie die damit verbundenen Risiken informiert und erteile im vorgenannten Rahmen meine Einwilligung. Ich hatte ausreichend Bedenkzeit und alle meine Fragen wurden zufriedenstellend beantwortet.&amp;nbsp;Ich wurde darüber informiert, dass ich ein Exemplar der Patienteninformation und eine Kopie der unterschriebenen Einwilligungserklärung erhalten werde.&amp;nbsp;</td></tr>
+<tr><td>Type</td>
+<td>display</td></tr></table></div>{% endraw %}

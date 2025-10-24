@@ -1,0 +1,3711 @@
+{
+  "ImplementationGuide/ths-greifswald.ttp-fhir-gw" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 0,
+    "source" : "/home/sl/devel/uni-greifswald/igpublisher_WORK_ttp-fhir-ig/fsh-generated/resources/ImplementationGuide-ths-greifswald.ttp-fhir-gw.json",
+    "sourceTail" : "ImplementationGuide-ths-greifswald.ttp-fhir-gw.json",
+    "path" : "index.html",
+    "url" : "https://ths-greifswald.de/fhir//ImplementationGuide/ths-greifswald.ttp-fhir-gw",
+    "version" : "2025.1.0",
+    "name" : "IGTTPFHIRGateway",
+    "date" : "2025-10-24T15:09:27+02:00",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    }
+  },
+  "ActivityDefinition/ConsentPolicy-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 1,
+    "source" : "fsh-generated/resources/ActivityDefinition-ConsentPolicy-example-1.json",
+    "sourceTail" : "ActivityDefinition-ConsentPolicy-example-1.json",
+    "path" : "ActivityDefinition-ConsentPolicy-example-1.html",
+    "url" : "https://ths-greifswald.de/fhir/ActivityDefinition/ConsentPolicy-example-1",
+    "version" : "2025.1.0",
+    "name" : "MDAT_erheben",
+    "title" : "Medizinische Daten erheben",
+    "titlelang" : {
+    },
+    "date" : "2025-10-24T15:09:27+02:00",
+    "description" : "Beispiel Consent Policy für die Erhebung medizinischer Daten im Rahmen eines Forschungsprojektes",
+    "descriptionlang" : {
+    },
+    "contexts" : "[d7a65ce8-2810-401a-b0db-70782a7b19a6](https://ths-greifswald.de/fhir//d7a65ce8-2810-401a-b0db-70782a7b19a6)",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    }
+  },
+  "ActivityDefinition/ConsentPolicy-example-2" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 2,
+    "source" : "fsh-generated/resources/ActivityDefinition-ConsentPolicy-example-2.json",
+    "sourceTail" : "ActivityDefinition-ConsentPolicy-example-2.json",
+    "path" : "ActivityDefinition-ConsentPolicy-example-2.html",
+    "url" : "https://ths-greifswald.de/fhir/ActivityDefinition/ConsentPolicy-example-2",
+    "version" : "2025.1.0",
+    "name" : "MDAT_wissenschaftlich_nutzen_EU_DSGVO_NIVEAU",
+    "title" : "Medizinische Daten nutzen",
+    "titlelang" : {
+    },
+    "date" : "2025-10-24T15:09:27+02:00",
+    "description" : "Beispiel Consent Policy für die Nutzung medizinischer Daten im Rahmen eines Forschungsprojektes",
+    "descriptionlang" : {
+    },
+    "contexts" : "[d7a65ce8-2810-401a-b0db-70782a7b19a6](https://ths-greifswald.de/fhir//d7a65ce8-2810-401a-b0db-70782a7b19a6)",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    }
+  },
+  "ActivityDefinition/ConsentPolicy-example-3" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 3,
+    "source" : "fsh-generated/resources/ActivityDefinition-ConsentPolicy-example-3.json",
+    "sourceTail" : "ActivityDefinition-ConsentPolicy-example-3.json",
+    "path" : "ActivityDefinition-ConsentPolicy-example-3.html",
+    "url" : "https://ths-greifswald.de/fhir/ActivityDefinition/ConsentPolicy-example-3",
+    "version" : "2025.1.0",
+    "name" : "MDAT_speichern_verarbeiten",
+    "title" : "Medizinische Daten speichern",
+    "titlelang" : {
+    },
+    "date" : "2025-10-24T15:09:27+02:00",
+    "description" : "Beispiel Consent Policy für die Speicherung medizinischer Daten im Rahmen eines Forschungsprojektes",
+    "descriptionlang" : {
+    },
+    "contexts" : "[d7a65ce8-2810-401a-b0db-70782a7b19a6](https://ths-greifswald.de/fhir//d7a65ce8-2810-401a-b0db-70782a7b19a6)",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    }
+  },
+  "Bundle/AddConsent-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 4,
+    "source" : "fsh-generated/resources/Bundle-AddConsent-response-example-1.json",
+    "sourceTail" : "Bundle-AddConsent-response-example-1.json",
+    "path" : "Bundle-AddConsent-response-example-1.html"
+  },
+  "Bundle/AddConsentOptOut-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 5,
+    "source" : "fsh-generated/resources/Bundle-AddConsentOptOut-response-example-1.json",
+    "sourceTail" : "Bundle-AddConsentOptOut-response-example-1.json",
+    "path" : "Bundle-AddConsentOptOut-response-example-1.html"
+  },
+  "Bundle/AllConsentsForDomain-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 6,
+    "source" : "fsh-generated/resources/Bundle-AllConsentsForDomain-response-example-1.json",
+    "sourceTail" : "Bundle-AllConsentsForDomain-response-example-1.json",
+    "path" : "Bundle-AllConsentsForDomain-response-example-1.html"
+  },
+  "Bundle/AllConsentsForPerson-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 7,
+    "source" : "fsh-generated/resources/Bundle-AllConsentsForPerson-response-example-1.json",
+    "sourceTail" : "Bundle-AllConsentsForPerson-response-example-1.json",
+    "path" : "Bundle-AllConsentsForPerson-response-example-1.html"
+  },
+  "Bundle/AllConsentsForTemplate-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 8,
+    "source" : "fsh-generated/resources/Bundle-AllConsentsForTemplate-response-example-1.json",
+    "sourceTail" : "Bundle-AllConsentsForTemplate-response-example-1.json",
+    "path" : "Bundle-AllConsentsForTemplate-response-example-1.html"
+  },
+  "Bundle/AllPolicyStatesForPerson-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 9,
+    "source" : "fsh-generated/resources/Bundle-AllPolicyStatesForPerson-response-example-1.json",
+    "sourceTail" : "Bundle-AllPolicyStatesForPerson-response-example-1.json",
+    "path" : "Bundle-AllPolicyStatesForPerson-response-example-1.html"
+  },
+  "Bundle/Consent-Bundle-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 10,
+    "source" : "fsh-generated/resources/Bundle-Consent-Bundle-example-1.json",
+    "sourceTail" : "Bundle-Consent-Bundle-example-1.json",
+    "path" : "Bundle-Consent-Bundle-example-1.html"
+  },
+  "Bundle/CurrentPolicyStatesForPerson-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 11,
+    "source" : "fsh-generated/resources/Bundle-CurrentPolicyStatesForPerson-response-example-1.json",
+    "sourceTail" : "Bundle-CurrentPolicyStatesForPerson-response-example-1.json",
+    "path" : "Bundle-CurrentPolicyStatesForPerson-response-example-1.html"
+  },
+  "Bundle/PseudonymizePatient-Bundle-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 12,
+    "source" : "fsh-generated/resources/Bundle-PseudonymizePatient-Bundle-request-example-1.json",
+    "sourceTail" : "Bundle-PseudonymizePatient-Bundle-request-example-1.json",
+    "path" : "Bundle-PseudonymizePatient-Bundle-request-example-1.html"
+  },
+  "Bundle/PseudonymizePatient-Bundle-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 13,
+    "source" : "fsh-generated/resources/Bundle-PseudonymizePatient-Bundle-response-example-1.json",
+    "sourceTail" : "Bundle-PseudonymizePatient-Bundle-response-example-1.json",
+    "path" : "Bundle-PseudonymizePatient-Bundle-response-example-1.html"
+  },
+  "Bundle/example-Batch-provideCD" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 14,
+    "source" : "fsh-generated/resources/Bundle-example-Batch-provideCD.json",
+    "sourceTail" : "Bundle-example-Batch-provideCD.json",
+    "path" : "Bundle-example-Batch-provideCD.html"
+  },
+  "Bundle/example-Batch-verify-consent-state" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 15,
+    "source" : "fsh-generated/resources/Bundle-example-Batch-verify-consent-state.json",
+    "sourceTail" : "Bundle-example-Batch-verify-consent-state.json",
+    "path" : "Bundle-example-Batch-verify-consent-state.html"
+  },
+  "Bundle/example-BatchResponse-provideCD" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 16,
+    "source" : "fsh-generated/resources/Bundle-example-BatchResponse-provideCD.json",
+    "sourceTail" : "Bundle-example-BatchResponse-provideCD.json",
+    "path" : "Bundle-example-BatchResponse-provideCD.html"
+  },
+  "Bundle/example-BatchResponse-verify-consent-state" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 17,
+    "source" : "fsh-generated/resources/Bundle-example-BatchResponse-verify-consent-state.json",
+    "sourceTail" : "Bundle-example-BatchResponse-verify-consent-state.json",
+    "path" : "Bundle-example-BatchResponse-verify-consent-state.html"
+  },
+  "CodeSystem/BloomfilterTypeCS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 18,
+    "source" : "fsh-generated/resources/CodeSystem-BloomfilterTypeCS.json",
+    "sourceTail" : "CodeSystem-BloomfilterTypeCS.json",
+    "content" : "complete",
+    "path" : "CodeSystem-BloomfilterTypeCS.html",
+    "url" : "https://ths-greifswald.de/fhir/CodeSystem/epix/BloomfilterType",
+    "version" : "2025.1.0",
+    "name" : "BloomfilterType",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Types of Bloomfilters.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "CodeSystem/ConsentComponentTypeCS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 19,
+    "source" : "fsh-generated/resources/CodeSystem-ConsentComponentTypeCS.json",
+    "sourceTail" : "CodeSystem-ConsentComponentTypeCS.json",
+    "content" : "complete",
+    "path" : "CodeSystem-ConsentComponentTypeCS.html",
+    "url" : "https://ths-greifswald.de/fhir/CodeSystem/gics/ConsentComponentType",
+    "version" : "2025.1.0",
+    "name" : "ConsentComponentType",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Typen der für gICS relevanten Consent-Componenten zur Unterscheidung als Suchkriterium",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "CodeSystem/ConsentPolicyActionCS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 20,
+    "source" : "fsh-generated/resources/CodeSystem-ConsentPolicyActionCS.json",
+    "sourceTail" : "CodeSystem-ConsentPolicyActionCS.json",
+    "content" : "complete",
+    "path" : "CodeSystem-ConsentPolicyActionCS.html",
+    "url" : "https://ths-greifswald.de/fhir/CodeSystem/gics/ConsentPolicyAction",
+    "version" : "2025.1.0",
+    "name" : "ConsentPolicyAction",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Extensible description of the permissible (data processing-) action resulting from consented module or policy.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Second axis 'action' of the 'Semantic Consent Code (SCC)' for use as Consent.provision.action",
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "CodeSystem/ConsentPolicyActorCS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 21,
+    "source" : "fsh-generated/resources/CodeSystem-ConsentPolicyActorCS.json",
+    "sourceTail" : "CodeSystem-ConsentPolicyActorCS.json",
+    "content" : "complete",
+    "path" : "CodeSystem-ConsentPolicyActorCS.html",
+    "url" : "https://ths-greifswald.de/fhir/CodeSystem/gics/ConsentPolicyActor",
+    "version" : "2025.1.0",
+    "name" : "ConsentPolicyActor",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Expandable categorisation of consumer/requestor of a consent enforcement request  related to a specific consent component (e.g. policy or module)",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Axis 'actor' of the 'Semantic Consent Code (SCC)' for optional use",
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "CodeSystem/ConsentPolicyClassCS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 22,
+    "source" : "fsh-generated/resources/CodeSystem-ConsentPolicyClassCS.json",
+    "sourceTail" : "CodeSystem-ConsentPolicyClassCS.json",
+    "content" : "complete",
+    "path" : "CodeSystem-ConsentPolicyClassCS.html",
+    "url" : "https://ths-greifswald.de/fhir/CodeSystem/gics/ConsentPolicyClass",
+    "version" : "2025.1.0",
+    "name" : "ConsentPolicyClass",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Extensible description of the application perspective of a ConsentPolicy (e.g. selected data view 'IDAT')",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "First axis 'Class' of the 'Semantic Consent Code (SCC)' for use as Consent.provision.class",
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "CodeSystem/ConsentPolicyPurposeCS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 23,
+    "source" : "fsh-generated/resources/CodeSystem-ConsentPolicyPurposeCS.json",
+    "sourceTail" : "CodeSystem-ConsentPolicyPurposeCS.json",
+    "content" : "complete",
+    "path" : "CodeSystem-ConsentPolicyPurposeCS.html",
+    "url" : "https://ths-greifswald.de/fhir/CodeSystem/gics/ConsentPolicyPurpose",
+    "version" : "2025.1.0",
+    "name" : "ConsentPolicyPurpose",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Expandable specification of the application context and/or scope of a consent policy or module",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Third axis 'purpose' of the 'Semantic Consent Code (SCC)' for use as Consent.provision.purpose",
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "CodeSystem/ConsentStatusCS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 24,
+    "source" : "fsh-generated/resources/CodeSystem-ConsentStatusCS.json",
+    "sourceTail" : "CodeSystem-ConsentStatusCS.json",
+    "content" : "complete",
+    "path" : "CodeSystem-ConsentStatusCS.html",
+    "url" : "https://ths-greifswald.de/fhir/CodeSystem/gics/ConsentStatus",
+    "version" : "2025.1.0",
+    "name" : "ConsentStatus",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : " consent states are used to depict the participant’s will. Therefore, documentation should allow different status values. Further details from https://doi.org/10.1186/s12967-020-02457-y",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "CodeSystem/DesignationUseCS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 25,
+    "source" : "fsh-generated/resources/CodeSystem-DesignationUseCS.json",
+    "sourceTail" : "CodeSystem-DesignationUseCS.json",
+    "content" : "complete",
+    "path" : "CodeSystem-DesignationUseCS.html",
+    "url" : "https://ths-greifswald.de/fhir/CodeSystem/gics/DesignationUse",
+    "version" : "2025.1.0",
+    "name" : "DesignationUse",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Use codes (contexts) for terminology designations",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "CodeSystem/IdMatchingTypeCS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 26,
+    "source" : "fsh-generated/resources/CodeSystem-IdMatchingTypeCS.json",
+    "sourceTail" : "CodeSystem-IdMatchingTypeCS.json",
+    "content" : "complete",
+    "path" : "CodeSystem-IdMatchingTypeCS.html",
+    "url" : "https://ths-greifswald.de/fhir/CodeSystem/gics/IdMatchingType",
+    "version" : "2025.1.0",
+    "name" : "IdMatchingType",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "ID matching types used in consent management",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "CodeSystem/IdatElementsCS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 27,
+    "source" : "fsh-generated/resources/CodeSystem-IdatElementsCS.json",
+    "sourceTail" : "CodeSystem-IdatElementsCS.json",
+    "content" : "complete",
+    "path" : "CodeSystem-IdatElementsCS.html",
+    "url" : "https://ths-greifswald.de/fhir/CodeSystem/dispatcher/IdatElements",
+    "version" : "2025.1.0",
+    "name" : "IdatElements",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Element names for use in $requestTasks operation.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "CodeSystem/MatchStatusCS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 28,
+    "source" : "fsh-generated/resources/CodeSystem-MatchStatusCS.json",
+    "sourceTail" : "CodeSystem-MatchStatusCS.json",
+    "content" : "complete",
+    "path" : "CodeSystem-MatchStatusCS.html",
+    "url" : "https://ths-greifswald.de/fhir/CodeSystem/epix/MatchStatus",
+    "version" : "2025.1.0",
+    "name" : "MatchStatus",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Possible match statuses in the context of adding patient identities.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "CodeSystem/PolicyCS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 29,
+    "source" : "fsh-generated/resources/CodeSystem-PolicyCS.json",
+    "sourceTail" : "CodeSystem-PolicyCS.json",
+    "content" : "complete",
+    "path" : "CodeSystem-PolicyCS.html",
+    "url" : "https://ths-greifswald.de/fhir/CodeSystem/gics/Policy",
+    "version" : "2025.1.0",
+    "name" : "Policy",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Policies used in consent management",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "CodeSystem/SaveActionCS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 30,
+    "source" : "fsh-generated/resources/CodeSystem-SaveActionCS.json",
+    "sourceTail" : "CodeSystem-SaveActionCS.json",
+    "content" : "complete",
+    "path" : "CodeSystem-SaveActionCS.html",
+    "url" : "https://ths-greifswald.de/fhir/CodeSystem/epix/SaveAction",
+    "version" : "2025.1.0",
+    "name" : "SaveAction",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Possible save actions in the context of adding patient identities.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "Consent/Consent-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 31,
+    "source" : "fsh-generated/resources/Consent-Consent-example-1.json",
+    "sourceTail" : "Consent-Consent-example-1.json",
+    "path" : "Consent-Consent-example-1.html",
+    "status" : {
+      "class" : "colsi"
+    }
+  },
+  "Consent/Consent-example-2" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 32,
+    "source" : "fsh-generated/resources/Consent-Consent-example-2.json",
+    "sourceTail" : "Consent-Consent-example-2.json",
+    "path" : "Consent-Consent-example-2.html",
+    "status" : {
+      "class" : "colsi"
+    }
+  },
+  "Consent/Consent-example-3" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 33,
+    "source" : "fsh-generated/resources/Consent-Consent-example-3.json",
+    "sourceTail" : "Consent-Consent-example-3.json",
+    "path" : "Consent-Consent-example-3.html",
+    "status" : {
+      "class" : "colsi"
+    }
+  },
+  "OperationDefinition/AddConsent" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 34,
+    "source" : "fsh-generated/resources/OperationDefinition-AddConsent.json",
+    "sourceTail" : "OperationDefinition-AddConsent.json",
+    "path" : "OperationDefinition-AddConsent.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/gics/addConsent",
+    "version" : "2025.1.0",
+    "name" : "AddConsent",
+    "title" : "Add a consent related QuestionnaireResponse for a patient",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Nimmt die Einwilligungsinformationen einschließlich Nebeninformationen (Unterschrift, Scan) für einen (ggf. neuen) Patienten entgegen, um auf dieser Basis eine neue Einwilligung im gICS zu erzeugen. Liefert Bundle vom Typ \"collection\". Das Bundle enthält die errechnete FHIR Consent-Resource, sowie alle für diesen spezifischen Consent relevanten Ressourcen (z.B. QuestionnaireComposed, QuestionnaireResponse, Provenance, Patient).",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Teil des FHIR Gateway für gICS. Weitere Infos unter https://ths-greifswald.de/gics"
+  },
+  "OperationDefinition/AddConsentOptOut" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 35,
+    "source" : "fsh-generated/resources/OperationDefinition-AddConsentOptOut.json",
+    "sourceTail" : "OperationDefinition-AddConsentOptOut.json",
+    "path" : "OperationDefinition-AddConsentOptOut.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/gics/addConsentOptOut",
+    "version" : "2025.1.0",
+    "name" : "AddConsentOptOut",
+    "title" : "Add a consent related QuestionnaireResponse for a patient in an opt-out context",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Erstellt die Einwilligungsinformationen in einem Opt-Out-Kontext für einen (ggf. neuen) Patienten, um auf dieser Basis eine neue Einwilligung im gICS zu erzeugen. Liefert Bundle vom Typ \"collection\". Das Bundle enthält die errechnete FHIR Consent-Resource.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Teil des FHIR Gateway für gICS. Weitere Infos unter https://ths-greifswald.de/gics"
+  },
+  "OperationDefinition/AddPatient" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 36,
+    "source" : "fsh-generated/resources/OperationDefinition-AddPatient.json",
+    "sourceTail" : "OperationDefinition-AddPatient.json",
+    "path" : "OperationDefinition-AddPatient.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/epix/AddPatient",
+    "version" : "2025.1.0",
+    "name" : "AddPatient",
+    "title" : "addPatient",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Fügt eine oder mehrere Patientenidentitäten hinzu.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsd",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Draft"
+    }
+  },
+  "OperationDefinition/AddPossibleMatch" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 37,
+    "source" : "fsh-generated/resources/OperationDefinition-AddPossibleMatch.json",
+    "sourceTail" : "OperationDefinition-AddPossibleMatch.json",
+    "path" : "OperationDefinition-AddPossibleMatch.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/epix/AddPossibleMatch",
+    "version" : "2025.1.0",
+    "name" : "AddPossibleMatch",
+    "title" : "addPossibleMatch",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Fügt einen Match zu einem bestimmten MPI-Eintrag einer Domäne hinzu.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsd",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Draft"
+    }
+  },
+  "OperationDefinition/AllConsentsForDomain" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 38,
+    "source" : "fsh-generated/resources/OperationDefinition-AllConsentsForDomain.json",
+    "sourceTail" : "OperationDefinition-AllConsentsForDomain.json",
+    "path" : "OperationDefinition-AllConsentsForDomain.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/gics/allConsentsForDomain",
+    "version" : "2025.1.0",
+    "name" : "AllConsentsForDomain",
+    "title" : "All consents for domain",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Liefert alle Consente einer spezifischen Einwilligungsdomaene. Die Rückgabe erfolgt als Bundle vom Typ \"collection\". Das Bundle enthält je Consent jeweils ein Bundle mit allen für den spezifischen Consent relevanten Ressourcen (TemplateFrame, QuestionnaireComposed, QuestionnaireResponse, Provenance,Patient und i.a. DocumentReference). Details zu den verwendeten Profilen unterhttps://ig.fhir.de/einwilligungsmanagement/stable/Home.html",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Teil des FHIR Gateway für gICS. Weitere Infos unter https://ths-greifswald.de/gics"
+  },
+  "OperationDefinition/AllConsentsForPerson" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 39,
+    "source" : "fsh-generated/resources/OperationDefinition-AllConsentsForPerson.json",
+    "sourceTail" : "OperationDefinition-AllConsentsForPerson.json",
+    "path" : "OperationDefinition-AllConsentsForPerson.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/gics/allConsentsForPerson",
+    "version" : "2025.1.0",
+    "name" : "AllConsentsForPerson",
+    "title" : "All consents for person",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Liefert alle Consente einer Person einer spezifischen Einwilligungsdomaene. Die Rückgabe erfolgt als Bundle vom Typ \"collection\". Das Bundle enthält je Consent einen Bundle-Entry, der alle für den spezifischen Consent relevanten Ressourcen (z.B. TemplateFrame, QuestionnaireComposed, QuestionnaireResponse, Provenance) enthält. Details zu den verwendeten Profilen unterhttps://ig.fhir.de/einwilligungsmanagement/stable/Home.html",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Teil des FHIR Gateway für gICS. Weitere Infos unter https://ths-greifswald.de/gics"
+  },
+  "OperationDefinition/AllConsentsForTemplate" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 40,
+    "source" : "fsh-generated/resources/OperationDefinition-AllConsentsForTemplate.json",
+    "sourceTail" : "OperationDefinition-AllConsentsForTemplate.json",
+    "path" : "OperationDefinition-AllConsentsForTemplate.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/gics/allConsentsForTemplate",
+    "version" : "2025.1.0",
+    "name" : "AllConsentsForTemplate",
+    "title" : "All consents for template",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Liefert alle Consente eines spezifischen TemplateFrame unter Angabe des TemplateFrame-Identifiers (Vorlagenbezug) per POST-Request. Die Rückgabe erfolgt als Bundle vom Typ \"collection\". Das Bundle enthält je Consent einen Bundle-Entry, der alle für den spezifischen Consent relevanten Ressourcen (z.B. TemplateFrame, QuestionnaireComposed, QuestionnaireResponse, Provenance) enthält. Details zu den verwendeten Profilen unterhttps://ig.fhir.de/einwilligungsmanagement/stable/Home.html",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Teil des FHIR Gateway für gICS. Weitere Infos unter https://ths-greifswald.de/gics"
+  },
+  "OperationDefinition/AllPolicyStatesForPerson" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 41,
+    "source" : "fsh-generated/resources/OperationDefinition-AllPolicyStatesForPerson.json",
+    "sourceTail" : "OperationDefinition-AllPolicyStatesForPerson.json",
+    "path" : "OperationDefinition-AllPolicyStatesForPerson.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/gics/allPolicyStatesForPerson",
+    "version" : "2025.1.0",
+    "name" : "AllPolicyStatesForPerson",
+    "title" : "All policy states for person",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Liefert alle jemals unterzeichneten Policies einer Person einer spezifischen Einwilligungsdomaene. Die Rückgabe erfolgt als Bundle vom Typ \"collection\". Das Bundle enthält ausschließlich Consent-Ressourcen zur Abbildung der Policies, d.h. je unterzeichneter Policy ist eine Consent-Ressource mit jeweils einer Policy (provision) enthalten.\r\nEs werden alle jemals von Patienten unterzeichneten Policies zurückgegeben (ConsentProvisionType: permit/deny). Policies mit gICS-internem Status UNKNOWN, NOT_ASKED, NOT_CHOSEN, WITHDRAWN, INVALIDATED, REFUSED oder EXPIRED werden mit ConsentProvisionType \"deny\" zurückgegeben.\r\n\r\nSollen nur die jeweils neueste Policies angezeigt werden, ist clientseit eine Filterung anhand Datum, Policyversion etc. erforderlich oder alternativ die Operation currentPolicyStatesForPerson zu nutzen.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Teil des FHIR Gateway für gICS. Weitere Infos unter https://ths-greifswald.de/gics"
+  },
+  "OperationDefinition/AnonymizeOriginals" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 42,
+    "source" : "fsh-generated/resources/OperationDefinition-AnonymizeOriginals.json",
+    "sourceTail" : "OperationDefinition-AnonymizeOriginals.json",
+    "path" : "OperationDefinition-AnonymizeOriginals.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/gpas/anonymizeOriginals",
+    "version" : "2025.1.0",
+    "name" : "AnonymizeOriginals",
+    "title" : "anonymizeOriginals",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Anonymisiert eine gegebene Liste von 1-n Originalwerten innerhalb der angegebenen Domäne. Dabei wird der Bezug von Originalwert und Pseudonym dauerhaft únd irreversibel gelöscht.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    }
+  },
+  "OperationDefinition/AssignIdentity" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 43,
+    "source" : "fsh-generated/resources/OperationDefinition-AssignIdentity.json",
+    "sourceTail" : "OperationDefinition-AssignIdentity.json",
+    "path" : "OperationDefinition-AssignIdentity.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/epix/AssignIdentity",
+    "version" : "2025.1.0",
+    "name" : "AssignIdentity",
+    "title" : "assignIdentity",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Verschiebt die Zuordnung einer Identität zu einer Person (MPI-Eintrag) auf eine andere Person, um eine erkannte Dublette (Match Result) zu beheben.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsd",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Draft"
+    }
+  },
+  "OperationDefinition/AssignIdentityByIdentifier" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 44,
+    "source" : "fsh-generated/resources/OperationDefinition-AssignIdentityByIdentifier.json",
+    "sourceTail" : "OperationDefinition-AssignIdentityByIdentifier.json",
+    "path" : "OperationDefinition-AssignIdentityByIdentifier.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/epix/AssignIdentityByIdentifier",
+    "version" : "2025.1.0",
+    "name" : "AssignIdentityByIdentifier",
+    "title" : "assignIdentityByIdentifier",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Verschiebt die Zuordnung einer Identität zu einer Person (MPI-Eintrag) auf eine andere Person. Selektionsparameter ist ein Identifier der Identität.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsd",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Draft"
+    }
+  },
+  "OperationDefinition/CurrentConsentForPersonAndTemplate" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 45,
+    "source" : "fsh-generated/resources/OperationDefinition-CurrentConsentForPersonAndTemplate.json",
+    "sourceTail" : "OperationDefinition-CurrentConsentForPersonAndTemplate.json",
+    "path" : "OperationDefinition-CurrentConsentForPersonAndTemplate.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/gics/currentConsentForPersonAndTemplate",
+    "version" : "2025.1.0",
+    "name" : "CurrentConsentForPersonAndTemplate",
+    "title" : "Current consent for person and template",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Liefert den aktuellen Consent einer Person bezogen auf eine spezifische Einwilligungsvorlage (unter Angabe des TemplateFrame-Identifiers) per POST-Request. Aktuell bedeutet <b>\"höchste Version der Einwilligungsvorlage\" UND \"jüngstes Datum\"</b>. Die Rückgabe erfolgt als Bundle vom Typ \"collection\". Das Bundle enthält alle für den spezifischen Consent relevanten Ressourcen (z.B. TemplateFrame, QuestionnaireComposed, QuestionnaireResponse, Provenance). Details zu den verwendeten Profilen unterhttps://ig.fhir.de/einwilligungsmanagement/stable/Home.html",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Teil des FHIR Gateway für gICS. Weitere Infos unter https://ths-greifswald.de/gics"
+  },
+  "OperationDefinition/CurrentPolicyStatesForPerson" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 46,
+    "source" : "fsh-generated/resources/OperationDefinition-CurrentPolicyStatesForPerson.json",
+    "sourceTail" : "OperationDefinition-CurrentPolicyStatesForPerson.json",
+    "path" : "OperationDefinition-CurrentPolicyStatesForPerson.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/gics/currentPolicyStatesForPerson",
+    "version" : "2025.1.0",
+    "name" : "CurrentPolicyStatesForPerson",
+    "title" : "Current policy states for person",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Liefert die aktuellen, gültigen Policies einer Person einer spezifischen Einwilligungsdomaene (Status: permit, deny). Die Rückgabe erfolgt als Bundle vom Typ \"collection\". Das Bundle enthält ausschließlich Consent-Ressourcen zur Abbildung der Policies, d.h. je unterzeichneter Policy ist eine Consent-Ressource mit jeweils einer Policy (provision) enthalten.\r\n\r\nPer default werden alle aktuell gültigen vom Patienten unterzeichneten Policies zurückgegeben (Accepted=Permit, Declined=Deny, Unknown=Deny). Sollen eingewilligte Policies mit Status \"Unknown\" ignoriert werden (mittels UNKNOWN können detailliertere Statusangaben wie UNKNOWN, NOT_ASKED, NOT_CHOSEN, WITHDRAWN, INVALIDATED, REFUSED und EXPIRED intern gruppiert werden) , kann dies parametrisiert werden (checkconsentconfig.unknownStateIsConsideredAsDecline=false).",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Teil des FHIR Gateway für gICS. Weitere Infos unter https://ths-greifswald.de/gics"
+  },
+  "OperationDefinition/DePseudonymize" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 47,
+    "source" : "fsh-generated/resources/OperationDefinition-DePseudonymize.json",
+    "sourceTail" : "OperationDefinition-DePseudonymize.json",
+    "path" : "OperationDefinition-DePseudonymize.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/gpas/dePseudonymize",
+    "version" : "2025.1.0",
+    "name" : "DePseudonymize",
+    "title" : "dePseudonymize",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Abfrage je eines Originalwertes für eine Liste von 1-n Pseudonymen und eine spezifische Domäne.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    }
+  },
+  "OperationDefinition/DeletePseudonyms" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 48,
+    "source" : "fsh-generated/resources/OperationDefinition-DeletePseudonyms.json",
+    "sourceTail" : "OperationDefinition-DeletePseudonyms.json",
+    "path" : "OperationDefinition-DeletePseudonyms.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/gpas/deletePseudonyms",
+    "version" : "2025.1.0",
+    "name" : "DeletePseudonyms",
+    "title" : "deletePseudonyms",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    }
+  },
+  "OperationDefinition/GetAllConsentedIdsFor" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 49,
+    "source" : "fsh-generated/resources/OperationDefinition-GetAllConsentedIdsFor.json",
+    "sourceTail" : "OperationDefinition-GetAllConsentedIdsFor.json",
+    "path" : "OperationDefinition-GetAllConsentedIdsFor.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/gics/getAllConsentedIdsFor",
+    "version" : "2025.1.0",
+    "name" : "GetAllConsentedIdsFor",
+    "title" : "Get all consented Identifiers for person and template",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Abruf aller Identifier eines bestimmten benannten Identifier-Typs (z.b. studyPsn) für eine bestimmte Policy (Coding) und Domäne. Zurück geliefert wird eine Liste von eingewilligten Identifiern in Bezug auf die spezifizierte Policy.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Teil des FHIR Gateway für gICS. Weitere Infos unter https://ths-greifswald.de/gics"
+  },
+  "OperationDefinition/InsertValuePseudonymPairs" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 50,
+    "source" : "fsh-generated/resources/OperationDefinition-InsertValuePseudonymPairs.json",
+    "sourceTail" : "OperationDefinition-InsertValuePseudonymPairs.json",
+    "path" : "OperationDefinition-InsertValuePseudonymPairs.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/gpas/insertValuePseudonymPairs",
+    "version" : "2025.1.0",
+    "name" : "InsertValuePseudonymPairs",
+    "title" : "insertValuePseudonymPairs",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Fügt ein Wertepaar bestehend aus Originalwert und Pseudonym in eine vorkonfigurierte Domäne ein, z.B. für die Migration von Bestandspseudonymen",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    }
+  },
+  "OperationDefinition/IsConsented" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 51,
+    "source" : "fsh-generated/resources/OperationDefinition-IsConsented.json",
+    "sourceTail" : "OperationDefinition-IsConsented.json",
+    "path" : "OperationDefinition-IsConsented.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/gics/isConsented",
+    "version" : "2025.1.0",
+    "name" : "IsConsented",
+    "title" : "Patient's consent status for a defined policy",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Liefert den Einwilligungsstatus eines Patienten für eine spezifische Policy per POST-Request. Die Rückgabe erfolgt als Parameters-Ressource.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Teil des FHIR Gateway für gICS. Weitere Infos unter https://ths-greifswald.de/gics"
+  },
+  "OperationDefinition/ProvidePatientData" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 52,
+    "source" : "fsh-generated/resources/OperationDefinition-ProvidePatientData.json",
+    "sourceTail" : "OperationDefinition-ProvidePatientData.json",
+    "path" : "OperationDefinition-ProvidePatientData.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/dispatcher/providePatientData",
+    "version" : "2025.1.0",
+    "name" : "ProvidePatientData",
+    "title" : "providePatientData",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Identifizierende Daten (IDAT) werden für einen Clearing-Prozess an die föderierte Treuhandstelle (fTTP) übertragen. Die darin enthaltenen Attribute (z.B. Vorname, Nachname, usw.) dienen für ein konventionelles Record Linkage und werden danach in der fTTP unwiederbringlich gelöscht.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    }
+  },
+  "OperationDefinition/Pseudonymize" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 53,
+    "source" : "fsh-generated/resources/OperationDefinition-Pseudonymize.json",
+    "sourceTail" : "OperationDefinition-Pseudonymize.json",
+    "path" : "OperationDefinition-Pseudonymize.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/gpas/pseudonymize",
+    "version" : "2025.1.0",
+    "name" : "Pseudonymize",
+    "title" : "pseudonymize",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Abfrage je eines Pseudonym-Wertes für eine gegebene Liste von 1-n Originalwerten und eine spezifische Domäne.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    }
+  },
+  "OperationDefinition/PseudonymizeAllowCreate" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 54,
+    "source" : "fsh-generated/resources/OperationDefinition-PseudonymizeAllowCreate.json",
+    "sourceTail" : "OperationDefinition-PseudonymizeAllowCreate.json",
+    "path" : "OperationDefinition-PseudonymizeAllowCreate.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/gpas/pseudonymizeAllowCreate",
+    "version" : "2025.1.0",
+    "name" : "PseudonymizeAllowCreate",
+    "title" : "pseudonymizeAllowCreate",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Generierung je eines Pseudonyms für eine Liste von Originalwerten und eine spezifische Domäne sofern es noch nicht vorhanden ist. Sofern die Zuordnung Originalwert und Domäne bereits bekannt ist, wird das zugeordnete vorhandene Pseudonym zurückgegeben.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    }
+  },
+  "OperationDefinition/PseudonymizePatient" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 55,
+    "source" : "fsh-generated/resources/OperationDefinition-PseudonymizePatient.json",
+    "sourceTail" : "OperationDefinition-PseudonymizePatient.json",
+    "path" : "OperationDefinition-PseudonymizePatient.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/gpas/pseudonymizePatient",
+    "version" : "2025.1.0",
+    "name" : "PseudonymizePatient",
+    "title" : "pseudonymizePatient",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    }
+  },
+  "OperationDefinition/PseudonymizeSecondary" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 56,
+    "source" : "fsh-generated/resources/OperationDefinition-PseudonymizeSecondary.json",
+    "sourceTail" : "OperationDefinition-PseudonymizeSecondary.json",
+    "path" : "OperationDefinition-PseudonymizeSecondary.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/gpas/pseudonymize-secondary",
+    "version" : "2025.1.0",
+    "name" : "PseudonymizeSecondary",
+    "title" : "pseudonymize-secondary",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Erzeugung einer spezifischen Anzahl von Pseudonymen in einem vorhandenen Pseudonymisierungskontext bei gleichzeitiger Zuordnung zum übermittelten Originalwert.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    }
+  },
+  "OperationDefinition/QueryPossibleMatches" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 57,
+    "source" : "fsh-generated/resources/OperationDefinition-QueryPossibleMatches.json",
+    "sourceTail" : "OperationDefinition-QueryPossibleMatches.json",
+    "path" : "OperationDefinition-QueryPossibleMatches.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/epix/QueryPossibleMatches",
+    "version" : "2025.1.0",
+    "name" : "QueryPossibleMatches",
+    "title" : "queryPossibleMatches",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Gibt Matches zu einer Domäne oder zu einem bestimmten MPI-Eintrag aus.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsd",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Draft"
+    }
+  },
+  "OperationDefinition/RemovePossibleMatches" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 58,
+    "source" : "fsh-generated/resources/OperationDefinition-RemovePossibleMatches.json",
+    "sourceTail" : "OperationDefinition-RemovePossibleMatches.json",
+    "path" : "OperationDefinition-RemovePossibleMatches.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/epix/RemovePossibleMatches",
+    "version" : "2025.1.0",
+    "name" : "RemovePossibleMatches",
+    "title" : "removePossibleMatches",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Entfernt Matches aus einer Domäne.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsd",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Draft"
+    }
+  },
+  "OperationDefinition/RequestPsnFromBfWorkflow" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 59,
+    "source" : "fsh-generated/resources/OperationDefinition-RequestPsnFromBfWorkflow.json",
+    "sourceTail" : "OperationDefinition-RequestPsnFromBfWorkflow.json",
+    "path" : "OperationDefinition-RequestPsnFromBfWorkflow.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/dispatcher/requestPsnFromBfWorkflow",
+    "version" : "2025.1.0",
+    "name" : "RequestPsnFromBfWorkflow",
+    "title" : "requestPsnFromBfWorkflow",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Personenregistrierung und Privacy-Preserving Record Linkage (PPRL) auf Basis von Bloomfiltern (BF) innerhalb eines Geltungsbereiches (Studie, Standort). Die Erzeugung eines standortspezifischen Pseudonyms erfolgt innerhalb der angegebenen Ziel-Domäne. Diese wird automatisch erzeugt, sofern noch nicht vorhanden. Die Rückgabe eines standortspezifischen Pseudonyms (z.B. DIZPseudonym) erfolgt als Parameter.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Teil des FHIR Gateway für Dispatcher und gPAS. Weitere Infos unter https://ths-greifswald.de"
+  },
+  "OperationDefinition/RequestPsnWorkflow" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 60,
+    "source" : "fsh-generated/resources/OperationDefinition-RequestPsnWorkflow.json",
+    "sourceTail" : "OperationDefinition-RequestPsnWorkflow.json",
+    "path" : "OperationDefinition-RequestPsnWorkflow.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/dispatcher/requestPsnWorkflow",
+    "version" : "2025.1.0",
+    "name" : "RequestPsnWorkflow",
+    "title" : "requestPsnWorkflow",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Abfragen bzw. anlegen von Pseudonymen auf Basis eines vorkonfigurierten Pseudonymisierungsablaufs (Workflow) für einen gegebenen Geltungsbereich (Studie und Standort). Die Rückgabe der generierten standort- und studienspezifischen-Pseudonyme erfolgt als Parameter.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Teil des FHIR Gateway für Dispatcher und gPAS. Weitere Infos unter https://ths-greifswald.de"
+  },
+  "OperationDefinition/RequestTasks" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 61,
+    "source" : "fsh-generated/resources/OperationDefinition-RequestTasks.json",
+    "sourceTail" : "OperationDefinition-RequestTasks.json",
+    "path" : "OperationDefinition-RequestTasks.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/dispatcher/requestTasks",
+    "version" : "2025.1.0",
+    "name" : "RequestTasks",
+    "title" : "requestTasks",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Abruf offener Standort-Aufgaben (Tasks) von der föderierten Treuhandstelle (fTTP).",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    }
+  },
+  "OperationDefinition/SetReferenceIdentity" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 62,
+    "source" : "fsh-generated/resources/OperationDefinition-SetReferenceIdentity.json",
+    "sourceTail" : "OperationDefinition-SetReferenceIdentity.json",
+    "path" : "OperationDefinition-SetReferenceIdentity.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/epix/SetReferenceIdentity",
+    "version" : "2025.1.0",
+    "name" : "SetReferenceIdentity",
+    "title" : "setReferenceIdentity",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Ändert die Referenz-Identität einer vorhandenen Person (MPI-Eintrag), d.h. diejenigen Daten einer Person, die primäre Gültigkeit haben sollen.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsd",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Draft"
+    }
+  },
+  "OperationDefinition/UpdateBf" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 63,
+    "source" : "fsh-generated/resources/OperationDefinition-UpdateBf.json",
+    "sourceTail" : "OperationDefinition-UpdateBf.json",
+    "path" : "OperationDefinition-UpdateBf.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/dispatcher/UpdateBf",
+    "version" : "2025.1.0",
+    "name" : "UpdateBf",
+    "title" : "updateBf",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Aktualisierung eines bestehenden Bloomfilters (z.B. bei geänderter Konfiguration oder vorheriger fehlerhafter Übermittlung) bezogen auf ein bereits bekanntes Pseudonym.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsd",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Draft"
+    }
+  },
+  "OperationDefinition/UpdatePatient" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 64,
+    "source" : "fsh-generated/resources/OperationDefinition-UpdatePatient.json",
+    "sourceTail" : "OperationDefinition-UpdatePatient.json",
+    "path" : "OperationDefinition-UpdatePatient.html",
+    "url" : "https://ths-greifswald.de/fhir/OperationDefinition/epix/UpdatePatient",
+    "version" : "2025.1.0",
+    "name" : "UpdatePatient",
+    "title" : "updatePatient",
+    "titlelang" : {
+    },
+    "date" : "2025-06-12",
+    "description" : "Aktualisiert Patienten-Identitäten eines MPI-Eintrags.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    }
+  },
+  "OperationOutcome/AssignIdentityByIdentifier-example1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 65,
+    "source" : "fsh-generated/resources/OperationOutcome-AssignIdentityByIdentifier-example1.json",
+    "sourceTail" : "OperationOutcome-AssignIdentityByIdentifier-example1.json",
+    "path" : "OperationOutcome-AssignIdentityByIdentifier-example1.html",
+    "status" : {
+      "class" : "colsi"
+    }
+  },
+  "OperationOutcome/OperationOutcome-AssignIdentity-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 66,
+    "source" : "fsh-generated/resources/OperationOutcome-OperationOutcome-AssignIdentity-response-example-1.json",
+    "sourceTail" : "OperationOutcome-OperationOutcome-AssignIdentity-response-example-1.json",
+    "path" : "OperationOutcome-OperationOutcome-AssignIdentity-response-example-1.html",
+    "status" : {
+      "class" : "colsi"
+    }
+  },
+  "OperationOutcome/OperationOutcome-RemovePossibleMatches-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 67,
+    "source" : "fsh-generated/resources/OperationOutcome-OperationOutcome-RemovePossibleMatches-response-example-1.json",
+    "sourceTail" : "OperationOutcome-OperationOutcome-RemovePossibleMatches-response-example-1.json",
+    "path" : "OperationOutcome-OperationOutcome-RemovePossibleMatches-response-example-1.html",
+    "status" : {
+      "class" : "colsi"
+    }
+  },
+  "OperationOutcome/OperationOutcome-UpdateBf-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 68,
+    "source" : "fsh-generated/resources/OperationOutcome-OperationOutcome-UpdateBf-response-example-1.json",
+    "sourceTail" : "OperationOutcome-OperationOutcome-UpdateBf-response-example-1.json",
+    "path" : "OperationOutcome-OperationOutcome-UpdateBf-response-example-1.html",
+    "status" : {
+      "class" : "colsi"
+    }
+  },
+  "Parameters/AllConsentsForDomain-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 69,
+    "source" : "fsh-generated/resources/Parameters-AllConsentsForDomain-request-example-1.json",
+    "sourceTail" : "Parameters-AllConsentsForDomain-request-example-1.json",
+    "path" : "Parameters-AllConsentsForDomain-request-example-1.html"
+  },
+  "Parameters/AllConsentsForPerson-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 70,
+    "source" : "fsh-generated/resources/Parameters-AllConsentsForPerson-request-example-1.json",
+    "sourceTail" : "Parameters-AllConsentsForPerson-request-example-1.json",
+    "path" : "Parameters-AllConsentsForPerson-request-example-1.html"
+  },
+  "Parameters/AllConsentsForTemplate-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 71,
+    "source" : "fsh-generated/resources/Parameters-AllConsentsForTemplate-request-example-1.json",
+    "sourceTail" : "Parameters-AllConsentsForTemplate-request-example-1.json",
+    "path" : "Parameters-AllConsentsForTemplate-request-example-1.html"
+  },
+  "Parameters/AllPolicyStatesForPerson-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 72,
+    "source" : "fsh-generated/resources/Parameters-AllPolicyStatesForPerson-request-example-1.json",
+    "sourceTail" : "Parameters-AllPolicyStatesForPerson-request-example-1.json",
+    "path" : "Parameters-AllPolicyStatesForPerson-request-example-1.html"
+  },
+  "Parameters/CurrentConsentForPersonAndTemplate-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 73,
+    "source" : "fsh-generated/resources/Parameters-CurrentConsentForPersonAndTemplate-request-example-1.json",
+    "sourceTail" : "Parameters-CurrentConsentForPersonAndTemplate-request-example-1.json",
+    "path" : "Parameters-CurrentConsentForPersonAndTemplate-request-example-1.html"
+  },
+  "Parameters/CurrentPolicyStatesForPerson-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 74,
+    "source" : "fsh-generated/resources/Parameters-CurrentPolicyStatesForPerson-request-example-1.json",
+    "sourceTail" : "Parameters-CurrentPolicyStatesForPerson-request-example-1.json",
+    "path" : "Parameters-CurrentPolicyStatesForPerson-request-example-1.html"
+  },
+  "Parameters/GetAllConsentedIdsFor-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 75,
+    "source" : "fsh-generated/resources/Parameters-GetAllConsentedIdsFor-request-example-1.json",
+    "sourceTail" : "Parameters-GetAllConsentedIdsFor-request-example-1.json",
+    "path" : "Parameters-GetAllConsentedIdsFor-request-example-1.html"
+  },
+  "Parameters/GetAllConsentedIdsFor-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 76,
+    "source" : "fsh-generated/resources/Parameters-GetAllConsentedIdsFor-response-example-1.json",
+    "sourceTail" : "Parameters-GetAllConsentedIdsFor-response-example-1.json",
+    "path" : "Parameters-GetAllConsentedIdsFor-response-example-1.html"
+  },
+  "Parameters/IsConsented-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 77,
+    "source" : "fsh-generated/resources/Parameters-IsConsented-request-example-1.json",
+    "sourceTail" : "Parameters-IsConsented-request-example-1.json",
+    "path" : "Parameters-IsConsented-request-example-1.html"
+  },
+  "Parameters/IsConsented-request-example-2" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 78,
+    "source" : "fsh-generated/resources/Parameters-IsConsented-request-example-2.json",
+    "sourceTail" : "Parameters-IsConsented-request-example-2.json",
+    "path" : "Parameters-IsConsented-request-example-2.html"
+  },
+  "Parameters/IsConsented-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 79,
+    "source" : "fsh-generated/resources/Parameters-IsConsented-response-example-1.json",
+    "sourceTail" : "Parameters-IsConsented-response-example-1.json",
+    "path" : "Parameters-IsConsented-response-example-1.html"
+  },
+  "Parameters/Parameters-AddConsent-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 80,
+    "source" : "fsh-generated/resources/Parameters-Parameters-AddConsent-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-AddConsent-request-example-1.json",
+    "path" : "Parameters-Parameters-AddConsent-request-example-1.html"
+  },
+  "Parameters/Parameters-AddConsentOptOut-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 81,
+    "source" : "fsh-generated/resources/Parameters-Parameters-AddConsentOptOut-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-AddConsentOptOut-request-example-1.json",
+    "path" : "Parameters-Parameters-AddConsentOptOut-request-example-1.html"
+  },
+  "Parameters/Parameters-AddPatient-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 82,
+    "source" : "fsh-generated/resources/Parameters-Parameters-AddPatient-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-AddPatient-request-example-1.json",
+    "path" : "Parameters-Parameters-AddPatient-request-example-1.html"
+  },
+  "Parameters/Parameters-AddPatient-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 83,
+    "source" : "fsh-generated/resources/Parameters-Parameters-AddPatient-response-example-1.json",
+    "sourceTail" : "Parameters-Parameters-AddPatient-response-example-1.json",
+    "path" : "Parameters-Parameters-AddPatient-response-example-1.html"
+  },
+  "Parameters/Parameters-AddPossibleMatch-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 84,
+    "source" : "fsh-generated/resources/Parameters-Parameters-AddPossibleMatch-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-AddPossibleMatch-request-example-1.json",
+    "path" : "Parameters-Parameters-AddPossibleMatch-request-example-1.html"
+  },
+  "Parameters/Parameters-AddPossibleMatch-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 85,
+    "source" : "fsh-generated/resources/Parameters-Parameters-AddPossibleMatch-response-example-1.json",
+    "sourceTail" : "Parameters-Parameters-AddPossibleMatch-response-example-1.json",
+    "path" : "Parameters-Parameters-AddPossibleMatch-response-example-1.html"
+  },
+  "Parameters/Parameters-AnonymizeOriginals-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 86,
+    "source" : "fsh-generated/resources/Parameters-Parameters-AnonymizeOriginals-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-AnonymizeOriginals-request-example-1.json",
+    "path" : "Parameters-Parameters-AnonymizeOriginals-request-example-1.html"
+  },
+  "Parameters/Parameters-AnonymizeOriginals-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 87,
+    "source" : "fsh-generated/resources/Parameters-Parameters-AnonymizeOriginals-response-example-1.json",
+    "sourceTail" : "Parameters-Parameters-AnonymizeOriginals-response-example-1.json",
+    "path" : "Parameters-Parameters-AnonymizeOriginals-response-example-1.html"
+  },
+  "Parameters/Parameters-AssignIdentity-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 88,
+    "source" : "fsh-generated/resources/Parameters-Parameters-AssignIdentity-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-AssignIdentity-request-example-1.json",
+    "path" : "Parameters-Parameters-AssignIdentity-request-example-1.html"
+  },
+  "Parameters/Parameters-AssignIdentityByIdentifier-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 89,
+    "source" : "fsh-generated/resources/Parameters-Parameters-AssignIdentityByIdentifier-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-AssignIdentityByIdentifier-request-example-1.json",
+    "path" : "Parameters-Parameters-AssignIdentityByIdentifier-request-example-1.html"
+  },
+  "Parameters/Parameters-DePseudonymize-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 90,
+    "source" : "fsh-generated/resources/Parameters-Parameters-DePseudonymize-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-DePseudonymize-request-example-1.json",
+    "path" : "Parameters-Parameters-DePseudonymize-request-example-1.html"
+  },
+  "Parameters/Parameters-DePseudonymize-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 91,
+    "source" : "fsh-generated/resources/Parameters-Parameters-DePseudonymize-response-example-1.json",
+    "sourceTail" : "Parameters-Parameters-DePseudonymize-response-example-1.json",
+    "path" : "Parameters-Parameters-DePseudonymize-response-example-1.html"
+  },
+  "Parameters/Parameters-DePseudonymize-response-example-2" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 92,
+    "source" : "fsh-generated/resources/Parameters-Parameters-DePseudonymize-response-example-2.json",
+    "sourceTail" : "Parameters-Parameters-DePseudonymize-response-example-2.json",
+    "path" : "Parameters-Parameters-DePseudonymize-response-example-2.html"
+  },
+  "Parameters/Parameters-DeletePseudonyms-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 93,
+    "source" : "fsh-generated/resources/Parameters-Parameters-DeletePseudonyms-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-DeletePseudonyms-request-example-1.json",
+    "path" : "Parameters-Parameters-DeletePseudonyms-request-example-1.html"
+  },
+  "Parameters/Parameters-DeletePseudonyms-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 94,
+    "source" : "fsh-generated/resources/Parameters-Parameters-DeletePseudonyms-response-example-1.json",
+    "sourceTail" : "Parameters-Parameters-DeletePseudonyms-response-example-1.json",
+    "path" : "Parameters-Parameters-DeletePseudonyms-response-example-1.html"
+  },
+  "Parameters/Parameters-InsertValuePseudonymPairs-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 95,
+    "source" : "fsh-generated/resources/Parameters-Parameters-InsertValuePseudonymPairs-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-InsertValuePseudonymPairs-request-example-1.json",
+    "path" : "Parameters-Parameters-InsertValuePseudonymPairs-request-example-1.html"
+  },
+  "Parameters/Parameters-InsertValuePseudonymPairs-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 96,
+    "source" : "fsh-generated/resources/Parameters-Parameters-InsertValuePseudonymPairs-response-example-1.json",
+    "sourceTail" : "Parameters-Parameters-InsertValuePseudonymPairs-response-example-1.json",
+    "path" : "Parameters-Parameters-InsertValuePseudonymPairs-response-example-1.html"
+  },
+  "Parameters/Parameters-InsertValuePseudonymPairs-response-example-2" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 97,
+    "source" : "fsh-generated/resources/Parameters-Parameters-InsertValuePseudonymPairs-response-example-2.json",
+    "sourceTail" : "Parameters-Parameters-InsertValuePseudonymPairs-response-example-2.json",
+    "path" : "Parameters-Parameters-InsertValuePseudonymPairs-response-example-2.html"
+  },
+  "Parameters/Parameters-ProvidePatientData-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 98,
+    "source" : "fsh-generated/resources/Parameters-Parameters-ProvidePatientData-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-ProvidePatientData-request-example-1.json",
+    "path" : "Parameters-Parameters-ProvidePatientData-request-example-1.html"
+  },
+  "Parameters/Parameters-Pseudonymize-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 99,
+    "source" : "fsh-generated/resources/Parameters-Parameters-Pseudonymize-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-Pseudonymize-request-example-1.json",
+    "path" : "Parameters-Parameters-Pseudonymize-request-example-1.html"
+  },
+  "Parameters/Parameters-Pseudonymize-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 100,
+    "source" : "fsh-generated/resources/Parameters-Parameters-Pseudonymize-response-example-1.json",
+    "sourceTail" : "Parameters-Parameters-Pseudonymize-response-example-1.json",
+    "path" : "Parameters-Parameters-Pseudonymize-response-example-1.html"
+  },
+  "Parameters/Parameters-Pseudonymize-response-example-2" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 101,
+    "source" : "fsh-generated/resources/Parameters-Parameters-Pseudonymize-response-example-2.json",
+    "sourceTail" : "Parameters-Parameters-Pseudonymize-response-example-2.json",
+    "path" : "Parameters-Parameters-Pseudonymize-response-example-2.html"
+  },
+  "Parameters/Parameters-PseudonymizeAllowCreate-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 102,
+    "source" : "fsh-generated/resources/Parameters-Parameters-PseudonymizeAllowCreate-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-PseudonymizeAllowCreate-request-example-1.json",
+    "path" : "Parameters-Parameters-PseudonymizeAllowCreate-request-example-1.html"
+  },
+  "Parameters/Parameters-PseudonymizeAllowCreate-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 103,
+    "source" : "fsh-generated/resources/Parameters-Parameters-PseudonymizeAllowCreate-response-example-1.json",
+    "sourceTail" : "Parameters-Parameters-PseudonymizeAllowCreate-response-example-1.json",
+    "path" : "Parameters-Parameters-PseudonymizeAllowCreate-response-example-1.html"
+  },
+  "Parameters/Parameters-PseudonymizeSecondary-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 104,
+    "source" : "fsh-generated/resources/Parameters-Parameters-PseudonymizeSecondary-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-PseudonymizeSecondary-request-example-1.json",
+    "path" : "Parameters-Parameters-PseudonymizeSecondary-request-example-1.html"
+  },
+  "Parameters/Parameters-PseudonymizeSecondary-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 105,
+    "source" : "fsh-generated/resources/Parameters-Parameters-PseudonymizeSecondary-response-example-1.json",
+    "sourceTail" : "Parameters-Parameters-PseudonymizeSecondary-response-example-1.json",
+    "path" : "Parameters-Parameters-PseudonymizeSecondary-response-example-1.html"
+  },
+  "Parameters/Parameters-PseudonymizeSecondary-response-example-2" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 106,
+    "source" : "fsh-generated/resources/Parameters-Parameters-PseudonymizeSecondary-response-example-2.json",
+    "sourceTail" : "Parameters-Parameters-PseudonymizeSecondary-response-example-2.json",
+    "path" : "Parameters-Parameters-PseudonymizeSecondary-response-example-2.html"
+  },
+  "Parameters/Parameters-QueryPossibleMatches-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 107,
+    "source" : "fsh-generated/resources/Parameters-Parameters-QueryPossibleMatches-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-QueryPossibleMatches-request-example-1.json",
+    "path" : "Parameters-Parameters-QueryPossibleMatches-request-example-1.html"
+  },
+  "Parameters/Parameters-QueryPossibleMatches-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 108,
+    "source" : "fsh-generated/resources/Parameters-Parameters-QueryPossibleMatches-response-example-1.json",
+    "sourceTail" : "Parameters-Parameters-QueryPossibleMatches-response-example-1.json",
+    "path" : "Parameters-Parameters-QueryPossibleMatches-response-example-1.html"
+  },
+  "Parameters/Parameters-RemovePossibleMatches-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 109,
+    "source" : "fsh-generated/resources/Parameters-Parameters-RemovePossibleMatches-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-RemovePossibleMatches-request-example-1.json",
+    "path" : "Parameters-Parameters-RemovePossibleMatches-request-example-1.html"
+  },
+  "Parameters/Parameters-RequestPsnFromBfWorkflow-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 110,
+    "source" : "fsh-generated/resources/Parameters-Parameters-RequestPsnFromBfWorkflow-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-RequestPsnFromBfWorkflow-request-example-1.json",
+    "path" : "Parameters-Parameters-RequestPsnFromBfWorkflow-request-example-1.html"
+  },
+  "Parameters/Parameters-RequestPsnFromBfWorkflow-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 111,
+    "source" : "fsh-generated/resources/Parameters-Parameters-RequestPsnFromBfWorkflow-response-example-1.json",
+    "sourceTail" : "Parameters-Parameters-RequestPsnFromBfWorkflow-response-example-1.json",
+    "path" : "Parameters-Parameters-RequestPsnFromBfWorkflow-response-example-1.html"
+  },
+  "Parameters/Parameters-RequestPsnWorkflow-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 112,
+    "source" : "fsh-generated/resources/Parameters-Parameters-RequestPsnWorkflow-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-RequestPsnWorkflow-request-example-1.json",
+    "path" : "Parameters-Parameters-RequestPsnWorkflow-request-example-1.html"
+  },
+  "Parameters/Parameters-RequestPsnWorkflow-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 113,
+    "source" : "fsh-generated/resources/Parameters-Parameters-RequestPsnWorkflow-response-example-1.json",
+    "sourceTail" : "Parameters-Parameters-RequestPsnWorkflow-response-example-1.json",
+    "path" : "Parameters-Parameters-RequestPsnWorkflow-response-example-1.html"
+  },
+  "Parameters/Parameters-RequestTasks-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 114,
+    "source" : "fsh-generated/resources/Parameters-Parameters-RequestTasks-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-RequestTasks-request-example-1.json",
+    "path" : "Parameters-Parameters-RequestTasks-request-example-1.html"
+  },
+  "Parameters/Parameters-RequestTasks-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 115,
+    "source" : "fsh-generated/resources/Parameters-Parameters-RequestTasks-response-example-1.json",
+    "sourceTail" : "Parameters-Parameters-RequestTasks-response-example-1.json",
+    "path" : "Parameters-Parameters-RequestTasks-response-example-1.html"
+  },
+  "Parameters/Parameters-SetReferenceIdentity-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 116,
+    "source" : "fsh-generated/resources/Parameters-Parameters-SetReferenceIdentity-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-SetReferenceIdentity-request-example-1.json",
+    "path" : "Parameters-Parameters-SetReferenceIdentity-request-example-1.html"
+  },
+  "Parameters/Parameters-SetReferenceIdentity-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 117,
+    "source" : "fsh-generated/resources/Parameters-Parameters-SetReferenceIdentity-response-example-1.json",
+    "sourceTail" : "Parameters-Parameters-SetReferenceIdentity-response-example-1.json",
+    "path" : "Parameters-Parameters-SetReferenceIdentity-response-example-1.html"
+  },
+  "Parameters/Parameters-UpdateBf-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 118,
+    "source" : "fsh-generated/resources/Parameters-Parameters-UpdateBf-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-UpdateBf-request-example-1.json",
+    "path" : "Parameters-Parameters-UpdateBf-request-example-1.html"
+  },
+  "Parameters/Parameters-UpdatePatient-request-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 119,
+    "source" : "fsh-generated/resources/Parameters-Parameters-UpdatePatient-request-example-1.json",
+    "sourceTail" : "Parameters-Parameters-UpdatePatient-request-example-1.json",
+    "path" : "Parameters-Parameters-UpdatePatient-request-example-1.html"
+  },
+  "Parameters/Parameters-UpdatePatient-response-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 120,
+    "source" : "fsh-generated/resources/Parameters-Parameters-UpdatePatient-response-example-1.json",
+    "sourceTail" : "Parameters-Parameters-UpdatePatient-response-example-1.json",
+    "path" : "Parameters-Parameters-UpdatePatient-response-example-1.html"
+  },
+  "Patient/Idat-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 121,
+    "source" : "fsh-generated/resources/Patient-Idat-example-1.json",
+    "sourceTail" : "Patient-Idat-example-1.json",
+    "path" : "Patient-Idat-example-1.html",
+    "status" : {
+      "class" : "colsi"
+    }
+  },
+  "Patient/Patient-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 122,
+    "source" : "fsh-generated/resources/Patient-Patient-example-1.json",
+    "sourceTail" : "Patient-Patient-example-1.json",
+    "path" : "Patient-Patient-example-1.html",
+    "status" : {
+      "class" : "colsi"
+    }
+  },
+  "Patient/Patient-example-2" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 123,
+    "source" : "fsh-generated/resources/Patient-Patient-example-2.json",
+    "sourceTail" : "Patient-Patient-example-2.json",
+    "path" : "Patient-Patient-example-2.html",
+    "status" : {
+      "class" : "colsi"
+    }
+  },
+  "Patient/PatientPseudonymized-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 124,
+    "source" : "fsh-generated/resources/Patient-PatientPseudonymized-example-1.json",
+    "sourceTail" : "Patient-PatientPseudonymized-example-1.json",
+    "path" : "Patient-PatientPseudonymized-example-1.html",
+    "status" : {
+      "class" : "colsi"
+    }
+  },
+  "Person/Person-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 125,
+    "source" : "fsh-generated/resources/Person-Person-example-1.json",
+    "sourceTail" : "Person-Person-example-1.json",
+    "path" : "Person-Person-example-1.html",
+    "status" : {
+      "class" : "colsi"
+    }
+  },
+  "Provenance/Provenance-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 126,
+    "source" : "fsh-generated/resources/Provenance-Provenance-example-1.json",
+    "sourceTail" : "Provenance-Provenance-example-1.json",
+    "path" : "Provenance-Provenance-example-1.html",
+    "status" : {
+      "class" : "colsi"
+    }
+  },
+  "Questionnaire/ConsentModule-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 127,
+    "source" : "fsh-generated/resources/Questionnaire-ConsentModule-example-1.json",
+    "sourceTail" : "Questionnaire-ConsentModule-example-1.json",
+    "path" : "Questionnaire-ConsentModule-example-1.html",
+    "url" : "https://ths-greifswald.de/fhir/Questionnaire/ConsentModule-example-1",
+    "version" : "2025.1.0",
+    "name" : "BIOMAT_erheben_lagern_nutzen",
+    "date" : "2025-10-24T15:09:27+02:00",
+    "contexts" : "[ResearchStudy/6048563-3f7f6-42f3-9752-fb6bd3feffc6](https://ths-greifswald.de/fhir//ResearchStudy/6048563-3f7f6-42f3-9752-fb6bd3feffc6)",
+    "status" : {
+      "class" : "colsd",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Draft"
+    }
+  },
+  "Questionnaire/ConsentModule-example-2" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 128,
+    "source" : "fsh-generated/resources/Questionnaire-ConsentModule-example-2.json",
+    "sourceTail" : "Questionnaire-ConsentModule-example-2.json",
+    "path" : "Questionnaire-ConsentModule-example-2.html",
+    "url" : "https://ths-greifswald.de/fhir/Questionnaire/ConsentModule-example-2",
+    "version" : "2025.1.0",
+    "name" : "MDAT_ErhebenSpeichernNutzen",
+    "title" : "Verarbeitung und Nutzung von Patientendaten für die medizinische Forschung",
+    "titlelang" : {
+    },
+    "date" : "2025-10-24T15:09:27+02:00",
+    "description" : "Beispiel-Fragen-Modul aus der MI-Initiative",
+    "descriptionlang" : {
+    },
+    "contexts" : "[d7a65ce8-2810-401a-b0db-70782a7b19a6](https://ths-greifswald.de/fhir//d7a65ce8-2810-401a-b0db-70782a7b19a6)",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Einwilligungserklärung für die wissenschaftliche Nutzung"
+  },
+  "Questionnaire/ConsentTemplate-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 129,
+    "source" : "fsh-generated/resources/Questionnaire-ConsentTemplate-example-1.json",
+    "sourceTail" : "Questionnaire-ConsentTemplate-example-1.json",
+    "path" : "Questionnaire-ConsentTemplate-example-1.html",
+    "url" : "https://ths-greifswald.de/fhir/gics/ConsentTemplate/MII/Patienteneinwilligung+MII|1.6.f",
+    "identifiers" : "https://ths-greifswald.de/fhir/gics/#MII;Patienteneinwilligung MII;1.6.f",
+    "version" : "2025.1.0",
+    "name" : "Patienteneinwilligung MII",
+    "title" : "<h1>Einwilligungserklärung</h1>",
+    "titlelang" : {
+    },
+    "date" : "2021-05-19T17:49:12+02:00",
+    "contexts" : "[ResearchStudy/593d66f3-3654-4e8a-9524-3bcd78a363bb](https://ths-greifswald.de/fhir//ResearchStudy/593d66f3-3654-4e8a-9524-3bcd78a363bb)",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Version 1.6f der MII Vorlage, Stand: 31.03.2021, allgemeine Version (PatDat,KKDat,BioMat,ZModul) mit Platzhaltern  und den OIDs der ArtDecor Version von Mai 2021 gemäß ArtDecor (MiiConsentPolicyValueSet, MiiConsentAnswerValueSet)"
+  },
+  "Questionnaire/QuestionnaireComposed-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 130,
+    "source" : "fsh-generated/resources/Questionnaire-QuestionnaireComposed-example-1.json",
+    "sourceTail" : "Questionnaire-QuestionnaireComposed-example-1.json",
+    "path" : "Questionnaire-QuestionnaireComposed-example-1.html",
+    "url" : "https://ths-greifswald.de/fhir/gics/QuestionnaireComposed/MII/Patienteneinwilligung+MII|1.6.f",
+    "identifiers" : "https://ths-greifswald.de/fhir/gics/#MII;Patienteneinwilligung MII;1.6.f",
+    "version" : "2025.1.0",
+    "name" : "Patienteneinwilligung MII",
+    "title" : "<h1>Einwilligungserklärung</h1>",
+    "titlelang" : {
+    },
+    "date" : "2025-10-24T15:09:27+02:00",
+    "contexts" : "[ResearchStudy/593d66f3-3654-4e8a-9524-3bcd78a363bb](https://ths-greifswald.de/fhir//ResearchStudy/593d66f3-3654-4e8a-9524-3bcd78a363bb)",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Version 1.6f der MII Vorlage, Stand: 31.03.2021, allgemeine Version (PatDat,KKDat,BioMat,ZModul) mit Platzhaltern  und den OIDs der ArtDecor Version von Mai 2021 gemäß ArtDecor (MiiConsentPolicyValueSet, MiiConsentAnswerValueSet)"
+  },
+  "Questionnaire/QuestionnaireComposed-example-2" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 131,
+    "source" : "fsh-generated/resources/Questionnaire-QuestionnaireComposed-example-2.json",
+    "sourceTail" : "Questionnaire-QuestionnaireComposed-example-2.json",
+    "path" : "Questionnaire-QuestionnaireComposed-example-2.html",
+    "url" : "https://ths-greifswald.de/fhir/gics/MII%7CPatienteneinwilligung+MII+%5Bmit+PDF%5D%7C1.6.d",
+    "identifiers" : "https://ths-greifswald.de/fhir/gics/#MII|Patienteneinwilligung MII [mit PDF]|1.6.d",
+    "version" : "2025.1.0",
+    "name" : "Patienteneinwilligung MII [mit PDF]",
+    "title" : "<h1>Einwilligungserklärung</h1>",
+    "titlelang" : {
+    },
+    "date" : "2025-10-24T15:09:27+02:00",
+    "contexts" : "[ResearchStudy/MII](https://ths-greifswald.de/fhir//ResearchStudy/MII)",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Version 1.6d der MII Vorlage, Stand: 27.04.2020, allgemeine Version (PatDat,KKDat,BioMat) mit Platzhaltern  und den OIDs der ArtDecor Version von Dez 2020 gemäß http://art-decor.org/decor/services/RetrieveValueSet?id=2.16.840.1.113883.3.1937.7"
+  },
+  "QuestionnaireResponse/QuestionnaireResponse-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 132,
+    "source" : "fsh-generated/resources/QuestionnaireResponse-QuestionnaireResponse-example-1.json",
+    "sourceTail" : "QuestionnaireResponse-QuestionnaireResponse-example-1.json",
+    "path" : "QuestionnaireResponse-QuestionnaireResponse-example-1.html",
+    "status" : {
+      "class" : "colsi"
+    }
+  },
+  "ResearchStudy/ConsentDomain-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 133,
+    "source" : "fsh-generated/resources/ResearchStudy-ConsentDomain-example-1.json",
+    "sourceTail" : "ResearchStudy-ConsentDomain-example-1.json",
+    "path" : "ResearchStudy-ConsentDomain-example-1.html"
+  },
+  "ResearchStudy/ConsentDomain-example-2" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 134,
+    "source" : "fsh-generated/resources/ResearchStudy-ConsentDomain-example-2.json",
+    "sourceTail" : "ResearchStudy-ConsentDomain-example-2.json",
+    "path" : "ResearchStudy-ConsentDomain-example-2.html"
+  },
+  "ResearchStudy/ConsentDomain-example-3" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 135,
+    "source" : "fsh-generated/resources/ResearchStudy-ConsentDomain-example-3.json",
+    "sourceTail" : "ResearchStudy-ConsentDomain-example-3.json",
+    "path" : "ResearchStudy-ConsentDomain-example-3.html"
+  },
+  "SearchParameter/ActivityDefinitionCode" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 136,
+    "source" : "fsh-generated/resources/SearchParameter-ActivityDefinitionCode.json",
+    "sourceTail" : "SearchParameter-ActivityDefinitionCode.json",
+    "path" : "SearchParameter-ActivityDefinitionCode.html",
+    "url" : "https://ths-greifswald.de/fhir/SearchParameter/gics/activityDefinitionCode",
+    "version" : "2025.1.0",
+    "name" : "activityDefinitionCode",
+    "date" : "2025-06-12",
+    "description" : "Eindeutiger Code der Consent Policy (ActivityDefiniton)",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    }
+  },
+  "SearchParameter/domain" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 137,
+    "source" : "fsh-generated/resources/SearchParameter-domain.json",
+    "sourceTail" : "SearchParameter-domain.json",
+    "path" : "SearchParameter-domain.html",
+    "url" : "https://ths-greifswald.de/fhir/SearchParameter/gics/domain",
+    "version" : "2025.1.0",
+    "name" : "domain",
+    "date" : "2025-06-12",
+    "description" : "Eindeutiger Name (Identifikator) der referenzierten Consent Domain",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    }
+  },
+  "SearchParameter/useContextIdentifier" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 138,
+    "source" : "fsh-generated/resources/SearchParameter-useContextIdentifier.json",
+    "sourceTail" : "SearchParameter-useContextIdentifier.json",
+    "path" : "SearchParameter-useContextIdentifier.html",
+    "url" : "https://ths-greifswald.de/fhir/SearchParameter/gics/useContextIdentifier",
+    "version" : "2025.1.0",
+    "name" : "useContextIdentifier",
+    "date" : "2025-06-12",
+    "description" : "Eindeutiger Name (Identifikator) der referenzierten Consent Domain",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    }
+  },
+  "StructureDefinition/Comment" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 139,
+    "source" : "fsh-generated/resources/StructureDefinition-Comment.json",
+    "sourceTail" : "StructureDefinition-Comment.json",
+    "path" : "StructureDefinition-Comment.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/Comment",
+    "version" : "2025.1.0",
+    "name" : "Comment",
+    "title" : "Comment",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "ergänzender Kommentar",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/Config" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 140,
+    "source" : "fsh-generated/resources/StructureDefinition-Config.json",
+    "sourceTail" : "StructureDefinition-Config.json",
+    "path" : "StructureDefinition-Config.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/Parameters/Config",
+    "version" : "2025.1.0",
+    "name" : "Config",
+    "title" : "gics client definable configuration Config",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "giCS client definable configuration parameters for use as input parameters in multiple giCS operations.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/ConfigurationProperties" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 141,
+    "source" : "fsh-generated/resources/StructureDefinition-ConfigurationProperties.json",
+    "sourceTail" : "StructureDefinition-ConfigurationProperties.json",
+    "path" : "StructureDefinition-ConfigurationProperties.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/ConfigurationProperties",
+    "version" : "2025.1.0",
+    "name" : "ConfigurationProperties",
+    "title" : "ConfigurationProperties",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Configuration Properties (Parameters) in XML format, base64 encoded.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/Consent" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 142,
+    "source" : "fsh-generated/resources/StructureDefinition-Consent.json",
+    "sourceTail" : "StructureDefinition-Consent.json",
+    "path" : "StructureDefinition-Consent.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/Consent",
+    "version" : "2025.1.0",
+    "name" : "Consent",
+    "title" : "Einwilligungsinformationen",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Angepasstes FHIR Consent Profil auf Basis des offiziellen [Consent-Profils](https://ig.fhir.de/einwilligungsmanagement/stable/Consent.html) der Hl7 AG Einwilligungsmanagement erweitertet um ausgewählte gICS Eigenschaften.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Strukturierte, maschinenverarbeitbare Abbildung der Einwilligungserklärung",
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/ConsentDomain" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 143,
+    "source" : "fsh-generated/resources/StructureDefinition-ConsentDomain.json",
+    "sourceTail" : "StructureDefinition-ConsentDomain.json",
+    "path" : "StructureDefinition-ConsentDomain.html",
+    "url" : "https://ths-greifswald.de/fhir//StructureDefinition/ConsentDomain",
+    "version" : "2025.1.0",
+    "name" : "ConsentDomain",
+    "title" : "Consent Domain",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Erweitertes Profil der Consent Management Domain Research Study (Arbeitsgruppe Einwilligungsmanagement) zur Abbildung aller relevanten Domänen-Infos für gICS über entsprechende Extensions",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Erweitertes Profil der Arbeitsgruppe Einwilligungsmanagement zur Abbildung aller relevanten Domänen-Infos für gICS",
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/ConsentModule" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 144,
+    "source" : "fsh-generated/resources/StructureDefinition-ConsentModule.json",
+    "sourceTail" : "StructureDefinition-ConsentModule.json",
+    "path" : "StructureDefinition-ConsentModule.html",
+    "url" : "https://ths-greifswald.de/fhir//StructureDefinition/ConsentModule",
+    "version" : "2025.1.0",
+    "name" : "ConsentModule",
+    "title" : "Consent Module",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Wiederverwendbares Consent Module auf Basis des ConsentManagementTemplateModules erweitertet um ausgewählte gICS Eigenschaften",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Wiederverwendbares Consent Module auf Basis des ConsentManagementTemplateModules erweitertet um ausgewählte gICS Eigenschaften",
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/ConsentPolicy" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 145,
+    "source" : "fsh-generated/resources/StructureDefinition-ConsentPolicy.json",
+    "sourceTail" : "StructureDefinition-ConsentPolicy.json",
+    "path" : "StructureDefinition-ConsentPolicy.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/ActivityDefinition/ConsentPolicy",
+    "version" : "2025.1.0",
+    "name" : "ConsentPolicy",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Abbildung aller relevanten Information zur Verwaltung wiederverwendbarer Einwilligungspolicies mit gICS",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/ConsentPolicyReference" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 146,
+    "source" : "fsh-generated/resources/StructureDefinition-ConsentPolicyReference.json",
+    "sourceTail" : "StructureDefinition-ConsentPolicyReference.json",
+    "path" : "StructureDefinition-ConsentPolicyReference.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/ConsentPolicyReference",
+    "version" : "2025.1.0",
+    "name" : "ConsentPolicyReference",
+    "title" : "Consent Policy Reference",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Referenz auf eine Consent Policy zur Verwendung innerhalb eines Consent Moduls",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/ConsentQualityControl" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 147,
+    "source" : "fsh-generated/resources/StructureDefinition-ConsentQualityControl.json",
+    "sourceTail" : "StructureDefinition-ConsentQualityControl.json",
+    "path" : "StructureDefinition-ConsentQualityControl.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/VerificationResult/ConsentQualityControl",
+    "version" : "2025.1.0",
+    "name" : "ConsentQualityControl",
+    "title" : "Consent Quality Control",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Dokumentation des Status der Qualitätsprüfung einer ausgefüllten Einwilligung (QuestionnaireResponse)",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/ConsentTemplate" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 148,
+    "source" : "fsh-generated/resources/StructureDefinition-ConsentTemplate.json",
+    "sourceTail" : "StructureDefinition-ConsentTemplate.json",
+    "path" : "StructureDefinition-ConsentTemplate.html",
+    "url" : "https://ths-greifswald.de/fhir//StructureDefinition/ConsentTemplate",
+    "version" : "2025.1.0",
+    "name" : "ConsentTemplate",
+    "title" : "Consent Template",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Einwilligungsvorlage auf Basis des ConsentManagementTemplateFrame erweitertet um ausgewählte gICS Eigenschaften",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/Created" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 149,
+    "source" : "fsh-generated/resources/StructureDefinition-Created.json",
+    "sourceTail" : "StructureDefinition-Created.json",
+    "path" : "StructureDefinition-Created.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/Created",
+    "version" : "2025.1.0",
+    "name" : "Created",
+    "title" : "Created",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Erstellungsdatum der Ressource/Information",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/CustomIdatValues" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 150,
+    "source" : "fsh-generated/resources/StructureDefinition-CustomIdatValues.json",
+    "sourceTail" : "StructureDefinition-CustomIdatValues.json",
+    "path" : "StructureDefinition-CustomIdatValues.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/epix/CustomIdatValues",
+    "version" : "2025.1.0",
+    "name" : "CustomIdatValues",
+    "title" : "Custom IDAT Values",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Set von bis zu zehn individualisierbaren Werten zur Dokumentation von personenidentifizierenden Daten im E-PIX",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/ExchangeFormatDefinition" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 151,
+    "source" : "fsh-generated/resources/StructureDefinition-ExchangeFormatDefinition.json",
+    "sourceTail" : "StructureDefinition-ExchangeFormatDefinition.json",
+    "path" : "StructureDefinition-ExchangeFormatDefinition.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/Bundle/ExchangeFormatDefinition",
+    "version" : "2025.1.0",
+    "name" : "ExchangeFormatDefinition",
+    "title" : "ExchangeFormatDefinition",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Die in diesem Bundle enthaltenen FHIR-Ressourcen definieren in ihrer Gesamtheit ein oder mehrere Einwiliigungs-Vorlagen (Templates, FHIR-Questionnaires) zu einem bestimmten Kontext.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsd",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Draft"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/ExpirationProperty" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 152,
+    "source" : "fsh-generated/resources/StructureDefinition-ExpirationProperty.json",
+    "sourceTail" : "StructureDefinition-ExpirationProperty.json",
+    "path" : "StructureDefinition-ExpirationProperty.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/ExpirationProperty",
+    "version" : "2025.1.0",
+    "name" : "ExpirationProperty",
+    "title" : "Expiration Property",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Key Value Expiration Property Element zur Definition von Gültigkeitszeiträumen",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/ExternalProperty" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 153,
+    "source" : "fsh-generated/resources/StructureDefinition-ExternalProperty.json",
+    "sourceTail" : "StructureDefinition-ExternalProperty.json",
+    "path" : "StructureDefinition-ExternalProperty.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/ExternalProperty",
+    "version" : "2025.1.0",
+    "name" : "ExternalProperty",
+    "title" : "External Property Element",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Key Value Property Element für External Properties zur Individualisierung von Domains, Policies, Modules und Templates",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/FreeTextDefAttributes" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 154,
+    "source" : "fsh-generated/resources/StructureDefinition-FreeTextDefAttributes.json",
+    "sourceTail" : "StructureDefinition-FreeTextDefAttributes.json",
+    "path" : "StructureDefinition-FreeTextDefAttributes.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/FreeTextDefAttributes",
+    "version" : "2025.1.0",
+    "name" : "FreeTextDefAttributes",
+    "title" : "FreeTextDef Attributes",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "gics-spezifische Attribute von frei definierten Eingaben",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/Idat" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 155,
+    "source" : "fsh-generated/resources/StructureDefinition-Idat.json",
+    "sourceTail" : "StructureDefinition-Idat.json",
+    "path" : "StructureDefinition-Idat.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/dispatcher/Patient/Idat",
+    "version" : "2025.1.0",
+    "name" : "Idat",
+    "title" : "IDAT",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Patienten-Profil zur Übermittlung von angeforderten IDAT an die fTTP für den Clearing-Prozess.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/ModuleVersionFormat" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 156,
+    "source" : "fsh-generated/resources/StructureDefinition-ModuleVersionFormat.json",
+    "sourceTail" : "StructureDefinition-ModuleVersionFormat.json",
+    "path" : "StructureDefinition-ModuleVersionFormat.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/ModuleVersionFormat",
+    "version" : "2025.1.0",
+    "name" : "ModuleVersionFormat",
+    "title" : "Module Version Format",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Versionierungsformat der Module einer Consent Domain, basierend auf Vorarbeiten der AG Einwilligungsmanagement des InteropForums",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/Patient" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 157,
+    "source" : "fsh-generated/resources/StructureDefinition-Patient.json",
+    "sourceTail" : "StructureDefinition-Patient.json",
+    "path" : "StructureDefinition-Patient.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/epix/Patient",
+    "version" : "2025.1.0",
+    "name" : "Patient",
+    "title" : "Patient",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Patienten-Identität (Variante/Schreibweise) einer realen Person (vgl. auch MPI Eintrag, Person-Profil).",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/PatientPseudonymized" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 158,
+    "source" : "fsh-generated/resources/StructureDefinition-PatientPseudonymized.json",
+    "sourceTail" : "StructureDefinition-PatientPseudonymized.json",
+    "path" : "StructureDefinition-PatientPseudonymized.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/fttp/PatientPseudonymized",
+    "version" : "2025.1.0",
+    "name" : "PatientPseudonymized",
+    "title" : "Patient pseudonymisiert",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Patienten-Profil im Kontext der Pseudonymisierung.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/Person" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 159,
+    "source" : "fsh-generated/resources/StructureDefinition-Person.json",
+    "sourceTail" : "StructureDefinition-Person.json",
+    "path" : "StructureDefinition-Person.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/epix/Person",
+    "version" : "2025.1.0",
+    "name" : "Person",
+    "title" : "Person",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Allgemeines Personen-Profil. Repräsentiert die reale Person (MPI Eintrag), mit beliebig vielen Varianten/Schreibweisen. Letztere werden als Patienten-Identitäten abgebildet (=> Patient-Profil). Die Referenz-Identität wird als aktuell korrekte Variante festgelegt und durch die Angabe von link.assurance='level4' repräsentiert. Es existiert immer genau 1 Link mit diesem Assurance-Level.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/PolicyVersionFormat" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 160,
+    "source" : "fsh-generated/resources/StructureDefinition-PolicyVersionFormat.json",
+    "sourceTail" : "StructureDefinition-PolicyVersionFormat.json",
+    "path" : "StructureDefinition-PolicyVersionFormat.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/PolicyVersionFormat",
+    "version" : "2025.1.0",
+    "name" : "PolicyVersionFormat",
+    "title" : "Policy Version Format",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Versionierungsformat der Policies einer Consent Domain, basierend auf Vorarbeiten der AG Einwilligungsmanagement des InteropForums",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/Position" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 161,
+    "source" : "fsh-generated/resources/StructureDefinition-Position.json",
+    "sourceTail" : "StructureDefinition-Position.json",
+    "path" : "StructureDefinition-Position.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/Position",
+    "version" : "2025.1.0",
+    "name" : "Position",
+    "title" : "Position",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Position (Ordinate) eines Items im Questionnaire. Im Kontext von FHIR ist diese Angabe redundant, wird aber dennoch mitgeführt",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/Property" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 162,
+    "source" : "fsh-generated/resources/StructureDefinition-Property.json",
+    "sourceTail" : "StructureDefinition-Property.json",
+    "path" : "StructureDefinition-Property.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/Property",
+    "version" : "2025.1.0",
+    "name" : "Property",
+    "title" : "Property Element",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Key Value Property Element für Properties zur Individualisierung von Domains, Policies, Modules und Templates",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/Provenance" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 163,
+    "source" : "fsh-generated/resources/StructureDefinition-Provenance.json",
+    "sourceTail" : "StructureDefinition-Provenance.json",
+    "path" : "StructureDefinition-Provenance.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/Provenance",
+    "version" : "2025.1.0",
+    "name" : "Provenance",
+    "title" : "Herkunftsinformationen und Signatur",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Erweitertes Profil der Provenance (Arbeitsgruppe Einwilligungsmanagement) zur Abbildung aller relevanten Informationen für gICS über entsprechende Extensions.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/QuestionnaireLabel" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 164,
+    "source" : "fsh-generated/resources/StructureDefinition-QuestionnaireLabel.json",
+    "sourceTail" : "StructureDefinition-QuestionnaireLabel.json",
+    "path" : "StructureDefinition-QuestionnaireLabel.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/QuestionnaireLabel",
+    "version" : "2025.1.0",
+    "name" : "QuestionnaireLabel",
+    "title" : "Questionnaire Label",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Label in einem Questionnaire",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "purpose" : "Erweiterung für Vergabe eines Labels in Questionnaires",
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/ShortText" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 165,
+    "source" : "fsh-generated/resources/StructureDefinition-ShortText.json",
+    "sourceTail" : "StructureDefinition-ShortText.json",
+    "path" : "StructureDefinition-ShortText.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/ShortText",
+    "version" : "2025.1.0",
+    "name" : "ShortText",
+    "title" : "Short Text",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Kurztext zum Item",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/SignatureLocation" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 166,
+    "source" : "fsh-generated/resources/StructureDefinition-SignatureLocation.json",
+    "sourceTail" : "StructureDefinition-SignatureLocation.json",
+    "path" : "StructureDefinition-SignatureLocation.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/SignatureLocation",
+    "version" : "2025.1.0",
+    "name" : "SignatureLocation",
+    "title" : "SignatureLocation",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Where the signature took place",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/SupportedVersion" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 167,
+    "source" : "fsh-generated/resources/StructureDefinition-SupportedVersion.json",
+    "sourceTail" : "StructureDefinition-SupportedVersion.json",
+    "path" : "StructureDefinition-SupportedVersion.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/SupportedVersion",
+    "version" : "2025.1.0",
+    "name" : "SupportedVersion",
+    "title" : "SupportedVersion",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "unterstüzte Version",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/TemplateVersionFormat" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 168,
+    "source" : "fsh-generated/resources/StructureDefinition-TemplateVersionFormat.json",
+    "sourceTail" : "StructureDefinition-TemplateVersionFormat.json",
+    "path" : "StructureDefinition-TemplateVersionFormat.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/TemplateVersionFormat",
+    "version" : "2025.1.0",
+    "name" : "TemplateVersionFormat",
+    "title" : "Template Version Format",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Versionierungsformat der Templates einer Consent Domain, basierend auf Vorarbeiten der AG Einwilligungsmanagement des InteropForums",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/ValidFromProperty" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 169,
+    "source" : "fsh-generated/resources/StructureDefinition-ValidFromProperty.json",
+    "sourceTail" : "StructureDefinition-ValidFromProperty.json",
+    "path" : "StructureDefinition-ValidFromProperty.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/ValidFromProperty",
+    "version" : "2025.1.0",
+    "name" : "ValidFromProperty",
+    "title" : "ValidFromProperty",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Specifies the point in time from which the domain is valid.",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/VersionLabel" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 170,
+    "source" : "fsh-generated/resources/StructureDefinition-VersionLabel.json",
+    "sourceTail" : "StructureDefinition-VersionLabel.json",
+    "path" : "StructureDefinition-VersionLabel.html",
+    "url" : "https://ths-greifswald.de/fhir/StructureDefinition/gics/VersionLabel",
+    "version" : "2025.1.0",
+    "name" : "VersionLabel",
+    "title" : "Version Label",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Label für eine Zusatz-Version in einem Questionnaire",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "StructureDefinition/identifier-bloomfilter" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 171,
+    "source" : "fsh-generated/resources/StructureDefinition-identifier-bloomfilter.json",
+    "sourceTail" : "StructureDefinition-identifier-bloomfilter.json",
+    "path" : "StructureDefinition-identifier-bloomfilter.html",
+    "url" : "https://ths-greifswald.de/fhir//StructureDefinition/identifier-bloomfilter",
+    "version" : "2025.1.0",
+    "name" : "IdentifierBloomfilter",
+    "title" : "Identifier-Profil für die Abbildung einer Bloomfilters",
+    "titlelang" : {
+    },
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "description" : "Identifier-Profil für die Abbildung einer Bloomfilters",
+    "descriptionlang" : {
+    },
+    "status" : {
+      "class" : "colsd",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Draft"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/BloomfilterTypeVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 172,
+    "source" : "fsh-generated/resources/ValueSet-BloomfilterTypeVS.json",
+    "sourceTail" : "ValueSet-BloomfilterTypeVS.json",
+    "path" : "ValueSet-BloomfilterTypeVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/epix/BloomfilterType",
+    "version" : "2025.1.0",
+    "name" : "BloomfilterType",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsd",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Draft"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/ConsentComponentTypeVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 173,
+    "source" : "fsh-generated/resources/ValueSet-ConsentComponentTypeVS.json",
+    "sourceTail" : "ValueSet-ConsentComponentTypeVS.json",
+    "path" : "ValueSet-ConsentComponentTypeVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/gics/ConsentComponentType",
+    "version" : "2025.1.0",
+    "name" : "ConsentComponentType",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/ConsentPolicyActionVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 174,
+    "source" : "fsh-generated/resources/ValueSet-ConsentPolicyActionVS.json",
+    "sourceTail" : "ValueSet-ConsentPolicyActionVS.json",
+    "path" : "ValueSet-ConsentPolicyActionVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/gics/ConsentPolicyAction",
+    "version" : "2025.1.0",
+    "name" : "ConsentPolicyAction",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/ConsentPolicyActorVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 175,
+    "source" : "fsh-generated/resources/ValueSet-ConsentPolicyActorVS.json",
+    "sourceTail" : "ValueSet-ConsentPolicyActorVS.json",
+    "path" : "ValueSet-ConsentPolicyActorVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/gics/ConsentPolicyActor",
+    "version" : "2025.1.0",
+    "name" : "ConsentPolicyActor",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/ConsentPolicyClassVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 176,
+    "source" : "fsh-generated/resources/ValueSet-ConsentPolicyClassVS.json",
+    "sourceTail" : "ValueSet-ConsentPolicyClassVS.json",
+    "path" : "ValueSet-ConsentPolicyClassVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/gics/ConsentPolicyClass",
+    "version" : "2025.1.0",
+    "name" : "ConsentPolicyClass",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/ConsentPolicyPurposeVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 177,
+    "source" : "fsh-generated/resources/ValueSet-ConsentPolicyPurposeVS.json",
+    "sourceTail" : "ValueSet-ConsentPolicyPurposeVS.json",
+    "path" : "ValueSet-ConsentPolicyPurposeVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/gics/ConsentPolicyPurpose",
+    "version" : "2025.1.0",
+    "name" : "ConsentPolicyPurpose",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/ConsentStatusConsentFullValuesVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 178,
+    "source" : "fsh-generated/resources/ValueSet-ConsentStatusConsentFullValuesVS.json",
+    "sourceTail" : "ValueSet-ConsentStatusConsentFullValuesVS.json",
+    "path" : "ValueSet-ConsentStatusConsentFullValuesVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/gics/ConsentStatusConsentFullValues",
+    "version" : "2025.1.0",
+    "name" : "ConsentStatusConsentFullValues",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/ConsentStatusConsentOptOutFullValuesVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 179,
+    "source" : "fsh-generated/resources/ValueSet-ConsentStatusConsentOptOutFullValuesVS.json",
+    "sourceTail" : "ValueSet-ConsentStatusConsentOptOutFullValuesVS.json",
+    "path" : "ValueSet-ConsentStatusConsentOptOutFullValuesVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/gics/ConsentStatusConsentOptOutFullValues",
+    "version" : "2025.1.0",
+    "name" : "ConsentStatusConsentOptOutFullValues",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/ConsentStatusConsentOptOutShortValuesVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 180,
+    "source" : "fsh-generated/resources/ValueSet-ConsentStatusConsentOptOutShortValuesVS.json",
+    "sourceTail" : "ValueSet-ConsentStatusConsentOptOutShortValuesVS.json",
+    "path" : "ValueSet-ConsentStatusConsentOptOutShortValuesVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/gics/ConsentStatusConsentOptOutShortValues",
+    "version" : "2025.1.0",
+    "name" : "ConsentStatusConsentOptOutShortValues",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/ConsentStatusConsentShortValuesVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 181,
+    "source" : "fsh-generated/resources/ValueSet-ConsentStatusConsentShortValuesVS.json",
+    "sourceTail" : "ValueSet-ConsentStatusConsentShortValuesVS.json",
+    "path" : "ValueSet-ConsentStatusConsentShortValuesVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/gics/ConsentStatusConsentShortValues",
+    "version" : "2025.1.0",
+    "name" : "ConsentStatusConsentShortValues",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/ConsentStatusObjectionFullValuesVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 182,
+    "source" : "fsh-generated/resources/ValueSet-ConsentStatusObjectionFullValuesVS.json",
+    "sourceTail" : "ValueSet-ConsentStatusObjectionFullValuesVS.json",
+    "path" : "ValueSet-ConsentStatusObjectionFullValuesVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/gics/ConsentStatusObjectionFullValues",
+    "version" : "2025.1.0",
+    "name" : "ConsentStatusObjectionFullValues",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/ConsentStatusObjectionShortValuesVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 183,
+    "source" : "fsh-generated/resources/ValueSet-ConsentStatusObjectionShortValuesVS.json",
+    "sourceTail" : "ValueSet-ConsentStatusObjectionShortValuesVS.json",
+    "path" : "ValueSet-ConsentStatusObjectionShortValuesVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/gics/ConsentStatusObjectionShortValues",
+    "version" : "2025.1.0",
+    "name" : "ConsentStatusObjectionShortValues",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/ConsentStatusRefusalFullValuesVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 184,
+    "source" : "fsh-generated/resources/ValueSet-ConsentStatusRefusalFullValuesVS.json",
+    "sourceTail" : "ValueSet-ConsentStatusRefusalFullValuesVS.json",
+    "path" : "ValueSet-ConsentStatusRefusalFullValuesVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/gics/ConsentStatusRefusalFullValues",
+    "version" : "2025.1.0",
+    "name" : "ConsentStatusRefusalFullValues",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/ConsentStatusRefusalShortValuesVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 185,
+    "source" : "fsh-generated/resources/ValueSet-ConsentStatusRefusalShortValuesVS.json",
+    "sourceTail" : "ValueSet-ConsentStatusRefusalShortValuesVS.json",
+    "path" : "ValueSet-ConsentStatusRefusalShortValuesVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/gics/ConsentStatusRefusalShortValues",
+    "version" : "2025.1.0",
+    "name" : "ConsentStatusRefusalShortValues",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/ConsentStatusVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 186,
+    "source" : "fsh-generated/resources/ValueSet-ConsentStatusVS.json",
+    "sourceTail" : "ValueSet-ConsentStatusVS.json",
+    "path" : "ValueSet-ConsentStatusVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/gics/ConsentStatus",
+    "version" : "2025.1.0",
+    "name" : "ConsentStatus",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/ConsentStatusWithdrawalFullValuesVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 187,
+    "source" : "fsh-generated/resources/ValueSet-ConsentStatusWithdrawalFullValuesVS.json",
+    "sourceTail" : "ValueSet-ConsentStatusWithdrawalFullValuesVS.json",
+    "path" : "ValueSet-ConsentStatusWithdrawalFullValuesVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/gics/ConsentStatusWithdrawalFullValues",
+    "version" : "2025.1.0",
+    "name" : "ConsentStatusWithdrawalFullValues",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/ConsentStatusWithdrawalShortValuesVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 188,
+    "source" : "fsh-generated/resources/ValueSet-ConsentStatusWithdrawalShortValuesVS.json",
+    "sourceTail" : "ValueSet-ConsentStatusWithdrawalShortValuesVS.json",
+    "path" : "ValueSet-ConsentStatusWithdrawalShortValuesVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/gics/ConsentStatusWithdrawalShortValues",
+    "version" : "2025.1.0",
+    "name" : "ConsentStatusWithdrawalShortValues",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/IdMatchingTypeVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 189,
+    "source" : "fsh-generated/resources/ValueSet-IdMatchingTypeVS.json",
+    "sourceTail" : "ValueSet-IdMatchingTypeVS.json",
+    "path" : "ValueSet-IdMatchingTypeVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/gics/IdMatchingType",
+    "version" : "2025.1.0",
+    "name" : "IdMatchingType",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/IdatElementsVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 190,
+    "source" : "fsh-generated/resources/ValueSet-IdatElementsVS.json",
+    "sourceTail" : "ValueSet-IdatElementsVS.json",
+    "path" : "ValueSet-IdatElementsVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/dispatcher/IdatElements",
+    "version" : "2025.1.0",
+    "name" : "IdatElements",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/MatchStatusVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 191,
+    "source" : "fsh-generated/resources/ValueSet-MatchStatusVS.json",
+    "sourceTail" : "ValueSet-MatchStatusVS.json",
+    "path" : "ValueSet-MatchStatusVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/epix/MatchStatus",
+    "version" : "2025.1.0",
+    "name" : "MatchStatus",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/PolicyStatusVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 192,
+    "source" : "fsh-generated/resources/ValueSet-PolicyStatusVS.json",
+    "sourceTail" : "ValueSet-PolicyStatusVS.json",
+    "path" : "ValueSet-PolicyStatusVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/gics/PolicyStatus",
+    "version" : "2025.1.0",
+    "name" : "PolicyStatus",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/PolicyVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 193,
+    "source" : "fsh-generated/resources/ValueSet-PolicyVS.json",
+    "sourceTail" : "ValueSet-PolicyVS.json",
+    "path" : "ValueSet-PolicyVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/gics/Policy",
+    "version" : "2025.1.0",
+    "name" : "Policy",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsd",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Draft"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "ValueSet/SaveActionVS" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 194,
+    "source" : "fsh-generated/resources/ValueSet-SaveActionVS.json",
+    "sourceTail" : "ValueSet-SaveActionVS.json",
+    "path" : "ValueSet-SaveActionVS.html",
+    "url" : "https://ths-greifswald.de/fhir/ValueSet/epix/SaveAction",
+    "version" : "2025.1.0",
+    "name" : "SaveAction",
+    "experimental" : false,
+    "date" : "2025-06-12",
+    "status" : {
+      "class" : "colsi",
+      "owner" : "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+      "link" : "https://www.ths-greifswald.de/",
+      "status" : "Active"
+    },
+    "copyright" : "Copyright 2020-2025 Unabhängige Treuhandstelle der Universitätsmedizin Greifswald",
+    "copyrightlang" : {
+    }
+  },
+  "VerificationResult/ConsentQualityControl-example-1" : {
+    "history" : false,
+    "testplan" : false,
+    "testscript" : false,
+    "index" : 195,
+    "source" : "fsh-generated/resources/VerificationResult-ConsentQualityControl-example-1.json",
+    "sourceTail" : "VerificationResult-ConsentQualityControl-example-1.json",
+    "path" : "VerificationResult-ConsentQualityControl-example-1.html",
+    "status" : {
+      "class" : "colsi"
+    }
+  }
+}

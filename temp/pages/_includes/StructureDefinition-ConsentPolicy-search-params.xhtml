@@ -1,0 +1,405 @@
+{% raw %}<table class="list">
+  <tr>
+    <td>
+      <b>Name</b>
+    </td>
+    <td>
+      <b>Type</b>
+    </td>
+    <td>
+      <b>Description</b>
+    </td>
+    <td>
+      <b>Expression</b>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="SearchParameter-ActivityDefinitionCode.html">code</a>
+    </td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#token">token</a>
+    </td>
+    <td>
+      <div>
+        <p>Eindeutiger Code der Consent Policy (ActivityDefiniton)</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>code</code>
+    </td>
+  </tr>
+  <tr>
+    <td>composed-of</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#reference">reference</a>
+    </td>
+    <td>
+      <div>
+        <p>What resource is being referenced</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.relatedArtifact.where(type='composed-of').resource</code>
+    </td>
+  </tr>
+  <tr>
+    <td>context</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#token">token</a>
+    </td>
+    <td>
+      <div>
+        <p>A use context assigned to the activity definition</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>(ActivityDefinition.useContext.value as CodeableConcept)</code>
+    </td>
+  </tr>
+  <tr>
+    <td>context-quantity</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#quantity">quantity</a>
+    </td>
+    <td>
+      <div>
+        <p>A quantity- or range-valued use context assigned to the activity definition</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>(ActivityDefinition.useContext.value as Quantity) | (ActivityDefinition.useContext.value as Range)</code>
+    </td>
+  </tr>
+  <tr>
+    <td>context-type</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#token">token</a>
+    </td>
+    <td>
+      <div>
+        <p>A type of use context assigned to the activity definition</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.useContext.code</code>
+    </td>
+  </tr>
+  <tr>
+    <td>context-type-quantity</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#composite">composite</a>
+    </td>
+    <td>
+      <div>
+        <p>A use context type and quantity- or range-based value assigned to the activity definition</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.useContext</code>
+    </td>
+  </tr>
+  <tr>
+    <td>context-type-value</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#composite">composite</a>
+    </td>
+    <td>
+      <div>
+        <p>A use context type and value assigned to the activity definition</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.useContext</code>
+    </td>
+  </tr>
+  <tr>
+    <td>date</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#date">date</a>
+    </td>
+    <td>
+      <div>
+        <p>The activity definition publication date</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.date</code>
+    </td>
+  </tr>
+  <tr>
+    <td>depends-on</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#reference">reference</a>
+    </td>
+    <td>
+      <div>
+        <p>What resource is being referenced</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.relatedArtifact.where(type='depends-on').resource | ActivityDefinition.library</code>
+    </td>
+  </tr>
+  <tr>
+    <td>derived-from</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#reference">reference</a>
+    </td>
+    <td>
+      <div>
+        <p>What resource is being referenced</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.relatedArtifact.where(type='derived-from').resource</code>
+    </td>
+  </tr>
+  <tr>
+    <td>description</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#string">string</a>
+    </td>
+    <td>
+      <div>
+        <p>The description of the activity definition</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.description</code>
+    </td>
+  </tr>
+  <tr>
+    <td>effective</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#date">date</a>
+    </td>
+    <td>
+      <div>
+        <p>The time during which the activity definition is intended to be in use</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.effectivePeriod</code>
+    </td>
+  </tr>
+  <tr>
+    <td>identifier</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#token">token</a>
+    </td>
+    <td>
+      <div>
+        <p>External identifier for the activity definition</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.identifier</code>
+    </td>
+  </tr>
+  <tr>
+    <td>jurisdiction</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#token">token</a>
+    </td>
+    <td>
+      <div>
+        <p>Intended jurisdiction for the activity definition</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.jurisdiction</code>
+    </td>
+  </tr>
+  <tr>
+    <td>name</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#string">string</a>
+    </td>
+    <td>
+      <div>
+        <p>Computationally friendly name of the activity definition</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.name</code>
+    </td>
+  </tr>
+  <tr>
+    <td>predecessor</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#reference">reference</a>
+    </td>
+    <td>
+      <div>
+        <p>What resource is being referenced</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.relatedArtifact.where(type='predecessor').resource</code>
+    </td>
+  </tr>
+  <tr>
+    <td>publisher</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#string">string</a>
+    </td>
+    <td>
+      <div>
+        <p>Name of the publisher of the activity definition</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.publisher</code>
+    </td>
+  </tr>
+  <tr>
+    <td>status</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#token">token</a>
+    </td>
+    <td>
+      <div>
+        <p>The current status of the activity definition</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.status</code>
+    </td>
+  </tr>
+  <tr>
+    <td>successor</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#reference">reference</a>
+    </td>
+    <td>
+      <div>
+        <p>What resource is being referenced</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.relatedArtifact.where(type='successor').resource</code>
+    </td>
+  </tr>
+  <tr>
+    <td>title</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#string">string</a>
+    </td>
+    <td>
+      <div>
+        <p>The human-friendly name of the activity definition</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.title</code>
+    </td>
+  </tr>
+  <tr>
+    <td>topic</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#token">token</a>
+    </td>
+    <td>
+      <div>
+        <p>Topics associated with the module</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.topic</code>
+    </td>
+  </tr>
+  <tr>
+    <td>url</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#uri">uri</a>
+    </td>
+    <td>
+      <div>
+        <p>The uri that identifies the activity definition</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.url</code>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="SearchParameter-useContextIdentifier.html">useContextIdentifier</a>
+    </td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#token">token</a>
+    </td>
+    <td>
+      <div>
+        <p>Eindeutiger Name (Identifikator) der referenzierten Consent Domain</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>useContext.valueReference.identifier</code>
+    </td>
+  </tr>
+  <tr>
+    <td>version</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#token">token</a>
+    </td>
+    <td>
+      <div>
+        <p>The business version of the activity definition</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>ActivityDefinition.version</code>
+    </td>
+  </tr>
+</table>
+{% endraw %}

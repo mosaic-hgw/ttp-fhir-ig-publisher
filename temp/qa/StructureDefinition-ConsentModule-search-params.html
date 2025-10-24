@@ -1,0 +1,347 @@
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <title>StructureDefinition-ConsentModule-search-params</title>
+  <link rel="stylesheet" href="fhir.css"/>
+</head>
+<body>
+<table class="list">
+  <tr>
+    <td>
+      <b>Name</b>
+    </td>
+    <td>
+      <b>Type</b>
+    </td>
+    <td>
+      <b>Description</b>
+    </td>
+    <td>
+      <b>Expression</b>
+    </td>
+  </tr>
+  <tr>
+    <td>code</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#token">token</a>
+    </td>
+    <td>
+      <div>
+        <p>A code that corresponds to one of its items in the questionnaire</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>Questionnaire.item.code</code>
+    </td>
+  </tr>
+  <tr>
+    <td>context</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#token">token</a>
+    </td>
+    <td>
+      <div>
+        <p>A use context assigned to the questionnaire</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>(Questionnaire.useContext.value as CodeableConcept)</code>
+    </td>
+  </tr>
+  <tr>
+    <td>context-quantity</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#quantity">quantity</a>
+    </td>
+    <td>
+      <div>
+        <p>A quantity- or range-valued use context assigned to the questionnaire</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>(Questionnaire.useContext.value as Quantity) | (Questionnaire.useContext.value as Range)</code>
+    </td>
+  </tr>
+  <tr>
+    <td>context-type</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#token">token</a>
+    </td>
+    <td>
+      <div>
+        <p>A type of use context assigned to the questionnaire</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>Questionnaire.useContext.code</code>
+    </td>
+  </tr>
+  <tr>
+    <td>context-type-quantity</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#composite">composite</a>
+    </td>
+    <td>
+      <div>
+        <p>A use context type and quantity- or range-based value assigned to the questionnaire</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>Questionnaire.useContext</code>
+    </td>
+  </tr>
+  <tr>
+    <td>context-type-value</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#composite">composite</a>
+    </td>
+    <td>
+      <div>
+        <p>A use context type and value assigned to the questionnaire</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>Questionnaire.useContext</code>
+    </td>
+  </tr>
+  <tr>
+    <td>date</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#date">date</a>
+    </td>
+    <td>
+      <div>
+        <p>The questionnaire publication date</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>Questionnaire.date</code>
+    </td>
+  </tr>
+  <tr>
+    <td>definition</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#uri">uri</a>
+    </td>
+    <td>
+      <div>
+        <p>ElementDefinition - details for the item</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>Questionnaire.item.definition</code>
+    </td>
+  </tr>
+  <tr>
+    <td>description</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#string">string</a>
+    </td>
+    <td>
+      <div>
+        <p>The description of the questionnaire</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>Questionnaire.description</code>
+    </td>
+  </tr>
+  <tr>
+    <td>effective</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#date">date</a>
+    </td>
+    <td>
+      <div>
+        <p>The time during which the questionnaire is intended to be in use</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>Questionnaire.effectivePeriod</code>
+    </td>
+  </tr>
+  <tr>
+    <td>identifier</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#token">token</a>
+    </td>
+    <td>
+      <div>
+        <p>External identifier for the questionnaire</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>Questionnaire.identifier</code>
+    </td>
+  </tr>
+  <tr>
+    <td>jurisdiction</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#token">token</a>
+    </td>
+    <td>
+      <div>
+        <p>Intended jurisdiction for the questionnaire</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>Questionnaire.jurisdiction</code>
+    </td>
+  </tr>
+  <tr>
+    <td>name</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#string">string</a>
+    </td>
+    <td>
+      <div>
+        <p>Computationally friendly name of the questionnaire</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>Questionnaire.name</code>
+    </td>
+  </tr>
+  <tr>
+    <td>publisher</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#string">string</a>
+    </td>
+    <td>
+      <div>
+        <p>Name of the publisher of the questionnaire</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>Questionnaire.publisher</code>
+    </td>
+  </tr>
+  <tr>
+    <td>status</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#token">token</a>
+    </td>
+    <td>
+      <div>
+        <p>The current status of the questionnaire</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>Questionnaire.status</code>
+    </td>
+  </tr>
+  <tr>
+    <td>subject-type</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#token">token</a>
+    </td>
+    <td>
+      <div>
+        <p>Resource that can be subject of QuestionnaireResponse</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>Questionnaire.subjectType</code>
+    </td>
+  </tr>
+  <tr>
+    <td>title</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#string">string</a>
+    </td>
+    <td>
+      <div>
+        <p>The human-friendly name of the questionnaire</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>Questionnaire.title</code>
+    </td>
+  </tr>
+  <tr>
+    <td>url</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#uri">uri</a>
+    </td>
+    <td>
+      <div>
+        <p>The uri that identifies the questionnaire</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>Questionnaire.url</code>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="SearchParameter-useContextIdentifier.html">useContextIdentifier</a>
+    </td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#token">token</a>
+    </td>
+    <td>
+      <div>
+        <p>Eindeutiger Name (Identifikator) der referenzierten Consent Domain</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>useContext.valueReference.identifier</code>
+    </td>
+  </tr>
+  <tr>
+    <td>version</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/search.html#token">token</a>
+    </td>
+    <td>
+      <div>
+        <p>The business version of the questionnaire</p>
+
+
+      </div>
+    </td>
+    <td>
+      <code>Questionnaire.version</code>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

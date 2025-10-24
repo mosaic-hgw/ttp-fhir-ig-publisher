@@ -1,0 +1,4545 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://ths-greifswald.de/fhir/ImplementationGuide/ths-greifswald.ttp-fhir-gw> a fhir:ImplementationGuide ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "ths-greifswald.ttp-fhir-gw"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide ths-greifswald.ttp-fhir-gw</b></p><a name=\"ths-greifswald.ttp-fhir-gw\"> </a><a name=\"hcths-greifswald.ttp-fhir-gw\"> </a><h2>IGTTPFHIRGateway</h2><p>The official URL for this implementation guide is: </p><pre>https://ths-greifswald.de/fhir//ImplementationGuide/ths-greifswald.ttp-fhir-gw</pre></div>"^^rdf:XMLLiteral
+  ] ; # 
+  fhir:url [ fhir:v "https://ths-greifswald.de/fhir//ImplementationGuide/ths-greifswald.ttp-fhir-gw"^^xsd:anyURI] ; # 
+  fhir:version [ fhir:v "2025.1.0"] ; # 
+  fhir:name [ fhir:v "IGTTPFHIRGateway"] ; # 
+  fhir:status [ fhir:v "active"] ; # 
+  fhir:date [ fhir:v "2025-10-24T15:09:27+02:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "Unabhängige Treuhandstelle der Universitätsmedizin Greifswald" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://www.ths-greifswald.de/" ]
+     ] )
+  ] ) ; # 
+  fhir:packageId [ fhir:v "ths-greifswald.ttp-fhir-gw"] ; # 
+  fhir:license [ fhir:v "CC0-1.0"] ; # 
+  fhir:fhirVersion ( [ fhir:v "4.0.1"] ) ; # 
+  fhir:dependsOn ( [
+     fhir:id [ fhir:v "hl7tx" ] ;
+     fhir:extension ( [
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment"^^xsd:anyURI ] ;
+       fhir:value [
+         a fhir:markdown ;
+         fhir:v "Automatically added as a dependency - all IGs depend on HL7 Terminology"
+       ]
+     ] ) ;
+     fhir:uri [
+       fhir:v "http://terminology.hl7.org/ImplementationGuide/hl7.terminology"^^xsd:anyURI ;
+       fhir:link <http://terminology.hl7.org/ImplementationGuide/hl7.terminology>
+     ] ;
+     fhir:packageId [ fhir:v "hl7.terminology.r4" ] ;
+     fhir:version [ fhir:v "6.5.0" ]
+  ] [
+     fhir:id [ fhir:v "hl7ext" ] ;
+     fhir:extension ( [
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment"^^xsd:anyURI ] ;
+       fhir:value [
+         a fhir:markdown ;
+         fhir:v "Automatically added as a dependency - all IGs depend on the HL7 Extension Pack"
+       ]
+     ] ) ;
+     fhir:uri [
+       fhir:v "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions"^^xsd:anyURI ;
+       fhir:link <http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions>
+     ] ;
+     fhir:packageId [ fhir:v "hl7.fhir.uv.extensions.r4" ] ;
+     fhir:version [ fhir:v "5.2.0" ]
+  ] [
+     fhir:id [ fhir:v "de_einwilligungsmanagement" ] ;
+     fhir:uri [
+       fhir:v "http://fhir.org/packages/de.einwilligungsmanagement/ImplementationGuide/de.einwilligungsmanagement"^^xsd:anyURI ;
+       fhir:link <http://fhir.org/packages/de.einwilligungsmanagement/ImplementationGuide/de.einwilligungsmanagement>
+     ] ;
+     fhir:packageId [ fhir:v "de.einwilligungsmanagement" ] ;
+     fhir:version [ fhir:v "2.0.0" ]
+  ] [
+     fhir:id [ fhir:v "de_medizininformatikinitiative_kerndatensatz_consent" ] ;
+     fhir:uri [
+       fhir:v "http://fhir.org/packages/de.medizininformatikinitiative.kerndatensatz.consent/ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.consent"^^xsd:anyURI ;
+       fhir:link <http://fhir.org/packages/de.medizininformatikinitiative.kerndatensatz.consent/ImplementationGuide/de.medizininformatikinitiative.kerndatensatz.consent>
+     ] ;
+     fhir:packageId [ fhir:v "de.medizininformatikinitiative.kerndatensatz.consent" ] ;
+     fhir:version [ fhir:v "2025.0.4" ]
+  ] ) ; # 
+  fhir:definition [
+     fhir:extension ( [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "copyrightyear"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "2021+"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "releaselabel"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ci-build"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "autoload-resources"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "path-liquid"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "template/liquid"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "path-liquid"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "input/liquid"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "path-qa"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "temp/qa"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "path-temp"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "temp/pages"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "path-output"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "output"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "path-suppressed-warnings"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "input/ignoreWarnings.txt"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "path-history"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "https://ths-greifswald.de/fhir//history.html"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "template-html"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "template-page.html"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "template-md"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "template-page-md.html"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "apply-contact"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "apply-context"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "apply-copyright"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "apply-jurisdiction"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "apply-license"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "apply-publisher"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "apply-version"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "apply-wg"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "active-tables"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "fmm-definition"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "http://hl7.org/fhir/versions.html#maturity"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "propagate-status"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "excludelogbinaryformat"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "tabbed-snapshots"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency"^^xsd:anyURI ] ;
+       fhir:value [
+         a fhir:code ;
+         fhir:v "hl7.fhir.uv.tools.r4#0.8.0"
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "copyrightyear"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "2021+"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "releaselabel"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ci-build"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "autoload-resources"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "path-liquid"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "template/liquid"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "path-liquid"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "input/liquid"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "path-qa"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "temp/qa"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "path-temp"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "temp/pages"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "path-output"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "output"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "path-suppressed-warnings"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "input/ignoreWarnings.txt"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "path-history"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "https://ths-greifswald.de/fhir//history.html"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "template-html"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "template-page.html"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "template-md"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "template-page-md.html"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "apply-contact"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "apply-context"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "apply-copyright"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "apply-jurisdiction"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "apply-license"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "apply-publisher"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "apply-version"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "apply-wg"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "active-tables"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "fmm-definition"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "http://hl7.org/fhir/versions.html#maturity"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "propagate-status"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "excludelogbinaryformat"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "code"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:code ;
+           fhir:v "tabbed-snapshots"
+         ]
+       ] [
+         fhir:url [ fhir:v "value"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "true"
+         ]
+       ] ) ;
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"^^xsd:anyURI ]
+     ] ) ;
+     fhir:resource ( [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Questionnaire"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Questionnaire/ConsentTemplate-example-1> ;
+         fhir:reference [ fhir:v "Questionnaire/ConsentTemplate-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "<h1>Einwilligungserklärung</h1>" ] ;
+       fhir:example [
+         a fhir:canonical ;
+         fhir:v "https://ths-greifswald.de/fhir//StructureDefinition/ConsentTemplate"^^xsd:anyURI ;
+         fhir:link <https://ths-greifswald.de/fhir//StructureDefinition/ConsentTemplate>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Questionnaire"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Questionnaire/QuestionnaireComposed-example-1> ;
+         fhir:reference [ fhir:v "Questionnaire/QuestionnaireComposed-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "<h1>Einwilligungserklärung</h1>" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Questionnaire"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Questionnaire/QuestionnaireComposed-example-2> ;
+         fhir:reference [ fhir:v "Questionnaire/QuestionnaireComposed-example-2" ]
+       ] ;
+       fhir:name [ fhir:v "<h1>Einwilligungserklärung</h1>" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "SearchParameter"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/SearchParameter/ActivityDefinitionCode> ;
+         fhir:reference [ fhir:v "SearchParameter/ActivityDefinitionCode" ]
+       ] ;
+       fhir:name [ fhir:v "ActivityDefinitionCode" ] ;
+       fhir:description [ fhir:v "Eindeutiger Code der Consent Policy (ActivityDefiniton)" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/AddConsent> ;
+         fhir:reference [ fhir:v "OperationDefinition/AddConsent" ]
+       ] ;
+       fhir:name [ fhir:v "Add a consent related QuestionnaireResponse for a patient" ] ;
+       fhir:description [ fhir:v "Nimmt die Einwilligungsinformationen einschließlich Nebeninformationen (Unterschrift, Scan) für einen (ggf. neuen) Patienten entgegen, um auf dieser Basis eine neue Einwilligung im gICS zu erzeugen. Liefert Bundle vom Typ \"collection\". Das Bundle enthält die errechnete FHIR Consent-Resource, sowie alle für diesen spezifischen Consent relevanten Ressourcen (z.B. QuestionnaireComposed, QuestionnaireResponse, Provenance, Patient)." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/AddConsentOptOut> ;
+         fhir:reference [ fhir:v "OperationDefinition/AddConsentOptOut" ]
+       ] ;
+       fhir:name [ fhir:v "Add a consent related QuestionnaireResponse for a patient in an opt-out context" ] ;
+       fhir:description [ fhir:v "Erstellt die Einwilligungsinformationen in einem Opt-Out-Kontext für einen (ggf. neuen) Patienten, um auf dieser Basis eine neue Einwilligung im gICS zu erzeugen. Liefert Bundle vom Typ \"collection\". Das Bundle enthält die errechnete FHIR Consent-Resource." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Bundle"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Bundle/AddConsent-response-example-1> ;
+         fhir:reference [ fhir:v "Bundle/AddConsent-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "AddConsent-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Bundle"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Bundle/AddConsentOptOut-response-example-1> ;
+         fhir:reference [ fhir:v "Bundle/AddConsentOptOut-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "AddConsentOptOut-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/AddPatient> ;
+         fhir:reference [ fhir:v "OperationDefinition/AddPatient" ]
+       ] ;
+       fhir:name [ fhir:v "addPatient" ] ;
+       fhir:description [ fhir:v "Fügt eine oder mehrere Patientenidentitäten hinzu." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/AddPossibleMatch> ;
+         fhir:reference [ fhir:v "OperationDefinition/AddPossibleMatch" ]
+       ] ;
+       fhir:name [ fhir:v "addPossibleMatch" ] ;
+       fhir:description [ fhir:v "Fügt einen Match zu einem bestimmten MPI-Eintrag einer Domäne hinzu." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/AllConsentsForDomain> ;
+         fhir:reference [ fhir:v "OperationDefinition/AllConsentsForDomain" ]
+       ] ;
+       fhir:name [ fhir:v "All consents for domain" ] ;
+       fhir:description [ fhir:v "Liefert alle Consente einer spezifischen Einwilligungsdomaene. Die Rückgabe erfolgt als Bundle vom Typ \"collection\". Das Bundle enthält je Consent jeweils ein Bundle mit allen für den spezifischen Consent relevanten Ressourcen (TemplateFrame, QuestionnaireComposed, QuestionnaireResponse, Provenance,Patient und i.a. DocumentReference). Details zu den verwendeten Profilen unterhttps://ig.fhir.de/einwilligungsmanagement/stable/Home.html" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/AllConsentsForPerson> ;
+         fhir:reference [ fhir:v "OperationDefinition/AllConsentsForPerson" ]
+       ] ;
+       fhir:name [ fhir:v "All consents for person" ] ;
+       fhir:description [ fhir:v "Liefert alle Consente einer Person einer spezifischen Einwilligungsdomaene. Die Rückgabe erfolgt als Bundle vom Typ \"collection\". Das Bundle enthält je Consent einen Bundle-Entry, der alle für den spezifischen Consent relevanten Ressourcen (z.B. TemplateFrame, QuestionnaireComposed, QuestionnaireResponse, Provenance) enthält. Details zu den verwendeten Profilen unterhttps://ig.fhir.de/einwilligungsmanagement/stable/Home.html" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/AllConsentsForTemplate> ;
+         fhir:reference [ fhir:v "OperationDefinition/AllConsentsForTemplate" ]
+       ] ;
+       fhir:name [ fhir:v "All consents for template" ] ;
+       fhir:description [ fhir:v "Liefert alle Consente eines spezifischen TemplateFrame unter Angabe des TemplateFrame-Identifiers (Vorlagenbezug) per POST-Request. Die Rückgabe erfolgt als Bundle vom Typ \"collection\". Das Bundle enthält je Consent einen Bundle-Entry, der alle für den spezifischen Consent relevanten Ressourcen (z.B. TemplateFrame, QuestionnaireComposed, QuestionnaireResponse, Provenance) enthält. Details zu den verwendeten Profilen unterhttps://ig.fhir.de/einwilligungsmanagement/stable/Home.html" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/AllPolicyStatesForPerson> ;
+         fhir:reference [ fhir:v "OperationDefinition/AllPolicyStatesForPerson" ]
+       ] ;
+       fhir:name [ fhir:v "All policy states for person" ] ;
+       fhir:description [ fhir:v "Liefert alle jemals unterzeichneten Policies einer Person einer spezifischen Einwilligungsdomaene. Die Rückgabe erfolgt als Bundle vom Typ \"collection\". Das Bundle enthält ausschließlich Consent-Ressourcen zur Abbildung der Policies, d.h. je unterzeichneter Policy ist eine Consent-Ressource mit jeweils einer Policy (provision) enthalten.\r\nEs werden alle jemals von Patienten unterzeichneten Policies zurückgegeben (ConsentProvisionType: permit/deny). Policies mit gICS-internem Status UNKNOWN, NOT_ASKED, NOT_CHOSEN, WITHDRAWN, INVALIDATED, REFUSED oder EXPIRED werden mit ConsentProvisionType \"deny\" zurückgegeben.\r\n\r\nSollen nur die jeweils neueste Policies angezeigt werden, ist clientseit eine Filterung anhand Datum, Policyversion etc. erforderlich oder alternativ die Operation currentPolicyStatesForPerson zu nutzen." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/AllConsentsForDomain-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/AllConsentsForDomain-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "AllConsentsForDomain-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Bundle"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Bundle/AllConsentsForDomain-response-example-1> ;
+         fhir:reference [ fhir:v "Bundle/AllConsentsForDomain-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "AllConsentsForDomain-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/AllConsentsForPerson-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/AllConsentsForPerson-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "AllConsentsForPerson-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Bundle"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Bundle/AllConsentsForPerson-response-example-1> ;
+         fhir:reference [ fhir:v "Bundle/AllConsentsForPerson-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "AllConsentsForPerson-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/AllConsentsForTemplate-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/AllConsentsForTemplate-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "AllConsentsForTemplate-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Bundle"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Bundle/AllConsentsForTemplate-response-example-1> ;
+         fhir:reference [ fhir:v "Bundle/AllConsentsForTemplate-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "AllConsentsForTemplate-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/AllPolicyStatesForPerson-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/AllPolicyStatesForPerson-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "AllPolicyStatesForPerson-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Bundle"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Bundle/AllPolicyStatesForPerson-response-example-1> ;
+         fhir:reference [ fhir:v "Bundle/AllPolicyStatesForPerson-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "AllPolicyStatesForPerson-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/AnonymizeOriginals> ;
+         fhir:reference [ fhir:v "OperationDefinition/AnonymizeOriginals" ]
+       ] ;
+       fhir:name [ fhir:v "anonymizeOriginals" ] ;
+       fhir:description [ fhir:v "Anonymisiert eine gegebene Liste von 1-n Originalwerten innerhalb der angegebenen Domäne. Dabei wird der Bezug von Originalwert und Pseudonym dauerhaft únd irreversibel gelöscht." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/AssignIdentity> ;
+         fhir:reference [ fhir:v "OperationDefinition/AssignIdentity" ]
+       ] ;
+       fhir:name [ fhir:v "assignIdentity" ] ;
+       fhir:description [ fhir:v "Verschiebt die Zuordnung einer Identität zu einer Person (MPI-Eintrag) auf eine andere Person, um eine erkannte Dublette (Match Result) zu beheben." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/AssignIdentityByIdentifier> ;
+         fhir:reference [ fhir:v "OperationDefinition/AssignIdentityByIdentifier" ]
+       ] ;
+       fhir:name [ fhir:v "assignIdentityByIdentifier" ] ;
+       fhir:description [ fhir:v "Verschiebt die Zuordnung einer Identität zu einer Person (MPI-Eintrag) auf eine andere Person. Selektionsparameter ist ein Identifier der Identität." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationOutcome"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationOutcome/AssignIdentityByIdentifier-example1> ;
+         fhir:reference [ fhir:v "OperationOutcome/AssignIdentityByIdentifier-example1" ]
+       ] ;
+       fhir:name [ fhir:v "AssignIdentityByIdentifier-example1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/BloomfilterTypeVS> ;
+         fhir:reference [ fhir:v "ValueSet/BloomfilterTypeVS" ]
+       ] ;
+       fhir:name [ fhir:v "BloomfilterType" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "CodeSystem"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/CodeSystem/BloomfilterTypeCS> ;
+         fhir:reference [ fhir:v "CodeSystem/BloomfilterTypeCS" ]
+       ] ;
+       fhir:name [ fhir:v "BloomfilterType" ] ;
+       fhir:description [ fhir:v "Types of Bloomfilters." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/Comment> ;
+         fhir:reference [ fhir:v "StructureDefinition/Comment" ]
+       ] ;
+       fhir:name [ fhir:v "Comment" ] ;
+       fhir:description [ fhir:v "ergänzender Kommentar" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/ConfigurationProperties> ;
+         fhir:reference [ fhir:v "StructureDefinition/ConfigurationProperties" ]
+       ] ;
+       fhir:name [ fhir:v "ConfigurationProperties" ] ;
+       fhir:description [ fhir:v "Configuration Properties (Parameters) in XML format, base64 encoded." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/ConsentDomain> ;
+         fhir:reference [ fhir:v "StructureDefinition/ConsentDomain" ]
+       ] ;
+       fhir:name [ fhir:v "Consent Domain" ] ;
+       fhir:description [ fhir:v "Erweitertes Profil der Consent Management Domain Research Study (Arbeitsgruppe Einwilligungsmanagement) zur Abbildung aller relevanten Domänen-Infos für gICS über entsprechende Extensions" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/ConsentModule> ;
+         fhir:reference [ fhir:v "StructureDefinition/ConsentModule" ]
+       ] ;
+       fhir:name [ fhir:v "Consent Module" ] ;
+       fhir:description [ fhir:v "Wiederverwendbares Consent Module auf Basis des ConsentManagementTemplateModules erweitertet um ausgewählte gICS Eigenschaften" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/ConsentPolicyReference> ;
+         fhir:reference [ fhir:v "StructureDefinition/ConsentPolicyReference" ]
+       ] ;
+       fhir:name [ fhir:v "Consent Policy Reference" ] ;
+       fhir:description [ fhir:v "Referenz auf eine Consent Policy zur Verwendung innerhalb eines Consent Moduls" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/ConsentQualityControl> ;
+         fhir:reference [ fhir:v "StructureDefinition/ConsentQualityControl" ]
+       ] ;
+       fhir:name [ fhir:v "Consent Quality Control" ] ;
+       fhir:description [ fhir:v "Dokumentation des Status der Qualitätsprüfung einer ausgefüllten Einwilligung (QuestionnaireResponse)" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/ConsentTemplate> ;
+         fhir:reference [ fhir:v "StructureDefinition/ConsentTemplate" ]
+       ] ;
+       fhir:name [ fhir:v "Consent Template" ] ;
+       fhir:description [ fhir:v "Einwilligungsvorlage auf Basis des ConsentManagementTemplateFrame erweitertet um ausgewählte gICS Eigenschaften" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Bundle"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Bundle/Consent-Bundle-example-1> ;
+         fhir:reference [ fhir:v "Bundle/Consent-Bundle-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Consent-Bundle-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Consent"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Consent/Consent-example-1> ;
+         fhir:reference [ fhir:v "Consent/Consent-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Consent-example-1" ] ;
+       fhir:example [
+         a fhir:canonical ;
+         fhir:v "https://ths-greifswald.de/fhir/StructureDefinition/gics/Consent"^^xsd:anyURI ;
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/gics/Consent>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Consent"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Consent/Consent-example-2> ;
+         fhir:reference [ fhir:v "Consent/Consent-example-2" ]
+       ] ;
+       fhir:name [ fhir:v "Consent-example-2" ] ;
+       fhir:example [
+         a fhir:canonical ;
+         fhir:v "https://ths-greifswald.de/fhir/StructureDefinition/gics/Consent"^^xsd:anyURI ;
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/gics/Consent>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Consent"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Consent/Consent-example-3> ;
+         fhir:reference [ fhir:v "Consent/Consent-example-3" ]
+       ] ;
+       fhir:name [ fhir:v "Consent-example-3" ] ;
+       fhir:example [
+         a fhir:canonical ;
+         fhir:v "https://ths-greifswald.de/fhir/StructureDefinition/gics/Consent"^^xsd:anyURI ;
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/gics/Consent>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/ConsentComponentTypeVS> ;
+         fhir:reference [ fhir:v "ValueSet/ConsentComponentTypeVS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentComponentType" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "CodeSystem"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/CodeSystem/ConsentComponentTypeCS> ;
+         fhir:reference [ fhir:v "CodeSystem/ConsentComponentTypeCS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentComponentType" ] ;
+       fhir:description [ fhir:v "Typen der für gICS relevanten Consent-Componenten zur Unterscheidung als Suchkriterium" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Questionnaire"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Questionnaire/ConsentModule-example-1> ;
+         fhir:reference [ fhir:v "Questionnaire/ConsentModule-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentModule-example-1" ] ;
+       fhir:example [
+         a fhir:canonical ;
+         fhir:v "https://ths-greifswald.de/fhir//StructureDefinition/ConsentModule"^^xsd:anyURI ;
+         fhir:link <https://ths-greifswald.de/fhir//StructureDefinition/ConsentModule>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/ConsentPolicy> ;
+         fhir:reference [ fhir:v "StructureDefinition/ConsentPolicy" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentPolicy" ] ;
+       fhir:description [ fhir:v "Abbildung aller relevanten Information zur Verwaltung wiederverwendbarer Einwilligungspolicies mit gICS" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/ConsentPolicyActionVS> ;
+         fhir:reference [ fhir:v "ValueSet/ConsentPolicyActionVS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentPolicyAction" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "CodeSystem"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/CodeSystem/ConsentPolicyActionCS> ;
+         fhir:reference [ fhir:v "CodeSystem/ConsentPolicyActionCS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentPolicyAction" ] ;
+       fhir:description [ fhir:v "Extensible description of the permissible (data processing-) action resulting from consented module or policy." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/ConsentPolicyActorVS> ;
+         fhir:reference [ fhir:v "ValueSet/ConsentPolicyActorVS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentPolicyActor" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "CodeSystem"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/CodeSystem/ConsentPolicyActorCS> ;
+         fhir:reference [ fhir:v "CodeSystem/ConsentPolicyActorCS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentPolicyActor" ] ;
+       fhir:description [ fhir:v "Expandable categorisation of consumer/requestor of a consent enforcement request  related to a specific consent component (e.g. policy or module)" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/ConsentPolicyClassVS> ;
+         fhir:reference [ fhir:v "ValueSet/ConsentPolicyClassVS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentPolicyClass" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "CodeSystem"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/CodeSystem/ConsentPolicyClassCS> ;
+         fhir:reference [ fhir:v "CodeSystem/ConsentPolicyClassCS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentPolicyClass" ] ;
+       fhir:description [ fhir:v "Extensible description of the application perspective of a ConsentPolicy (e.g. selected data view 'IDAT')" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/ConsentPolicyPurposeVS> ;
+         fhir:reference [ fhir:v "ValueSet/ConsentPolicyPurposeVS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentPolicyPurpose" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "CodeSystem"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/CodeSystem/ConsentPolicyPurposeCS> ;
+         fhir:reference [ fhir:v "CodeSystem/ConsentPolicyPurposeCS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentPolicyPurpose" ] ;
+       fhir:description [ fhir:v "Expandable specification of the application context and/or scope of a consent policy or module" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "VerificationResult"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/VerificationResult/ConsentQualityControl-example-1> ;
+         fhir:reference [ fhir:v "VerificationResult/ConsentQualityControl-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentQualityControl-example-1" ] ;
+       fhir:example [
+         a fhir:canonical ;
+         fhir:v "https://ths-greifswald.de/fhir/StructureDefinition/gics/VerificationResult/ConsentQualityControl"^^xsd:anyURI ;
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/gics/VerificationResult/ConsentQualityControl>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/ConsentStatusVS> ;
+         fhir:reference [ fhir:v "ValueSet/ConsentStatusVS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentStatus" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "CodeSystem"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/CodeSystem/ConsentStatusCS> ;
+         fhir:reference [ fhir:v "CodeSystem/ConsentStatusCS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentStatus" ] ;
+       fhir:description [ fhir:v " consent states are used to depict the participant’s will. Therefore, documentation should allow different status values. Further details from https://doi.org/10.1186/s12967-020-02457-y" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/ConsentStatusConsentFullValuesVS> ;
+         fhir:reference [ fhir:v "ValueSet/ConsentStatusConsentFullValuesVS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentStatusConsentFullValues" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/ConsentStatusConsentOptOutFullValuesVS> ;
+         fhir:reference [ fhir:v "ValueSet/ConsentStatusConsentOptOutFullValuesVS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentStatusConsentOptOutFullValues" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/ConsentStatusConsentOptOutShortValuesVS> ;
+         fhir:reference [ fhir:v "ValueSet/ConsentStatusConsentOptOutShortValuesVS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentStatusConsentOptOutShortValues" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/ConsentStatusConsentShortValuesVS> ;
+         fhir:reference [ fhir:v "ValueSet/ConsentStatusConsentShortValuesVS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentStatusConsentShortValues" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/ConsentStatusObjectionFullValuesVS> ;
+         fhir:reference [ fhir:v "ValueSet/ConsentStatusObjectionFullValuesVS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentStatusObjectionFullValues" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/ConsentStatusObjectionShortValuesVS> ;
+         fhir:reference [ fhir:v "ValueSet/ConsentStatusObjectionShortValuesVS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentStatusObjectionShortValues" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/ConsentStatusRefusalFullValuesVS> ;
+         fhir:reference [ fhir:v "ValueSet/ConsentStatusRefusalFullValuesVS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentStatusRefusalFullValues" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/ConsentStatusRefusalShortValuesVS> ;
+         fhir:reference [ fhir:v "ValueSet/ConsentStatusRefusalShortValuesVS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentStatusRefusalShortValues" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/ConsentStatusWithdrawalFullValuesVS> ;
+         fhir:reference [ fhir:v "ValueSet/ConsentStatusWithdrawalFullValuesVS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentStatusWithdrawalFullValues" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/ConsentStatusWithdrawalShortValuesVS> ;
+         fhir:reference [ fhir:v "ValueSet/ConsentStatusWithdrawalShortValuesVS" ]
+       ] ;
+       fhir:name [ fhir:v "ConsentStatusWithdrawalShortValues" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/Created> ;
+         fhir:reference [ fhir:v "StructureDefinition/Created" ]
+       ] ;
+       fhir:name [ fhir:v "Created" ] ;
+       fhir:description [ fhir:v "Erstellungsdatum der Ressource/Information" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/CurrentConsentForPersonAndTemplate> ;
+         fhir:reference [ fhir:v "OperationDefinition/CurrentConsentForPersonAndTemplate" ]
+       ] ;
+       fhir:name [ fhir:v "Current consent for person and template" ] ;
+       fhir:description [ fhir:v "Liefert den aktuellen Consent einer Person bezogen auf eine spezifische Einwilligungsvorlage (unter Angabe des TemplateFrame-Identifiers) per POST-Request. Aktuell bedeutet <b>\"höchste Version der Einwilligungsvorlage\" UND \"jüngstes Datum\"</b>. Die Rückgabe erfolgt als Bundle vom Typ \"collection\". Das Bundle enthält alle für den spezifischen Consent relevanten Ressourcen (z.B. TemplateFrame, QuestionnaireComposed, QuestionnaireResponse, Provenance). Details zu den verwendeten Profilen unterhttps://ig.fhir.de/einwilligungsmanagement/stable/Home.html" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/CurrentPolicyStatesForPerson> ;
+         fhir:reference [ fhir:v "OperationDefinition/CurrentPolicyStatesForPerson" ]
+       ] ;
+       fhir:name [ fhir:v "Current policy states for person" ] ;
+       fhir:description [ fhir:v "Liefert die aktuellen, gültigen Policies einer Person einer spezifischen Einwilligungsdomaene (Status: permit, deny). Die Rückgabe erfolgt als Bundle vom Typ \"collection\". Das Bundle enthält ausschließlich Consent-Ressourcen zur Abbildung der Policies, d.h. je unterzeichneter Policy ist eine Consent-Ressource mit jeweils einer Policy (provision) enthalten.\r\n\r\nPer default werden alle aktuell gültigen vom Patienten unterzeichneten Policies zurückgegeben (Accepted=Permit, Declined=Deny, Unknown=Deny). Sollen eingewilligte Policies mit Status \"Unknown\" ignoriert werden (mittels UNKNOWN können detailliertere Statusangaben wie UNKNOWN, NOT_ASKED, NOT_CHOSEN, WITHDRAWN, INVALIDATED, REFUSED und EXPIRED intern gruppiert werden) , kann dies parametrisiert werden (checkconsentconfig.unknownStateIsConsideredAsDecline=false)." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/CurrentConsentForPersonAndTemplate-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/CurrentConsentForPersonAndTemplate-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "CurrentConsentForPersonAndTemplate-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/CurrentPolicyStatesForPerson-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/CurrentPolicyStatesForPerson-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "CurrentPolicyStatesForPerson-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Bundle"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Bundle/CurrentPolicyStatesForPerson-response-example-1> ;
+         fhir:reference [ fhir:v "Bundle/CurrentPolicyStatesForPerson-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "CurrentPolicyStatesForPerson-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/CustomIdatValues> ;
+         fhir:reference [ fhir:v "StructureDefinition/CustomIdatValues" ]
+       ] ;
+       fhir:name [ fhir:v "Custom IDAT Values" ] ;
+       fhir:description [ fhir:v "Set von bis zu zehn individualisierbaren Werten zur Dokumentation von personenidentifizierenden Daten im E-PIX" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/DeletePseudonyms> ;
+         fhir:reference [ fhir:v "OperationDefinition/DeletePseudonyms" ]
+       ] ;
+       fhir:name [ fhir:v "deletePseudonyms" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/DePseudonymize> ;
+         fhir:reference [ fhir:v "OperationDefinition/DePseudonymize" ]
+       ] ;
+       fhir:name [ fhir:v "dePseudonymize" ] ;
+       fhir:description [ fhir:v "Abfrage je eines Originalwertes für eine Liste von 1-n Pseudonymen und eine spezifische Domäne." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "CodeSystem"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/CodeSystem/DesignationUseCS> ;
+         fhir:reference [ fhir:v "CodeSystem/DesignationUseCS" ]
+       ] ;
+       fhir:name [ fhir:v "DesignationUse" ] ;
+       fhir:description [ fhir:v "Use codes (contexts) for terminology designations" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "SearchParameter"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/SearchParameter/domain> ;
+         fhir:reference [ fhir:v "SearchParameter/domain" ]
+       ] ;
+       fhir:name [ fhir:v "domain" ] ;
+       fhir:description [ fhir:v "Eindeutiger Name (Identifikator) der referenzierten Consent Domain" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/Consent> ;
+         fhir:reference [ fhir:v "StructureDefinition/Consent" ]
+       ] ;
+       fhir:name [ fhir:v "Einwilligungsinformationen" ] ;
+       fhir:description [ fhir:v "Angepasstes FHIR Consent Profil auf Basis des offiziellen [Consent-Profils](https://ig.fhir.de/einwilligungsmanagement/stable/Consent.html) der Hl7 AG Einwilligungsmanagement erweitertet um ausgewählte gICS Eigenschaften." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Bundle"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Bundle/example-Batch-provideCD> ;
+         fhir:reference [ fhir:v "Bundle/example-Batch-provideCD" ]
+       ] ;
+       fhir:name [ fhir:v "example-Batch-provideCD" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Bundle"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Bundle/example-Batch-verify-consent-state> ;
+         fhir:reference [ fhir:v "Bundle/example-Batch-verify-consent-state" ]
+       ] ;
+       fhir:name [ fhir:v "example-Batch-verify-consent-state" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Bundle"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Bundle/example-BatchResponse-provideCD> ;
+         fhir:reference [ fhir:v "Bundle/example-BatchResponse-provideCD" ]
+       ] ;
+       fhir:name [ fhir:v "example-BatchResponse-provideCD" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Bundle"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Bundle/example-BatchResponse-verify-consent-state> ;
+         fhir:reference [ fhir:v "Bundle/example-BatchResponse-verify-consent-state" ]
+       ] ;
+       fhir:name [ fhir:v "example-BatchResponse-verify-consent-state" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/ExchangeFormatDefinition> ;
+         fhir:reference [ fhir:v "StructureDefinition/ExchangeFormatDefinition" ]
+       ] ;
+       fhir:name [ fhir:v "ExchangeFormatDefinition" ] ;
+       fhir:description [ fhir:v "Die in diesem Bundle enthaltenen FHIR-Ressourcen definieren in ihrer Gesamtheit ein oder mehrere Einwiliigungs-Vorlagen (Templates, FHIR-Questionnaires) zu einem bestimmten Kontext." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/ExpirationProperty> ;
+         fhir:reference [ fhir:v "StructureDefinition/ExpirationProperty" ]
+       ] ;
+       fhir:name [ fhir:v "Expiration Property" ] ;
+       fhir:description [ fhir:v "Key Value Expiration Property Element zur Definition von Gültigkeitszeiträumen" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/ExternalProperty> ;
+         fhir:reference [ fhir:v "StructureDefinition/ExternalProperty" ]
+       ] ;
+       fhir:name [ fhir:v "External Property Element" ] ;
+       fhir:description [ fhir:v "Key Value Property Element für External Properties zur Individualisierung von Domains, Policies, Modules und Templates" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/FreeTextDefAttributes> ;
+         fhir:reference [ fhir:v "StructureDefinition/FreeTextDefAttributes" ]
+       ] ;
+       fhir:name [ fhir:v "FreeTextDef Attributes" ] ;
+       fhir:description [ fhir:v "gics-spezifische Attribute von frei definierten Eingaben" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/GetAllConsentedIdsFor> ;
+         fhir:reference [ fhir:v "OperationDefinition/GetAllConsentedIdsFor" ]
+       ] ;
+       fhir:name [ fhir:v "Get all consented Identifiers for person and template" ] ;
+       fhir:description [ fhir:v "Abruf aller Identifier eines bestimmten benannten Identifier-Typs (z.b. studyPsn) für eine bestimmte Policy (Coding) und Domäne. Zurück geliefert wird eine Liste von eingewilligten Identifiern in Bezug auf die spezifizierte Policy." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/GetAllConsentedIdsFor-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/GetAllConsentedIdsFor-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "GetAllConsentedIdsFor-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/GetAllConsentedIdsFor-response-example-1> ;
+         fhir:reference [ fhir:v "Parameters/GetAllConsentedIdsFor-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "GetAllConsentedIdsFor-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/Config> ;
+         fhir:reference [ fhir:v "StructureDefinition/Config" ]
+       ] ;
+       fhir:name [ fhir:v "gics client definable configuration Config" ] ;
+       fhir:description [ fhir:v "giCS client definable configuration parameters for use as input parameters in multiple giCS operations." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/Provenance> ;
+         fhir:reference [ fhir:v "StructureDefinition/Provenance" ]
+       ] ;
+       fhir:name [ fhir:v "Herkunftsinformationen und Signatur" ] ;
+       fhir:description [ fhir:v "Erweitertes Profil der Provenance (Arbeitsgruppe Einwilligungsmanagement) zur Abbildung aller relevanten Informationen für gICS über entsprechende Extensions." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/Idat> ;
+         fhir:reference [ fhir:v "StructureDefinition/Idat" ]
+       ] ;
+       fhir:name [ fhir:v "IDAT" ] ;
+       fhir:description [ fhir:v "Patienten-Profil zur Übermittlung von angeforderten IDAT an die fTTP für den Clearing-Prozess." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Patient"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Patient/Idat-example-1> ;
+         fhir:reference [ fhir:v "Patient/Idat-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Idat-example-1" ] ;
+       fhir:example [
+         a fhir:canonical ;
+         fhir:v "https://ths-greifswald.de/fhir/StructureDefinition/dispatcher/Patient/Idat"^^xsd:anyURI ;
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/dispatcher/Patient/Idat>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/IdatElementsVS> ;
+         fhir:reference [ fhir:v "ValueSet/IdatElementsVS" ]
+       ] ;
+       fhir:name [ fhir:v "IdatElements" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "CodeSystem"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/CodeSystem/IdatElementsCS> ;
+         fhir:reference [ fhir:v "CodeSystem/IdatElementsCS" ]
+       ] ;
+       fhir:name [ fhir:v "IdatElements" ] ;
+       fhir:description [ fhir:v "Element names for use in $requestTasks operation." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:complex-type"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/identifier-bloomfilter> ;
+         fhir:reference [ fhir:v "StructureDefinition/identifier-bloomfilter" ]
+       ] ;
+       fhir:name [ fhir:v "Identifier-Profil für die Abbildung einer Bloomfilters" ] ;
+       fhir:description [ fhir:v "Identifier-Profil für die Abbildung einer Bloomfilters" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/IdMatchingTypeVS> ;
+         fhir:reference [ fhir:v "ValueSet/IdMatchingTypeVS" ]
+       ] ;
+       fhir:name [ fhir:v "IdMatchingType" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "CodeSystem"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/CodeSystem/IdMatchingTypeCS> ;
+         fhir:reference [ fhir:v "CodeSystem/IdMatchingTypeCS" ]
+       ] ;
+       fhir:name [ fhir:v "IdMatchingType" ] ;
+       fhir:description [ fhir:v "ID matching types used in consent management" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/InsertValuePseudonymPairs> ;
+         fhir:reference [ fhir:v "OperationDefinition/InsertValuePseudonymPairs" ]
+       ] ;
+       fhir:name [ fhir:v "insertValuePseudonymPairs" ] ;
+       fhir:description [ fhir:v "Fügt ein Wertepaar bestehend aus Originalwert und Pseudonym in eine vorkonfigurierte Domäne ein, z.B. für die Migration von Bestandspseudonymen" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/IsConsented-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/IsConsented-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "IsConsented-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/IsConsented-request-example-2> ;
+         fhir:reference [ fhir:v "Parameters/IsConsented-request-example-2" ]
+       ] ;
+       fhir:name [ fhir:v "IsConsented-request-example-2" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/IsConsented-response-example-1> ;
+         fhir:reference [ fhir:v "Parameters/IsConsented-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "IsConsented-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/MatchStatusVS> ;
+         fhir:reference [ fhir:v "ValueSet/MatchStatusVS" ]
+       ] ;
+       fhir:name [ fhir:v "MatchStatus" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "CodeSystem"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/CodeSystem/MatchStatusCS> ;
+         fhir:reference [ fhir:v "CodeSystem/MatchStatusCS" ]
+       ] ;
+       fhir:name [ fhir:v "MatchStatus" ] ;
+       fhir:description [ fhir:v "Possible match statuses in the context of adding patient identities." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ActivityDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ActivityDefinition/ConsentPolicy-example-1> ;
+         fhir:reference [ fhir:v "ActivityDefinition/ConsentPolicy-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Medizinische Daten erheben" ] ;
+       fhir:description [ fhir:v "Beispiel Consent Policy für die Erhebung medizinischer Daten im Rahmen eines Forschungsprojektes" ] ;
+       fhir:example [
+         a fhir:canonical ;
+         fhir:v "https://ths-greifswald.de/fhir/StructureDefinition/gics/ActivityDefinition/ConsentPolicy"^^xsd:anyURI ;
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/gics/ActivityDefinition/ConsentPolicy>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ActivityDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ActivityDefinition/ConsentPolicy-example-2> ;
+         fhir:reference [ fhir:v "ActivityDefinition/ConsentPolicy-example-2" ]
+       ] ;
+       fhir:name [ fhir:v "Medizinische Daten nutzen" ] ;
+       fhir:description [ fhir:v "Beispiel Consent Policy für die Nutzung medizinischer Daten im Rahmen eines Forschungsprojektes" ] ;
+       fhir:example [
+         a fhir:canonical ;
+         fhir:v "https://ths-greifswald.de/fhir/StructureDefinition/gics/ActivityDefinition/ConsentPolicy"^^xsd:anyURI ;
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/gics/ActivityDefinition/ConsentPolicy>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ActivityDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ActivityDefinition/ConsentPolicy-example-3> ;
+         fhir:reference [ fhir:v "ActivityDefinition/ConsentPolicy-example-3" ]
+       ] ;
+       fhir:name [ fhir:v "Medizinische Daten speichern" ] ;
+       fhir:description [ fhir:v "Beispiel Consent Policy für die Speicherung medizinischer Daten im Rahmen eines Forschungsprojektes" ] ;
+       fhir:example [
+         a fhir:canonical ;
+         fhir:v "https://ths-greifswald.de/fhir/StructureDefinition/gics/ActivityDefinition/ConsentPolicy"^^xsd:anyURI ;
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/gics/ActivityDefinition/ConsentPolicy>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ResearchStudy"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ResearchStudy/ConsentDomain-example-2> ;
+         fhir:reference [ fhir:v "ResearchStudy/ConsentDomain-example-2" ]
+       ] ;
+       fhir:name [ fhir:v "MII" ] ;
+       fhir:description [ fhir:v "Medizininformatik Initiative" ] ;
+       fhir:example [
+         a fhir:canonical ;
+         fhir:v "https://ths-greifswald.de/fhir//StructureDefinition/ConsentDomain"^^xsd:anyURI ;
+         fhir:link <https://ths-greifswald.de/fhir//StructureDefinition/ConsentDomain>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ResearchStudy"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ResearchStudy/ConsentDomain-example-1> ;
+         fhir:reference [ fhir:v "ResearchStudy/ConsentDomain-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "MIRACUM" ] ;
+       fhir:description [ fhir:v "Test-Domäne zur Veranschaulichung von FHIR-Aufrufen" ] ;
+       fhir:example [
+         a fhir:canonical ;
+         fhir:v "https://ths-greifswald.de/fhir//StructureDefinition/ConsentDomain"^^xsd:anyURI ;
+         fhir:link <https://ths-greifswald.de/fhir//StructureDefinition/ConsentDomain>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ResearchStudy"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ResearchStudy/ConsentDomain-example-3> ;
+         fhir:reference [ fhir:v "ResearchStudy/ConsentDomain-example-3" ]
+       ] ;
+       fhir:name [ fhir:v "MIRACUM" ] ;
+       fhir:description [ fhir:v "Test-Domäne zur Veranschaulichung von FHIR-Aufrufen" ] ;
+       fhir:example [
+         a fhir:canonical ;
+         fhir:v "https://ths-greifswald.de/fhir//StructureDefinition/ConsentDomain"^^xsd:anyURI ;
+         fhir:link <https://ths-greifswald.de/fhir//StructureDefinition/ConsentDomain>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/ModuleVersionFormat> ;
+         fhir:reference [ fhir:v "StructureDefinition/ModuleVersionFormat" ]
+       ] ;
+       fhir:name [ fhir:v "Module Version Format" ] ;
+       fhir:description [ fhir:v "Versionierungsformat der Module einer Consent Domain, basierend auf Vorarbeiten der AG Einwilligungsmanagement des InteropForums" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationOutcome"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationOutcome/OperationOutcome-AssignIdentity-response-example-1> ;
+         fhir:reference [ fhir:v "OperationOutcome/OperationOutcome-AssignIdentity-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "OperationOutcome-AssignIdentity-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationOutcome"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationOutcome/OperationOutcome-RemovePossibleMatches-response-example-1> ;
+         fhir:reference [ fhir:v "OperationOutcome/OperationOutcome-RemovePossibleMatches-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "OperationOutcome-RemovePossibleMatches-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationOutcome"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationOutcome/OperationOutcome-UpdateBf-response-example-1> ;
+         fhir:reference [ fhir:v "OperationOutcome/OperationOutcome-UpdateBf-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "OperationOutcome-UpdateBf-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-AddConsent-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-AddConsent-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-AddConsent-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-AddConsentOptOut-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-AddConsentOptOut-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-AddConsentOptOut-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-AddPatient-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-AddPatient-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-AddPatient-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-AddPatient-response-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-AddPatient-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-AddPatient-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-AddPossibleMatch-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-AddPossibleMatch-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-AddPossibleMatch-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-AddPossibleMatch-response-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-AddPossibleMatch-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-AddPossibleMatch-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-AnonymizeOriginals-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-AnonymizeOriginals-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-AnonymizeOriginals-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-AnonymizeOriginals-response-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-AnonymizeOriginals-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-AnonymizeOriginals-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-AssignIdentity-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-AssignIdentity-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-AssignIdentity-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-AssignIdentityByIdentifier-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-AssignIdentityByIdentifier-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-AssignIdentityByIdentifier-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-DeletePseudonyms-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-DeletePseudonyms-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-DeletePseudonyms-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-DeletePseudonyms-response-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-DeletePseudonyms-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-DeletePseudonyms-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-DePseudonymize-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-DePseudonymize-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-DePseudonymize-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-DePseudonymize-response-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-DePseudonymize-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-DePseudonymize-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-DePseudonymize-response-example-2> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-DePseudonymize-response-example-2" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-DePseudonymize-response-example-2" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-InsertValuePseudonymPairs-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-InsertValuePseudonymPairs-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-InsertValuePseudonymPairs-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-InsertValuePseudonymPairs-response-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-InsertValuePseudonymPairs-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-InsertValuePseudonymPairs-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-InsertValuePseudonymPairs-response-example-2> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-InsertValuePseudonymPairs-response-example-2" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-InsertValuePseudonymPairs-response-example-2" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-ProvidePatientData-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-ProvidePatientData-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-ProvidePatientData-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-Pseudonymize-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-Pseudonymize-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-Pseudonymize-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-Pseudonymize-response-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-Pseudonymize-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-Pseudonymize-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-Pseudonymize-response-example-2> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-Pseudonymize-response-example-2" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-Pseudonymize-response-example-2" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-PseudonymizeAllowCreate-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-PseudonymizeAllowCreate-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-PseudonymizeAllowCreate-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-PseudonymizeAllowCreate-response-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-PseudonymizeAllowCreate-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-PseudonymizeAllowCreate-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-PseudonymizeSecondary-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-PseudonymizeSecondary-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-PseudonymizeSecondary-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-PseudonymizeSecondary-response-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-PseudonymizeSecondary-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-PseudonymizeSecondary-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-PseudonymizeSecondary-response-example-2> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-PseudonymizeSecondary-response-example-2" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-PseudonymizeSecondary-response-example-2" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-QueryPossibleMatches-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-QueryPossibleMatches-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-QueryPossibleMatches-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-QueryPossibleMatches-response-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-QueryPossibleMatches-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-QueryPossibleMatches-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-RemovePossibleMatches-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-RemovePossibleMatches-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-RemovePossibleMatches-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-RequestPsnFromBfWorkflow-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-RequestPsnFromBfWorkflow-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-RequestPsnFromBfWorkflow-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-RequestPsnFromBfWorkflow-response-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-RequestPsnFromBfWorkflow-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-RequestPsnFromBfWorkflow-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-RequestPsnWorkflow-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-RequestPsnWorkflow-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-RequestPsnWorkflow-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-RequestPsnWorkflow-response-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-RequestPsnWorkflow-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-RequestPsnWorkflow-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-RequestTasks-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-RequestTasks-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-RequestTasks-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-RequestTasks-response-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-RequestTasks-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-RequestTasks-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-SetReferenceIdentity-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-SetReferenceIdentity-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-SetReferenceIdentity-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-SetReferenceIdentity-response-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-SetReferenceIdentity-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-SetReferenceIdentity-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-UpdateBf-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-UpdateBf-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-UpdateBf-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-UpdatePatient-request-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-UpdatePatient-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-UpdatePatient-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Parameters"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Parameters/Parameters-UpdatePatient-response-example-1> ;
+         fhir:reference [ fhir:v "Parameters/Parameters-UpdatePatient-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Parameters-UpdatePatient-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/Patient> ;
+         fhir:reference [ fhir:v "StructureDefinition/Patient" ]
+       ] ;
+       fhir:name [ fhir:v "Patient" ] ;
+       fhir:description [ fhir:v "Patienten-Identität (Variante/Schreibweise) einer realen Person (vgl. auch MPI Eintrag, Person-Profil)." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/PatientPseudonymized> ;
+         fhir:reference [ fhir:v "StructureDefinition/PatientPseudonymized" ]
+       ] ;
+       fhir:name [ fhir:v "Patient pseudonymisiert" ] ;
+       fhir:description [ fhir:v "Patienten-Profil im Kontext der Pseudonymisierung." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/IsConsented> ;
+         fhir:reference [ fhir:v "OperationDefinition/IsConsented" ]
+       ] ;
+       fhir:name [ fhir:v "Patient's consent status for a defined policy" ] ;
+       fhir:description [ fhir:v "Liefert den Einwilligungsstatus eines Patienten für eine spezifische Policy per POST-Request. Die Rückgabe erfolgt als Parameters-Ressource." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Patient"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Patient/Patient-example-1> ;
+         fhir:reference [ fhir:v "Patient/Patient-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Patient-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Patient"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Patient/Patient-example-2> ;
+         fhir:reference [ fhir:v "Patient/Patient-example-2" ]
+       ] ;
+       fhir:name [ fhir:v "Patient-example-2" ] ;
+       fhir:example [
+         a fhir:canonical ;
+         fhir:v "https://ths-greifswald.de/fhir/StructureDefinition/epix/Patient"^^xsd:anyURI ;
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/epix/Patient>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Patient"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Patient/PatientPseudonymized-example-1> ;
+         fhir:reference [ fhir:v "Patient/PatientPseudonymized-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "PatientPseudonymized-example-1" ] ;
+       fhir:example [
+         a fhir:canonical ;
+         fhir:v "https://ths-greifswald.de/fhir/StructureDefinition/fttp/PatientPseudonymized"^^xsd:anyURI ;
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/fttp/PatientPseudonymized>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/Person> ;
+         fhir:reference [ fhir:v "StructureDefinition/Person" ]
+       ] ;
+       fhir:name [ fhir:v "Person" ] ;
+       fhir:description [ fhir:v "Allgemeines Personen-Profil. Repräsentiert die reale Person (MPI Eintrag), mit beliebig vielen Varianten/Schreibweisen. Letztere werden als Patienten-Identitäten abgebildet (=> Patient-Profil). Die Referenz-Identität wird als aktuell korrekte Variante festgelegt und durch die Angabe von link.assurance='level4' repräsentiert. Es existiert immer genau 1 Link mit diesem Assurance-Level." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Person"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Person/Person-example-1> ;
+         fhir:reference [ fhir:v "Person/Person-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Person-example-1" ] ;
+       fhir:example [
+         a fhir:canonical ;
+         fhir:v "https://ths-greifswald.de/fhir/StructureDefinition/epix/Person"^^xsd:anyURI ;
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/epix/Person>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/PolicyVS> ;
+         fhir:reference [ fhir:v "ValueSet/PolicyVS" ]
+       ] ;
+       fhir:name [ fhir:v "Policy" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "CodeSystem"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/CodeSystem/PolicyCS> ;
+         fhir:reference [ fhir:v "CodeSystem/PolicyCS" ]
+       ] ;
+       fhir:name [ fhir:v "Policy" ] ;
+       fhir:description [ fhir:v "Policies used in consent management" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/PolicyVersionFormat> ;
+         fhir:reference [ fhir:v "StructureDefinition/PolicyVersionFormat" ]
+       ] ;
+       fhir:name [ fhir:v "Policy Version Format" ] ;
+       fhir:description [ fhir:v "Versionierungsformat der Policies einer Consent Domain, basierend auf Vorarbeiten der AG Einwilligungsmanagement des InteropForums" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/PolicyStatusVS> ;
+         fhir:reference [ fhir:v "ValueSet/PolicyStatusVS" ]
+       ] ;
+       fhir:name [ fhir:v "PolicyStatus" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/Position> ;
+         fhir:reference [ fhir:v "StructureDefinition/Position" ]
+       ] ;
+       fhir:name [ fhir:v "Position" ] ;
+       fhir:description [ fhir:v "Position (Ordinate) eines Items im Questionnaire. Im Kontext von FHIR ist diese Angabe redundant, wird aber dennoch mitgeführt" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/Property> ;
+         fhir:reference [ fhir:v "StructureDefinition/Property" ]
+       ] ;
+       fhir:name [ fhir:v "Property Element" ] ;
+       fhir:description [ fhir:v "Key Value Property Element für Properties zur Individualisierung von Domains, Policies, Modules und Templates" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Provenance"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Provenance/Provenance-example-1> ;
+         fhir:reference [ fhir:v "Provenance/Provenance-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "Provenance-example-1" ] ;
+       fhir:example [
+         a fhir:canonical ;
+         fhir:v "https://ths-greifswald.de/fhir/StructureDefinition/gics/Provenance"^^xsd:anyURI ;
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/gics/Provenance>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/ProvidePatientData> ;
+         fhir:reference [ fhir:v "OperationDefinition/ProvidePatientData" ]
+       ] ;
+       fhir:name [ fhir:v "providePatientData" ] ;
+       fhir:description [ fhir:v "Identifizierende Daten (IDAT) werden für einen Clearing-Prozess an die föderierte Treuhandstelle (fTTP) übertragen. Die darin enthaltenen Attribute (z.B. Vorname, Nachname, usw.) dienen für ein konventionelles Record Linkage und werden danach in der fTTP unwiederbringlich gelöscht." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/Pseudonymize> ;
+         fhir:reference [ fhir:v "OperationDefinition/Pseudonymize" ]
+       ] ;
+       fhir:name [ fhir:v "pseudonymize" ] ;
+       fhir:description [ fhir:v "Abfrage je eines Pseudonym-Wertes für eine gegebene Liste von 1-n Originalwerten und eine spezifische Domäne." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/PseudonymizeSecondary> ;
+         fhir:reference [ fhir:v "OperationDefinition/PseudonymizeSecondary" ]
+       ] ;
+       fhir:name [ fhir:v "pseudonymize-secondary" ] ;
+       fhir:description [ fhir:v "Erzeugung einer spezifischen Anzahl von Pseudonymen in einem vorhandenen Pseudonymisierungskontext bei gleichzeitiger Zuordnung zum übermittelten Originalwert." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/PseudonymizeAllowCreate> ;
+         fhir:reference [ fhir:v "OperationDefinition/PseudonymizeAllowCreate" ]
+       ] ;
+       fhir:name [ fhir:v "pseudonymizeAllowCreate" ] ;
+       fhir:description [ fhir:v "Generierung je eines Pseudonyms für eine Liste von Originalwerten und eine spezifische Domäne sofern es noch nicht vorhanden ist. Sofern die Zuordnung Originalwert und Domäne bereits bekannt ist, wird das zugeordnete vorhandene Pseudonym zurückgegeben." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/PseudonymizePatient> ;
+         fhir:reference [ fhir:v "OperationDefinition/PseudonymizePatient" ]
+       ] ;
+       fhir:name [ fhir:v "pseudonymizePatient" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Bundle"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Bundle/PseudonymizePatient-Bundle-request-example-1> ;
+         fhir:reference [ fhir:v "Bundle/PseudonymizePatient-Bundle-request-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "PseudonymizePatient-Bundle-request-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Bundle"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Bundle/PseudonymizePatient-Bundle-response-example-1> ;
+         fhir:reference [ fhir:v "Bundle/PseudonymizePatient-Bundle-response-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "PseudonymizePatient-Bundle-response-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/QueryPossibleMatches> ;
+         fhir:reference [ fhir:v "OperationDefinition/QueryPossibleMatches" ]
+       ] ;
+       fhir:name [ fhir:v "queryPossibleMatches" ] ;
+       fhir:description [ fhir:v "Gibt Matches zu einer Domäne oder zu einem bestimmten MPI-Eintrag aus." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/QuestionnaireLabel> ;
+         fhir:reference [ fhir:v "StructureDefinition/QuestionnaireLabel" ]
+       ] ;
+       fhir:name [ fhir:v "Questionnaire Label" ] ;
+       fhir:description [ fhir:v "Label in einem Questionnaire" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "QuestionnaireResponse"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/QuestionnaireResponse/QuestionnaireResponse-example-1> ;
+         fhir:reference [ fhir:v "QuestionnaireResponse/QuestionnaireResponse-example-1" ]
+       ] ;
+       fhir:name [ fhir:v "QuestionnaireResponse-example-1" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v true
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/RemovePossibleMatches> ;
+         fhir:reference [ fhir:v "OperationDefinition/RemovePossibleMatches" ]
+       ] ;
+       fhir:name [ fhir:v "removePossibleMatches" ] ;
+       fhir:description [ fhir:v "Entfernt Matches aus einer Domäne." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/RequestPsnFromBfWorkflow> ;
+         fhir:reference [ fhir:v "OperationDefinition/RequestPsnFromBfWorkflow" ]
+       ] ;
+       fhir:name [ fhir:v "requestPsnFromBfWorkflow" ] ;
+       fhir:description [ fhir:v "Personenregistrierung und Privacy-Preserving Record Linkage (PPRL) auf Basis von Bloomfiltern (BF) innerhalb eines Geltungsbereiches (Studie, Standort). Die Erzeugung eines standortspezifischen Pseudonyms erfolgt innerhalb der angegebenen Ziel-Domäne. Diese wird automatisch erzeugt, sofern noch nicht vorhanden. Die Rückgabe eines standortspezifischen Pseudonyms (z.B. DIZPseudonym) erfolgt als Parameter." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/RequestPsnWorkflow> ;
+         fhir:reference [ fhir:v "OperationDefinition/RequestPsnWorkflow" ]
+       ] ;
+       fhir:name [ fhir:v "requestPsnWorkflow" ] ;
+       fhir:description [ fhir:v "Abfragen bzw. anlegen von Pseudonymen auf Basis eines vorkonfigurierten Pseudonymisierungsablaufs (Workflow) für einen gegebenen Geltungsbereich (Studie und Standort). Die Rückgabe der generierten standort- und studienspezifischen-Pseudonyme erfolgt als Parameter." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/RequestTasks> ;
+         fhir:reference [ fhir:v "OperationDefinition/RequestTasks" ]
+       ] ;
+       fhir:name [ fhir:v "requestTasks" ] ;
+       fhir:description [ fhir:v "Abruf offener Standort-Aufgaben (Tasks) von der föderierten Treuhandstelle (fTTP)." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/ValueSet/SaveActionVS> ;
+         fhir:reference [ fhir:v "ValueSet/SaveActionVS" ]
+       ] ;
+       fhir:name [ fhir:v "SaveAction" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "CodeSystem"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/CodeSystem/SaveActionCS> ;
+         fhir:reference [ fhir:v "CodeSystem/SaveActionCS" ]
+       ] ;
+       fhir:name [ fhir:v "SaveAction" ] ;
+       fhir:description [ fhir:v "Possible save actions in the context of adding patient identities." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/SetReferenceIdentity> ;
+         fhir:reference [ fhir:v "OperationDefinition/SetReferenceIdentity" ]
+       ] ;
+       fhir:name [ fhir:v "setReferenceIdentity" ] ;
+       fhir:description [ fhir:v "Ändert die Referenz-Identität einer vorhandenen Person (MPI-Eintrag), d.h. diejenigen Daten einer Person, die primäre Gültigkeit haben sollen." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/ShortText> ;
+         fhir:reference [ fhir:v "StructureDefinition/ShortText" ]
+       ] ;
+       fhir:name [ fhir:v "Short Text" ] ;
+       fhir:description [ fhir:v "Kurztext zum Item" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/SignatureLocation> ;
+         fhir:reference [ fhir:v "StructureDefinition/SignatureLocation" ]
+       ] ;
+       fhir:name [ fhir:v "SignatureLocation" ] ;
+       fhir:description [ fhir:v "Where the signature took place" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/SupportedVersion> ;
+         fhir:reference [ fhir:v "StructureDefinition/SupportedVersion" ]
+       ] ;
+       fhir:name [ fhir:v "SupportedVersion" ] ;
+       fhir:description [ fhir:v "unterstüzte Version" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/TemplateVersionFormat> ;
+         fhir:reference [ fhir:v "StructureDefinition/TemplateVersionFormat" ]
+       ] ;
+       fhir:name [ fhir:v "Template Version Format" ] ;
+       fhir:description [ fhir:v "Versionierungsformat der Templates einer Consent Domain, basierend auf Vorarbeiten der AG Einwilligungsmanagement des InteropForums" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/UpdateBf> ;
+         fhir:reference [ fhir:v "OperationDefinition/UpdateBf" ]
+       ] ;
+       fhir:name [ fhir:v "updateBf" ] ;
+       fhir:description [ fhir:v "Aktualisierung eines bestehenden Bloomfilters (z.B. bei geänderter Konfiguration oder vorheriger fehlerhafter Übermittlung) bezogen auf ein bereits bekanntes Pseudonym." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "OperationDefinition"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/OperationDefinition/UpdatePatient> ;
+         fhir:reference [ fhir:v "OperationDefinition/UpdatePatient" ]
+       ] ;
+       fhir:name [ fhir:v "updatePatient" ] ;
+       fhir:description [ fhir:v "Aktualisiert Patienten-Identitäten eines MPI-Eintrags." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "SearchParameter"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/SearchParameter/useContextIdentifier> ;
+         fhir:reference [ fhir:v "SearchParameter/useContextIdentifier" ]
+       ] ;
+       fhir:name [ fhir:v "useContextIdentifier" ] ;
+       fhir:description [ fhir:v "Eindeutiger Name (Identifikator) der referenzierten Consent Domain" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/ValidFromProperty> ;
+         fhir:reference [ fhir:v "StructureDefinition/ValidFromProperty" ]
+       ] ;
+       fhir:name [ fhir:v "ValidFromProperty" ] ;
+       fhir:description [ fhir:v "Specifies the point in time from which the domain is valid." ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Questionnaire"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/Questionnaire/ConsentModule-example-2> ;
+         fhir:reference [ fhir:v "Questionnaire/ConsentModule-example-2" ]
+       ] ;
+       fhir:name [ fhir:v "Verarbeitung und Nutzung von Patientendaten für die medizinische Forschung" ] ;
+       fhir:description [ fhir:v "Beispiel-Fragen-Modul aus der MI-Initiative" ] ;
+       fhir:example [
+         a fhir:canonical ;
+         fhir:v "https://ths-greifswald.de/fhir//StructureDefinition/ConsentModule"^^xsd:anyURI ;
+         fhir:link <https://ths-greifswald.de/fhir//StructureDefinition/ConsentModule>
+       ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://ths-greifswald.de/fhir/StructureDefinition/VersionLabel> ;
+         fhir:reference [ fhir:v "StructureDefinition/VersionLabel" ]
+       ] ;
+       fhir:name [ fhir:v "Version Label" ] ;
+       fhir:description [ fhir:v "Label für eine Zusatz-Version in einem Questionnaire" ] ;
+       fhir:example [
+         a fhir:boolean ;
+         fhir:v false
+       ]
+     ] ) ;
+     fhir:page [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:url ;
+           fhir:v "toc.html"^^xsd:anyURI
+         ]
+       ] ) ;
+       fhir:name [
+         a fhir:url ;
+         fhir:v "toc.html"^^xsd:anyURI
+       ] ;
+       fhir:title [ fhir:v "Table of Contents" ] ;
+       fhir:generation [ fhir:v "html" ] ;
+       fhir:page ( [
+         fhir:extension ( [
+           fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name"^^xsd:anyURI ] ;
+           fhir:value [
+             a fhir:url ;
+             fhir:v "Beschreibung.html"^^xsd:anyURI
+           ]
+         ] ) ;
+         fhir:name [
+           a fhir:url ;
+           fhir:v "Beschreibung.html"^^xsd:anyURI
+         ] ;
+         fhir:title [ fhir:v "Beschreibung" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:extension ( [
+           fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name"^^xsd:anyURI ] ;
+           fhir:value [
+             a fhir:url ;
+             fhir:v "BeschreibungBallotFttp.html"^^xsd:anyURI
+           ]
+         ] ) ;
+         fhir:name [
+           a fhir:url ;
+           fhir:v "BeschreibungBallotFttp.html"^^xsd:anyURI
+         ] ;
+         fhir:title [ fhir:v "Beschreibung Ballot Fttp" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:extension ( [
+           fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name"^^xsd:anyURI ] ;
+           fhir:value [
+             a fhir:url ;
+             fhir:v "BeschreibungBallotGics.html"^^xsd:anyURI
+           ]
+         ] ) ;
+         fhir:name [
+           a fhir:url ;
+           fhir:v "BeschreibungBallotGics.html"^^xsd:anyURI
+         ] ;
+         fhir:title [ fhir:v "Beschreibung Ballot Gics" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:extension ( [
+           fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name"^^xsd:anyURI ] ;
+           fhir:value [
+             a fhir:url ;
+             fhir:v "Einwilligungsmanagement.html"^^xsd:anyURI
+           ]
+         ] ) ;
+         fhir:name [
+           a fhir:url ;
+           fhir:v "Einwilligungsmanagement.html"^^xsd:anyURI
+         ] ;
+         fhir:title [ fhir:v "Einwilligungsmanagement" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:extension ( [
+           fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name"^^xsd:anyURI ] ;
+           fhir:value [
+             a fhir:url ;
+             fhir:v "Einwilligungsmanagement-Extensions.html"^^xsd:anyURI
+           ]
+         ] ) ;
+         fhir:name [
+           a fhir:url ;
+           fhir:v "Einwilligungsmanagement-Extensions.html"^^xsd:anyURI
+         ] ;
+         fhir:title [ fhir:v "Einwilligungsmanagement Extensions" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:extension ( [
+           fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name"^^xsd:anyURI ] ;
+           fhir:value [
+             a fhir:url ;
+             fhir:v "index.html"^^xsd:anyURI
+           ]
+         ] ) ;
+         fhir:name [
+           a fhir:url ;
+           fhir:v "index.html"^^xsd:anyURI
+         ] ;
+         fhir:title [ fhir:v "Home" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:extension ( [
+           fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name"^^xsd:anyURI ] ;
+           fhir:value [
+             a fhir:url ;
+             fhir:v "KontextUndKonzept.html"^^xsd:anyURI
+           ]
+         ] ) ;
+         fhir:name [
+           a fhir:url ;
+           fhir:v "KontextUndKonzept.html"^^xsd:anyURI
+         ] ;
+         fhir:title [ fhir:v "Kontext und Konzept" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:extension ( [
+           fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name"^^xsd:anyURI ] ;
+           fhir:value [
+             a fhir:url ;
+             fhir:v "PersonenUndPatienten-Suche.html"^^xsd:anyURI
+           ]
+         ] ) ;
+         fhir:name [
+           a fhir:url ;
+           fhir:v "PersonenUndPatienten-Suche.html"^^xsd:anyURI
+         ] ;
+         fhir:title [ fhir:v "Personen- und Patienten-Suche" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:extension ( [
+           fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name"^^xsd:anyURI ] ;
+           fhir:value [
+             a fhir:url ;
+             fhir:v "Pseudonymmanagement.html"^^xsd:anyURI
+           ]
+         ] ) ;
+         fhir:name [
+           a fhir:url ;
+           fhir:v "Pseudonymmanagement.html"^^xsd:anyURI
+         ] ;
+         fhir:title [ fhir:v "Pseudonymmanagement" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:extension ( [
+           fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name"^^xsd:anyURI ] ;
+           fhir:value [
+             a fhir:url ;
+             fhir:v "Questionnaire-Suche.html"^^xsd:anyURI
+           ]
+         ] ) ;
+         fhir:name [
+           a fhir:url ;
+           fhir:v "Questionnaire-Suche.html"^^xsd:anyURI
+         ] ;
+         fhir:title [ fhir:v "Questionnaire Suche" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:extension ( [
+           fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name"^^xsd:anyURI ] ;
+           fhir:value [
+             a fhir:url ;
+             fhir:v "RecordLinkageUndIdentitaetsmanagement.html"^^xsd:anyURI
+           ]
+         ] ) ;
+         fhir:name [
+           a fhir:url ;
+           fhir:v "RecordLinkageUndIdentitaetsmanagement.html"^^xsd:anyURI
+         ] ;
+         fhir:title [ fhir:v "Record Linkage und Identitätsmanagement" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:extension ( [
+           fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name"^^xsd:anyURI ] ;
+           fhir:value [
+             a fhir:url ;
+             fhir:v "RecordLinkageUndIdentitaetsmanagement-Extensions.html"^^xsd:anyURI
+           ]
+         ] ) ;
+         fhir:name [
+           a fhir:url ;
+           fhir:v "RecordLinkageUndIdentitaetsmanagement-Extensions.html"^^xsd:anyURI
+         ] ;
+         fhir:title [ fhir:v "Record Linkage und Identitätsmanagement Extensions" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:extension ( [
+           fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name"^^xsd:anyURI ] ;
+           fhir:value [
+             a fhir:url ;
+             fhir:v "TechnischeGrundlagen.html"^^xsd:anyURI
+           ]
+         ] ) ;
+         fhir:name [
+           a fhir:url ;
+           fhir:v "TechnischeGrundlagen.html"^^xsd:anyURI
+         ] ;
+         fhir:title [ fhir:v "Technische Grundlagen" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:extension ( [
+           fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name"^^xsd:anyURI ] ;
+           fhir:value [
+             a fhir:url ;
+             fhir:v "Terminologie.html"^^xsd:anyURI
+           ]
+         ] ) ;
+         fhir:name [
+           a fhir:url ;
+           fhir:v "Terminologie.html"^^xsd:anyURI
+         ] ;
+         fhir:title [ fhir:v "Terminologie" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:extension ( [
+           fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name"^^xsd:anyURI ] ;
+           fhir:value [
+             a fhir:url ;
+             fhir:v "UbergreifendeSchnittstellen.html"^^xsd:anyURI
+           ]
+         ] ) ;
+         fhir:name [
+           a fhir:url ;
+           fhir:v "UbergreifendeSchnittstellen.html"^^xsd:anyURI
+         ] ;
+         fhir:title [ fhir:v "Übergreifende Schnittstellen" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:extension ( [
+           fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name"^^xsd:anyURI ] ;
+           fhir:value [
+             a fhir:url ;
+             fhir:v "Vorgehen.html"^^xsd:anyURI
+           ]
+         ] ) ;
+         fhir:name [
+           a fhir:url ;
+           fhir:v "Vorgehen.html"^^xsd:anyURI
+         ] ;
+         fhir:title [ fhir:v "Vorgehen" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] )
+     ] ;
+     fhir:parameter ( [
+       fhir:code [ fhir:v "path-resource" ] ;
+       fhir:value [ fhir:v "input/capabilities" ]
+     ] [
+       fhir:code [ fhir:v "path-resource" ] ;
+       fhir:value [ fhir:v "input/examples" ]
+     ] [
+       fhir:code [ fhir:v "path-resource" ] ;
+       fhir:value [ fhir:v "input/extensions" ]
+     ] [
+       fhir:code [ fhir:v "path-resource" ] ;
+       fhir:value [ fhir:v "input/models" ]
+     ] [
+       fhir:code [ fhir:v "path-resource" ] ;
+       fhir:value [ fhir:v "input/operations" ]
+     ] [
+       fhir:code [ fhir:v "path-resource" ] ;
+       fhir:value [ fhir:v "input/profiles" ]
+     ] [
+       fhir:code [ fhir:v "path-resource" ] ;
+       fhir:value [ fhir:v "input/resources" ]
+     ] [
+       fhir:code [ fhir:v "path-resource" ] ;
+       fhir:value [ fhir:v "input/vocabulary" ]
+     ] [
+       fhir:code [ fhir:v "path-resource" ] ;
+       fhir:value [ fhir:v "input/maps" ]
+     ] [
+       fhir:code [ fhir:v "path-resource" ] ;
+       fhir:value [ fhir:v "input/testing" ]
+     ] [
+       fhir:code [ fhir:v "path-resource" ] ;
+       fhir:value [ fhir:v "input/history" ]
+     ] [
+       fhir:code [ fhir:v "path-resource" ] ;
+       fhir:value [ fhir:v "fsh-generated/resources" ]
+     ] [
+       fhir:code [ fhir:v "path-pages" ] ;
+       fhir:value [ fhir:v "template/config" ]
+     ] [
+       fhir:code [ fhir:v "path-pages" ] ;
+       fhir:value [ fhir:v "input/images" ]
+     ] [
+       fhir:code [ fhir:v "path-tx-cache" ] ;
+       fhir:value [ fhir:v "input-cache/txcache" ]
+     ] )
+  ] . # 
+
+# -------------------------------------------------------------------------------------
+

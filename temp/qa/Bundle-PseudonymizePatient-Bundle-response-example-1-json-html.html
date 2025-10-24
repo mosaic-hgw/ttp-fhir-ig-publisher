@@ -1,0 +1,125 @@
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <title>Bundle-PseudonymizePatient-Bundle-response-example-1-json-html</title>
+  <link rel="stylesheet" href="fhir.css"/>
+</head>
+<body>
+<pre class="json" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code class="language-json" style="white-space: pre; text-wrap: nowrap;">{
+  "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle">resourceType</a>" : "Bundle",
+  "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.id">id</a>" : "PseudonymizePatient-Bundle-response-example-1",
+  "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.type">type</a>" : "batch-response",
+  "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry">entry</a>" : [
+    {
+      "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters">resource</a>" : {
+        "<a href="http://hl7.org/fhir/R4/parameters.html">resourceType</a>" : "Parameters",
+        "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.id">id</a>" : "PseudonymizePatient-Bundle-response-example-1-Par1",
+        "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter">parameter</a>" : [
+          {
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "externalPatientId",
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.value[x]">valueId</a>" : "aaaaaaaa-8a1e-4442-af99-50abc27d6f52"
+          },
+          {
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "pseudonym",
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.part">part</a>" : [
+              {
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "target",
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.value[x]">valueIdentifier</a>" : {
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a>" : "http://my.fhir.domain.local/fhir/sid/domains",
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a>" : "MyStudy-Domain1"
+                }
+              },
+              {
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "value",
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.value[x]">valueIdentifier</a>" : {
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a>" : "http://my.fhir.domain.local/fhir/sid/pseudonyms",
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a>" : "56464986521"
+                }
+              }
+            ]
+          },
+          {
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "pseudonym",
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.part">part</a>" : [
+              {
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "target",
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.value[x]">valueIdentifier</a>" : {
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a>" : "http://my.fhir.domain.local/fhir/sid/domains",
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a>" : "MyStudy-Domain2"
+                }
+              },
+              {
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "value",
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.value[x]">valueIdentifier</a>" : {
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a>" : "http://my.fhir.domain.local/fhir/sid/pseudonyms",
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a>" : "8976834765347"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.response">response</a>" : {
+        "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.response.status">status</a>" : "200",
+        "<a href="http://hl7.org/fhir/R4/operationoutcome.html#OperationOutcome">outcome</a>" : {
+          "<a href="http://hl7.org/fhir/R4/operationoutcome.html">resourceType</a>" : "OperationOutcome",
+          "<a href="http://hl7.org/fhir/R4/operationoutcome.html#OperationOutcome.id">id</a>" : "PseudonymizePatient-Bundle-response-example-1-Par1OpO",
+          "<a href="http://hl7.org/fhir/R4/operationoutcome.html#OperationOutcome.issue">issue</a>" : [
+            {
+              "<a href="http://hl7.org/fhir/R4/operationoutcome.html#OperationOutcome.issue.severity">severity</a>" : "information",
+              "<a href="http://hl7.org/fhir/R4/operationoutcome.html#OperationOutcome.issue.code">code</a>" : "informational",
+              "<a href="http://hl7.org/fhir/R4/operationoutcome.html#OperationOutcome.issue.diagnostics">diagnostics</a>" : "Operation completed successfully."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters">resource</a>" : {
+        "<a href="http://hl7.org/fhir/R4/parameters.html">resourceType</a>" : "Parameters",
+        "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.id">id</a>" : "PseudonymizePatient-Bundle-response-example-1-Par2",
+        "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter">parameter</a>" : [
+          {
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "externalPatientId",
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.value[x]">valueId</a>" : "bbbbbbbb-e258-4471-9ac3-6dfdfac35a6e"
+          },
+          {
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "pseudonym",
+            "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.part">part</a>" : [
+              {
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "target",
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.value[x]">valueIdentifier</a>" : {
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a>" : "http://my.fhir.domain.local/fhir/sid/domains",
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a>" : "MyStudy-Domain15"
+                }
+              },
+              {
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.name">name</a>" : "value",
+                "<a href="http://hl7.org/fhir/R4/parameters.html#Parameters.parameter.value[x]">valueIdentifier</a>" : {
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a>" : "http://my.fhir.domain.local/fhir/sid/pseudonyms",
+                  "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a>" : "8976834765347"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.response">response</a>" : {
+        "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.response.status">status</a>" : "404",
+        "<a href="http://hl7.org/fhir/R4/operationoutcome.html#OperationOutcome">outcome</a>" : {
+          "<a href="http://hl7.org/fhir/R4/operationoutcome.html">resourceType</a>" : "OperationOutcome",
+          "<a href="http://hl7.org/fhir/R4/operationoutcome.html#OperationOutcome.id">id</a>" : "PseudonymizePatient-Bundle-response-example-1-Par2OpO",
+          "<a href="http://hl7.org/fhir/R4/operationoutcome.html#OperationOutcome.issue">issue</a>" : [
+            {
+              "<a href="http://hl7.org/fhir/R4/operationoutcome.html#OperationOutcome.issue.severity">severity</a>" : "fatal",
+              "<a href="http://hl7.org/fhir/R4/operationoutcome.html#OperationOutcome.issue.code">code</a>" : "security",
+              "<a href="http://hl7.org/fhir/R4/operationoutcome.html#OperationOutcome.issue.diagnostics">diagnostics</a>" : "Target domain 'NotMyStudy-Domain15' not found."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}</code></pre>
+</body>
+</html>
